@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#667eea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#23263e" media="(prefers-color-scheme: dark)">
+<title>wann, als oder wenn? – B1 Grammatik</title>
+<style>/* ===== FB-DESIGN-TOKENS (auto) ===== */
+:root {
+  --grad-head-a: #667eea;
+  --grad-head-b: #764ba2;
+  --grad-page-a: #667eea;
+  --grad-page-b: #764ba2;
+  --sf-container: #fff;
+  --sf-input: white;
+  --sf-pill: #fff;
+  --bd-27ae60: #27ae60;
+  --bd-3949ab: #3949ab;
+  --bd-43a047: #43a047;
+  --bd-667eea: #667eea;
+  --bd-764ba2: #764ba2;
+  --bd-7c4dff: #7c4dff;
+  --bd-9c27b0: #9c27b0;
+  --bd-b9a7f0: #b9a7f0;
+  --bd-bbb: #bbb;
+  --bd-c3c9f5: #c3c9f5;
+  --bd-c5cae9: #c5cae9;
+  --bd-c5cff5: #c5cff5;
+  --bd-ccc: #ccc;
+  --bd-ddd: #ddd;
+  --bd-e0e0e0: #e0e0e0;
+  --bd-e0e3ff: #e0e3ff;
+  --bd-e53935: #e53935;
+  --bd-e67e22: #e67e22;
+  --bd-e74c3c: #e74c3c;
+  --bd-eee: #eee;
+  --bd-f39c12: #f39c12;
+  --bg-27ae60: #27ae60;
+  --bg-667eea: #667eea;
+  --bg-c5cae9: #c5cae9;
+  --bg-e1bee7: #e1bee7;
+  --bg-e74c3c: #e74c3c;
+  --bg-e8eaff: #e8eaff;
+  --bg-e8ecff: #e8ecff;
+  --bg-e8f5e9: #e8f5e9;
+  --bg-e8f8f0: #e8f8f0;
+  --bg-eef0ff: #eef0ff;
+  --bg-f0f0f8: #f0f0f8;
+  --bg-f0f4ff: #f0f4ff;
+  --bg-f0f7ff: #f0f7ff;
+  --bg-f0fff4: #f0fff4;
+  --bg-f3e5f5: #f3e5f5;
+  --bg-f3f4ff: #f3f4ff;
+  --bg-f5f7ff: #f5f7ff;
+  --bg-f8f8f8: #f8f8f8;
+  --bg-f8f9fa: #f8f9fa;
+  --bg-f8f9ff: #f8f9ff;
+  --bg-f9f9f9: #f9f9f9;
+  --bg-faf8ff: #faf8ff;
+  --bg-fafbff: #fafbff;
+  --bg-fdeaea: #fdeaea;
+  --bg-ffebee: #ffebee;
+  --bg-fff: #fff;
+  --bg-fff5ec: #fff5ec;
+  --bg-fff5f5: #fff5f5;
+  --bg-white: white;
+  --tx-1a237e: #1a237e;
+  --tx-241048: #241048;
+  --tx-27ae60: #27ae60;
+  --tx-2e7d32: #2e7d32;
+  --tx-333: #333;
+  --tx-34206b: #34206b;
+  --tx-3949ab: #3949ab;
+  --tx-444: #444;
+  --tx-4a148c: #4a148c;
+  --tx-555: #555;
+  --tx-666: #666;
+  --tx-667eea: #667eea;
+  --tx-6a1b9a: #6a1b9a;
+  --tx-888: #888;
+  --tx-aaa: #aaa;
+  --tx-bbb: #bbb;
+  --tx-c62828: #c62828;
+  --tx-ccc: #ccc;
+  --tx-e67e22: #e67e22;
+  --tx-e74c3c: #e74c3c;
+  --tx-fff: #fff;
+  --tx-white: white;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: linear-gradient(135deg, var(--grad-page-a) 0%, var(--grad-page-b) 100%); min-height: 100vh; padding: 20px; }
+.container { max-width: 1000px; margin: 0 auto; background: var(--sf-container); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.2); }
+.header { background: linear-gradient(135deg, var(--grad-head-a), var(--grad-head-b)); color: var(--tx-white); padding: 30px; text-align: center; }
+.header h1 { font-size: 2.2em; font-family: Georgia, 'Times New Roman', serif; color: var(--tx-white); margin-bottom: 8px; border: none; padding: 0; }
+.header .subtitle, .header p { font-size: 1.1em; font-family: Georgia, 'Times New Roman', serif; opacity: 0.95; color: rgba(255,255,255,0.9); margin: 0; }
+.header .big-emoji { font-size: 2.6em; display: block; margin-top: 8px; }
+
+/* Nav */
+/* ===== NAV (Variante C: Aktiv-Pille) ===== */
+.nav {
+  display: flex; flex-wrap: wrap; gap: 4px;
+  background: #eef0fb; padding: 6px;
+  border-bottom: 2px solid #e9ecef;
+}
+.nav-btn {
+  flex: 1 1 auto; min-width: 64px; padding: 12px 8px;
+  border: none; background: none; cursor: pointer;
+  font-weight: 500; color: #666; transition: all 0.2s; border-radius: 10px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.nav-btn:hover { background: #e1e5fb; color: #667eea; }
+.nav-btn.active { background: #fff; color: #667eea; font-weight: 700; box-shadow: 0 1px 4px rgba(102,126,234,.25); }
+.nav-emoji { font-size: 1.3em; line-height: 1.2; }
+.nav-label { font-size: 0.78em; margin-top: 2px; line-height: 1.2; }
+
+/* Sections */
+.section { display: none; }
+.section.active { display: block; }
+
+/* Tab-Banner */
+.tab-banner { width: 100%; max-height: 180px; object-fit: cover; border-radius: 10px; margin-top: 12px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+
+/* Control-Bar */
+.control-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; padding: 6px 12px; background: var(--bg-f8f9fa); border-radius: 8px; }
+.btn-row { display: flex; gap: 6px; }
+.btn { background: var(--bg-f5f7ff); border: 1px solid var(--bd-c5cff5); border-radius: 8px; padding: 6px 16px; font-size: 0.85em; color: var(--tx-667eea); cursor: pointer; transition: all 0.15s; font-weight: 500; }
+.btn:hover { background: var(--bg-667eea); color: var(--tx-white); border-color: var(--bd-667eea); }
+.timer-display { display: flex; gap: 14px; font-size: 0.82em; color: var(--tx-bbb); font-variant-numeric: tabular-nums; }
+
+/* Hilfe-Box */
+.hilfe-box { background: var(--bg-f0f4ff); border-left: 4px solid var(--bd-667eea); border-radius: 0 8px 8px 0; padding: 14px 18px; margin-bottom: 22px; font-size: 0.9em; color: var(--tx-444); line-height: 1.6; }
+.hilfe-box strong { color: var(--tx-667eea); }
+
+/* Entdeckungs-Tab */
+.entdeck-intro { background: var(--bg-f3e5f5); border-radius: 12px; padding: 18px 22px; margin-bottom: 20px; border-left: 5px solid var(--bd-9c27b0); font-size: 0.97rem; line-height: 1.75; }
+/* ENTDECK-STICKY — die Beispielsaetze bleiben beim Scrollen oben stehen,
+   die Schritte laufen darunter durch (wie die Wortbank im Lueckentext). */
+#sec-0 .entdeck-intro { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.entdeck-intro h3 { color: var(--tx-6a1b9a); margin-bottom: 10px; font-size: 1.05rem; }
+.hl { background: var(--bg-e1bee7); border-radius: 4px; padding: 0 4px; color: var(--tx-4a148c); font-weight: 700; }
+.mc-step { display: none; background: var(--bg-fafbff); border-radius: 12px; padding: 18px 22px; margin-bottom: 16px; border: 1px solid var(--bd-c5cae9); }
+.mc-step.active { display: block; }
+.mc-step h4 { color: var(--tx-3949ab); margin-bottom: 12px; font-size: 0.97rem; }
+.mc-options { display: flex; flex-direction: column; gap: 8px; }
+.mc-btn { padding: 9px 16px; border: 2px solid var(--bd-c5cae9); border-radius: 8px; background: var(--bg-fff); cursor: pointer; text-align: left; font-size: 0.92rem; transition: all .2s; }
+.mc-btn:hover { border-color: var(--bd-667eea); background: var(--bg-f3f4ff); }
+.mc-btn.correct { border-color: var(--bd-43a047); background: var(--bg-e8f5e9); color: var(--tx-2e7d32); font-weight: 700; }
+.mc-btn.wrong { border-color: var(--bd-e53935); background: var(--bg-ffebee); color: var(--tx-c62828); }
+.mc-feedback { margin-top: 10px; font-size: 0.88rem; min-height: 1.3em; }
+.mc-feedback.ok { color: var(--tx-2e7d32); font-weight: 700; }
+.mc-feedback.err { color: var(--tx-c62828); }
+.progress-dots { display: flex; gap: 8px; margin-bottom: 20px; }
+.pdot { width: 14px; height: 14px; border-radius: 50%; background: var(--bg-c5cae9); transition: background .3s; }
+.pdot.done { background: var(--bg-667eea); }
+.regel-karte { display: none; background: linear-gradient(135deg, #e8eaf6, #ede7f6); border-radius: 14px; padding: 22px 26px; border-left: 5px solid var(--bd-3949ab); margin-top: 10px; }
+.regel-karte h3 { color: var(--tx-1a237e); margin-bottom: 12px; font-size: 1.05rem; }
+.regel-karte ul { margin-left: 18px; }
+.regel-karte li { color: var(--tx-333); line-height: 1.8; font-size: 0.95rem; }
+.regel-karte .rk-example { background: var(--bg-fff); border-radius: 8px; padding: 10px 14px; margin-top: 12px; border-left: 3px solid var(--bd-7c4dff); font-size: 0.9rem; color: var(--tx-333); }
+.regel-karte .rk-example b { color: var(--tx-3949ab); }
+
+/* Übersicht-Schema */
+.schema-block { background: var(--bg-fafbff); border-radius: 12px; padding: 18px; margin-bottom: 14px; border: 1px solid var(--bd-e0e3ff); }
+.schema-header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.schema-label { background: linear-gradient(135deg, #667eea, #764ba2); color: var(--tx-white); padding: 4px 14px; border-radius: 20px; font-weight: 700; font-size: 0.9em; }
+.schema-meaning { color: var(--tx-555); font-size: 0.9em; }
+.schema-question { color: var(--tx-667eea); font-style: italic; font-size: 0.88em; }
+.schema-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.schema-box { background: var(--bg-white); border-radius: 8px; padding: 10px; border: 1px solid var(--bd-e0e0e0); font-size: 0.85em; }
+.schema-box.empty { opacity: 0.5; }
+.box-title { font-weight: 700; color: var(--tx-333); margin-bottom: 4px; font-size: 0.9em; }
+.box-syntax { color: var(--tx-888); font-size: 0.8em; margin-bottom: 6px; }
+.box-items { color: var(--tx-667eea); font-weight: 600; margin-bottom: 6px; }
+.box-model { color: var(--tx-555); font-size: 0.82em; line-height: 1.5; }
+.item-note { color: var(--tx-e67e22); font-size: 0.85em; font-weight: 500; }
+.empty-marker { color: var(--tx-ccc); font-size: 1.5em; display: block; text-align: center; margin: 8px 0; }
+.schema-connector { text-align: center; padding: 10px; color: var(--tx-888); font-size: 0.85em; }
+.schema-connector .arrow { color: var(--tx-667eea); font-size: 1.2em; }
+.connector-text { margin: 0 10px; }
+.discovery-box { background: var(--bg-f9f9f9); border-radius: 10px; padding: 16px 20px; margin-top: 16px; font-size: 0.9em; line-height: 1.8; }
+.discovery-box h3 { color: var(--tx-333); margin-bottom: 10px; font-size: 1em; }
+.example-list { list-style: none; padding: 0; }
+.example-list li { padding: 4px 0; border-bottom: 1px solid var(--bd-eee); }
+.example-list li:last-child { border-bottom: none; }
+.example-list em { color: var(--tx-888); font-size: 0.88em; }
+
+/* Zuordnung */
+.categories { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.category h3 { font-size: 0.95em; margin-bottom: 8px; color: var(--tx-555); }
+.drop-zone { min-height: 100px; border-radius: 10px; border: 2px dashed var(--bd-c5cae9); padding: 10px; background: var(--bg-fafbff); transition: background .2s; display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; }
+.drop-zone.dragover { background: var(--bg-e8eaff); border-color: var(--bd-667eea); }
+.chip-bank { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px; background: var(--bg-f8f8f8); border-radius: 10px; min-height: 56px; margin-bottom: 10px; }
+.chip { background: var(--bg-white); border: 2px solid var(--bd-667eea); color: var(--tx-667eea); padding: 8px 14px; border-radius: 20px; cursor: move; font-weight: 500; font-size: 0.9em; transition: all 0.2s; user-select: none; white-space: nowrap; }
+.chip:hover { transform: scale(1.05); box-shadow: 0 4px 12px rgba(102,126,234,0.3); }
+.chip.selected { outline: 3px solid var(--bd-f39c12); }
+.chip.correct { background: var(--bg-27ae60); border-color: var(--bd-27ae60); color: var(--tx-white); }
+.chip.incorrect { background: var(--bg-e74c3c); border-color: var(--bd-e74c3c); color: var(--tx-white); }
+.chip.wrong { background: var(--bg-e74c3c); border-color: var(--bd-e74c3c); color: var(--tx-white); }
+
+/* Lückentext */
+.luecken-item { background: var(--bg-f8f9ff); padding: 16px 20px; margin-bottom: 14px; border-radius: 10px; border-left: 4px solid var(--bd-667eea); position: relative; }
+.ex-badge { position: absolute; top: 10px; right: 14px; background: linear-gradient(135deg, #667eea, #764ba2); color: var(--tx-white); font-size: 0.7em; padding: 3px 10px; border-radius: 12px; font-weight: 600; }
+.ex-sentence { font-size: 1.0em; line-height: 2.4; color: var(--tx-333); display: block; }
+.nowrap-group { display: inline-flex; align-items: baseline; white-space: nowrap; gap: 0; }
+input.blank { border: none; border-bottom: 2px solid var(--bd-667eea); background: var(--sf-input); padding: 4px 8px; font-family: inherit; font-size: 0.95em; outline: none; transition: all 0.2s; }
+input.blank:focus { border-bottom-color: var(--bd-764ba2); background: var(--bg-f0f7ff); }
+input.blank.s { min-width: 50px; width: 50px; }
+input.blank.m { min-width: 90px; width: 90px; }
+input.blank.l { min-width: 150px; width: 150px; }
+input.blank.xl { min-width: 200px; width: 200px; }
+input.blank.correct { border-bottom-color: var(--bd-27ae60); background: var(--bg-e8f8f0); }
+input.blank.wrong { border-bottom-color: var(--bd-e74c3c); background: var(--bg-fdeaea); }
+.correction-hint { color: var(--tx-27ae60); font-weight: 600; font-size: 0.85em; margin-left: 4px; white-space: nowrap; }
+
+/* Satzbau Skill-Pattern */
+.satzbau-item { margin-bottom: 20px; }
+.sb-label { font-weight: 600; color: var(--tx-555); font-size: 0.9em; margin-bottom: 6px; }
+.chips-container { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px; background: var(--bg-f8f8f8); border-radius: 10px; min-height: 56px; margin-bottom: 10px; }
+.sentence-builder { display: flex; flex-wrap: wrap; gap: 6px; padding: 14px; background: var(--bg-white); border: 2px dashed var(--bd-ccc); border-radius: 10px; min-height: 56px; align-items: center; margin-bottom: 6px; }
+.sentence-builder.correct { border-color: var(--bd-27ae60); background: var(--bg-f0fff4); }
+.sentence-builder.incorrect { border-color: var(--bd-e74c3c); background: var(--bg-fff5f5); }
+.sb-punkt { font-size: 1.1em; font-weight: 700; color: var(--tx-27ae60); margin-left: 2px; align-self: center; user-select: none; }
+.satzbau-feedback { font-size: 0.9em; font-weight: 600; margin-top: 6px; min-height: 1.2em; }
+.satzbau-feedback.correct { color: var(--tx-27ae60); }
+.satzbau-feedback.incorrect { color: var(--tx-e74c3c); }
+.sb-chip.punct-chip { background: var(--bg-f8f8f8); border: 2px solid var(--bd-667eea); padding: 8px 16px; color: var(--tx-333); font-weight: 700; font-size: 1.3em; min-width: 18px; text-align: center; cursor: move; }
+.sb-chip.punct-chip.correct { background: var(--bg-27ae60); border-color: var(--bd-27ae60); color: var(--tx-white); }
+.sb-chip.punct-chip.incorrect { background: var(--bg-e74c3c); border-color: var(--bd-e74c3c); color: var(--tx-white); }
+
+/* Author Footer */
+.author-footer { text-align: center; margin-top: 40px; max-width: 1000px; margin-left: auto; margin-right: auto; padding: 16px; font-size: 0.8rem; color: var(--tx-aaa); }
+.author-footer a { color: var(--tx-aaa); }
+.author-name { font-weight: 700; }
+
+/* Responsive */
+@media (max-width: 600px) {
+    body { padding: 8px; }
+                .tab-banner { max-height: 120px; }
+    .schema-grid { grid-template-columns: 1fr 1fr; }
+    .categories { grid-template-columns: 1fr; }
+}
+
+/* FB-WORTBANK — universelle Lueckentext-Wortbank */
+.fb-wortbank-wrap{margin:14px 0 18px;}
+/* FB-WORTBANK-STICKY — die Wortbank bleibt beim Scrollen oben stehen,
+   der Lueckentext laeuft darunter durch. overflow:clip statt hidden,
+   weil hidden position:sticky ausser Kraft setzt. */
+.container { overflow: hidden; overflow: clip; }
+.fb-wortbank-wrap { position: sticky; top: 0; z-index: 20; }
+.fb-wortbank-wrap .fb-wortbank { box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.fb-wortbank-label{display:none;}
+.fb-wortbank{display:flex;flex-wrap:wrap;gap:8px;padding:14px;background:var(--bg-f0f0f8);border-radius:10px;min-height:48px;border:1px dashed var(--bd-bbb);}
+.fb-wortbank-chip{background:var(--bg-fff);border:2px solid var(--bd-667eea);color:var(--tx-667eea);padding:5px 12px;border-radius:14px;font-weight:500;font-size:0.9em;user-select:none;}
+.fb-wortbank-chip.used{opacity:0.35;text-decoration:line-through;}
+
+/* ── Gerüst-Modus (B1+): sichtbare Lücken + feste Anker ── */
+.sb-gap { display:inline-flex; align-items:center; justify-content:center; min-width:66px; min-height:38px; padding:2px 6px; border:2px dashed var(--bd-b9a7f0); border-radius:20px; background:var(--bg-faf8ff); }
+.sb-gap.drag-over { border-color:var(--bd-e67e22); background:var(--bg-fff5ec); }
+.sb-gap .chip { margin:0; }
+.chip.sb-locked { background:var(--bg-eef0ff); border-style:solid; border-color:var(--bd-c3c9f5); color:var(--tx-555); cursor:default; }
+.chip.sb-locked.correct { background:var(--bg-27ae60); border-color:var(--bd-27ae60); color:var(--tx-fff); }
+
+/* FB-JUMPTOP - Nach-oben-Button (Glas-Look) */
+.fb-jumptop {
+  position: fixed; bottom: 30px;
+  right: max(18px, calc(50vw - 500px + 14px));
+  background: rgba(118, 75, 162, 0.26);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  backdrop-filter: blur(14px) saturate(180%);
+  color: var(--tx-34206b); border: 1.5px solid rgba(255,255,255,0.75); border-radius: 28px;
+  padding: 15px 26px; font-size: 1.05em; font-weight: 800;
+  letter-spacing: 0.2px;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 8px 28px rgba(102,126,234,0.40), inset 0 1px 0 rgba(255,255,255,0.6);
+  text-shadow: 0 1px 1px rgba(255,255,255,0.55);
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .25s, visibility .25s, transform .25s, background .2s, box-shadow .2s;
+  z-index: 9999; display: inline-flex; align-items: center; gap: 8px;
+}
+.fb-jumptop.show { opacity: 1; visibility: visible; transform: translateY(0); }
+.fb-jumptop:hover { background: rgba(118, 75, 162, 0.40); color: var(--tx-241048); box-shadow: 0 10px 32px rgba(102,126,234,0.50), inset 0 1px 0 rgba(255,255,255,0.65); }
+@media (max-width: 600px) { .fb-jumptop { bottom: 18px; right: 16px; padding: 12px 18px; font-size: 0.95em; } }
+
+/* FB-CHIP-WRAP */ .chip-bank .chip, .drop-zone .chip { white-space: normal; display: inline-block; text-align: left; max-width: 100%; overflow-wrap: break-word; }
+
+/* FB-THEME-TOGGLE */
+.header { position: relative; }
+.theme-toggle {
+  position: absolute; top: 14px; right: 14px;
+  width: 38px; height: 38px; border-radius: 50%;
+  background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.4);
+  color: white; font-size: 1.05em; cursor: pointer; line-height: 1;
+  transition: background 0.2s; z-index: 5;
+}
+.theme-toggle:hover { background: rgba(255,255,255,0.3); }
+
+/* ===== FB-DARK-MODE (System-Default + manueller Schalter) ===== */
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) {
+  --grad-head-a: #4a52a8;
+  --grad-head-b: #5c4585;
+  --grad-page-a: #23263e;
+  --grad-page-b: #2f2440;
+  --sf-container: #23263a;
+  --sf-input: #1a1d2e;
+  --sf-pill: #343a5e;
+  --bd-27ae60: #3f9d6d;
+  --bd-3949ab: #363c63;
+  --bd-43a047: #3a5f3b;
+  --bd-667eea: #7b88e8;
+  --bd-764ba2: #8a63b8;
+  --bd-7c4dff: #371f7a;
+  --bd-9c27b0: #612f6a;
+  --bd-b9a7f0: #6b5a9e;
+  --bd-bbb: #4a4e6a;
+  --bd-c3c9f5: #4a5384;
+  --bd-c5cae9: #464b70;
+  --bd-c5cff5: #4a5384;
+  --bd-ccc: #4a4e6a;
+  --bd-ddd: #3a3e58;
+  --bd-e0e0e0: #3a3e58;
+  --bd-e53935: #702b29;
+  --bd-e67e22: #c67f16;
+  --bd-e74c3c: #b0584d;
+  --bd-eee: #32365a;
+  --bd-f39c12: #c67f16;
+  --bg-27ae60: #2f9c5f;
+  --bg-667eea: #4a55b8;
+  --bg-c5cae9: #1f2236;
+  --bg-e1bee7: #331f37;
+  --bg-e74c3c: #b0453a;
+  --bg-e8eaff: #30345a;
+  --bg-e8ecff: #10183f;
+  --bg-e8f5e9: #1e3328;
+  --bg-e8f8f0: #1e3328;
+  --bg-eef0ff: #262a44;
+  --bg-f0f0f8: #1d2032;
+  --bg-f0f4ff: #242a45;
+  --bg-f0f7ff: #10253e;
+  --bg-f0fff4: #103e1c;
+  --bg-f3e5f5: #2a2547;
+  --bg-f3f4ff: #10133e;
+  --bg-f5f7ff: #2a2e4a;
+  --bg-f8f8f8: #20202e;
+  --bg-f8f9fa: #1d2032;
+  --bg-f8f9ff: #262a44;
+  --bg-f9f9f9: #20202e;
+  --bg-faf8ff: #262a44;
+  --bg-fafbff: #262a44;
+  --bg-fdeaea: #3a2228;
+  --bg-ffebee: #3a2228;
+  --bg-fff: #262a44;
+  --bg-fff5ec: #322c1c;
+  --bg-fff5f5: #3e0f0f;
+  --bg-white: #262a44;
+  --tx-1a237e: #c3cafd;
+  --tx-241048: #d9cef8;
+  --tx-27ae60: #58c98b;
+  --tx-2e7d32: #8fd7ae;
+  --tx-333: #d6d8e8;
+  --tx-34206b: #cbbcf6;
+  --tx-3949ab: #aab4f8;
+  --tx-444: #c6cade;
+  --tx-4a148c: #c9b5f2;
+  --tx-555: #b6bad0;
+  --tx-666: #9ba0bd;
+  --tx-667eea: #93a0f2;
+  --tx-6a1b9a: #c587ea;
+  --tx-888: #8e93b0;
+  --tx-aaa: #6f7390;
+  --tx-bbb: #63677f;
+  --tx-c62828: #ef7365;
+  --tx-ccc: #5a5e78;
+  --tx-e67e22: #eda15c;
+  --tx-e74c3c: #ef7365;
+}
+:root:not([data-theme="light"]) .tab-banner { box-shadow: 0 2px 8px rgba(0,0,0,0.45); }
+:root:not([data-theme="light"]) body { color: #c6cade; }
+:root:not([data-theme="light"]) button, :root:not([data-theme="light"]) input, :root:not([data-theme="light"]) select, :root:not([data-theme="light"]) textarea { color: inherit; }
+}
+:root[data-theme="dark"] {
+  --grad-head-a: #4a52a8;
+  --grad-head-b: #5c4585;
+  --grad-page-a: #23263e;
+  --grad-page-b: #2f2440;
+  --sf-container: #23263a;
+  --sf-input: #1a1d2e;
+  --sf-pill: #343a5e;
+  --bd-27ae60: #3f9d6d;
+  --bd-3949ab: #363c63;
+  --bd-43a047: #3a5f3b;
+  --bd-667eea: #7b88e8;
+  --bd-764ba2: #8a63b8;
+  --bd-7c4dff: #371f7a;
+  --bd-9c27b0: #612f6a;
+  --bd-b9a7f0: #6b5a9e;
+  --bd-bbb: #4a4e6a;
+  --bd-c3c9f5: #4a5384;
+  --bd-c5cae9: #464b70;
+  --bd-c5cff5: #4a5384;
+  --bd-ccc: #4a4e6a;
+  --bd-ddd: #3a3e58;
+  --bd-e0e0e0: #3a3e58;
+  --bd-e53935: #702b29;
+  --bd-e67e22: #c67f16;
+  --bd-e74c3c: #b0584d;
+  --bd-eee: #32365a;
+  --bd-f39c12: #c67f16;
+  --bg-27ae60: #2f9c5f;
+  --bg-667eea: #4a55b8;
+  --bg-c5cae9: #1f2236;
+  --bg-e1bee7: #331f37;
+  --bg-e74c3c: #b0453a;
+  --bg-e8eaff: #30345a;
+  --bg-e8ecff: #10183f;
+  --bg-e8f5e9: #1e3328;
+  --bg-e8f8f0: #1e3328;
+  --bg-eef0ff: #262a44;
+  --bg-f0f0f8: #1d2032;
+  --bg-f0f4ff: #242a45;
+  --bg-f0f7ff: #10253e;
+  --bg-f0fff4: #103e1c;
+  --bg-f3e5f5: #2a2547;
+  --bg-f3f4ff: #10133e;
+  --bg-f5f7ff: #2a2e4a;
+  --bg-f8f8f8: #20202e;
+  --bg-f8f9fa: #1d2032;
+  --bg-f8f9ff: #262a44;
+  --bg-f9f9f9: #20202e;
+  --bg-faf8ff: #262a44;
+  --bg-fafbff: #262a44;
+  --bg-fdeaea: #3a2228;
+  --bg-ffebee: #3a2228;
+  --bg-fff: #262a44;
+  --bg-fff5ec: #322c1c;
+  --bg-fff5f5: #3e0f0f;
+  --bg-white: #262a44;
+  --tx-1a237e: #c3cafd;
+  --tx-241048: #d9cef8;
+  --tx-27ae60: #58c98b;
+  --tx-2e7d32: #8fd7ae;
+  --tx-333: #d6d8e8;
+  --tx-34206b: #cbbcf6;
+  --tx-3949ab: #aab4f8;
+  --tx-444: #c6cade;
+  --tx-4a148c: #c9b5f2;
+  --tx-555: #b6bad0;
+  --tx-666: #9ba0bd;
+  --tx-667eea: #93a0f2;
+  --tx-6a1b9a: #c587ea;
+  --tx-888: #8e93b0;
+  --tx-aaa: #6f7390;
+  --tx-bbb: #63677f;
+  --tx-c62828: #ef7365;
+  --tx-ccc: #5a5e78;
+  --tx-e67e22: #eda15c;
+  --tx-e74c3c: #ef7365;
+}
+html[data-theme="dark"] .tab-banner { box-shadow: 0 2px 8px rgba(0,0,0,0.45); }
+html[data-theme="dark"] body { color: #c6cade; }
+html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="dark"] select, html[data-theme="dark"] textarea { color: inherit; }
+
+/* ===== WANN-ALS-WENN (Lektions-CSS) ===== */
+.ww-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin-bottom:22px; }
+@media (max-width: 760px) { .ww-grid { grid-template-columns: 1fr; } }
+.ww-card { border-radius:12px; padding:16px 18px; background:#f8f9ff; border-top:5px solid #667eea; line-height:1.55; font-size:0.93em; }
+.ww-card.ww-als { border-top-color:#e67e22; background:#fff8f0; }
+.ww-card.ww-wenn { border-top-color:#27ae60; background:#f2fbf5; }
+.ww-word { font-family: Georgia, serif; font-size:1.7em; font-weight:700; color:#4a148c; }
+.ww-what { font-weight:600; color:#555; margin:2px 0 10px; }
+.ww-card ul { padding-left:18px; }
+.ww-card li { margin-bottom:8px; }
+.ww-test { margin-top:8px; font-size:0.9em; color:#666; border-top:1px dashed #ccc; padding-top:8px; }
+.ww-h3 { margin:22px 0 10px; color:#4a148c; }
+.ww-table { width:100%; border-collapse:collapse; font-size:0.93em; margin-bottom:10px; }
+.ww-table th { background:#eef0fb; color:#4a148c; text-align:left; padding:8px 10px; }
+.ww-table td { padding:8px 10px; border-bottom:1px solid #eee; vertical-align:top; }
+.ww-wrong { color:#c0392b; text-decoration: line-through; }
+.ww-right { color:#27ae60; font-weight:600; }
+.ww-cats { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) { .ww-cats { grid-template-columns: 1fr; } }
+#sec-2 .chip { font-family: Georgia, serif; }
+.dlg-story, #umfContainer { font-family: Georgia, 'Times New Roman', serif; font-size:1.05em; line-height:2.1; color:#2c2c2c; background:#f8f9ff; border-left:4px solid #667eea; border-radius:0 10px 10px 0; padding:18px 22px; }
+.dlg-story p { margin:0 0 6px; }
+.dlg-who { font-weight:700; color:#667eea; display:inline-block; min-width:5.5em; }
+input.lk { font-family: Georgia, 'Times New Roman', serif; border:none; border-bottom:2px solid #c5cae9; background:transparent; outline:none; font-size:1em; color:#2c2c2c; text-align:center; padding:1px 4px; width:5.5em; transition:all .2s; }
+input.lk.wide { width:8.5em; }
+input.lk:focus { border-bottom-color:#667eea; }
+input.lk.correct { border-bottom-color:#27ae60; background:#e8f8f0; color:#27ae60; font-weight:700; }
+input.lk.wrong { border-bottom-color:#e74c3c; background:#fdecea; color:#c0392b; }
+.lk-hint { color:#c0392b; font-size:0.85em; margin-left:4px; font-style:italic; }
+.umf-item { padding:10px 0; border-bottom:1px dashed #d5d9f0; }
+.umf-item:last-child { border-bottom:none; }
+.umf-src { color:#777; font-size:0.92em; }
+.umf-src::after { content:" →"; }
+html[data-theme="dark"] .ww-card, html[data-theme="dark"] .dlg-story, html[data-theme="dark"] #umfContainer { background:#2a2d45; color:#c6cade; }
+html[data-theme="dark"] input.lk { color:#c6cade; }
+html[data-theme="dark"] .ww-table th { background:#2a2d45; color:#c6cade; }
+
+/* FB-LT-STORY-CSS */
+/* FB-LT-STORY-CSS — kanonische CSS des Story-Lückentexts (EINE Quelle der Wahrheit).
+   Vom Produzenten scripts/inject_lt.py eingespielt. Nicht pro Datei von Hand kopieren. */
+.luecken-story { font-family: Georgia, 'Times New Roman', serif; font-size: 1.05em; line-height: 2.1; color: #2c2c2c; text-align: justify; background: #f8f9ff; border-left: 4px solid #667eea; border-radius: 0 10px 10px 0; padding: 18px 22px; }
+.luecken-story p { margin: 0 0 14px; }
+.luecken-story p:last-child { margin-bottom: 0; }
+.luecken-story input.blank { font-family: Georgia, 'Times New Roman', serif; border: none; border-bottom: 2px solid #c5cae9; background: transparent; outline: none; font-size: 1em; color: #2c2c2c; text-align: center; padding: 1px 4px; min-width: 4ch; transition: all .2s; }
+.luecken-story input.blank:focus { border-bottom-color: #667eea; }
+.luecken-story input.blank.correct { border-bottom-color: #27ae60; background: #e8f8f0; color: #27ae60; font-weight: 700; }
+.luecken-story input.blank.wrong { border-bottom-color: #e74c3c; background: #fdeaea; color: #e74c3c; }
+.wortbank { display:flex; flex-wrap:wrap; gap:8px; padding:14px; background:#f0f0f8; border-radius:10px; min-height:48px; margin-bottom:18px; border:1px dashed #bbb; }
+.wortbank-chip { background:white; border:2px solid #667eea; color:#667eea; padding:5px 12px; border-radius:14px; font-weight:500; font-size:0.9em; user-select:none; }
+.wortbank-chip.used { opacity:0.35; text-decoration:line-through; }
+/* FB-WORTBANK-STICKY — Wortbank bleibt beim Scrollen oben sichtbar, Story läuft darunter durch.
+   Voraussetzung: .container nutzt overflow:clip statt hidden (hidden bricht position:sticky). */
+.container { overflow: hidden; overflow: clip; }
+.wortbank { position: sticky; top: 0; z-index: 20; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+@media (max-width: 600px) { .wortbank { padding: 8px; gap: 6px; } .wortbank-chip { padding: 3px 9px; font-size: 0.85em; } }
+
+</style>
+<script>/* FB-THEME-INIT */
+(function(){
+  var saved = null;
+  try { saved = localStorage.getItem('fb-theme'); } catch(e) {}
+  if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+  function effDark() {
+    var t = document.documentElement.dataset.theme;
+    if (t === 'dark') return true;
+    if (t === 'light') return false;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function paint() {
+    var b = document.getElementById('themeToggle');
+    if (b) b.textContent = effDark() ? '☀️' : '🌙';
+  }
+  window.fbToggleTheme = function() {
+    var next = effDark() ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('fb-theme', next); } catch(e) {}
+    paint();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
+})();
+</script>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+  <button class="theme-toggle" id="themeToggle" onclick="fbToggleTheme()" aria-label="Hell/Dunkel umschalten">🌙</button>
+        <h1>wann, als oder wenn?</h1>
+        <p style="font-family: Georgia, serif;">B1 – Grammatik &nbsp;|&nbsp; Temporale Nebensätze &amp; Fragewort</p>
+        <div class="big-emoji">⏳</div>
+    </div>
+
+    <div class="nav">
+        <div class="nav-btn active" onclick="showSection(0)"><span class="nav-emoji">🔍</span><span class="nav-label">Entdecken</span></div>
+        <div class="nav-btn" onclick="showSection(1)"><span class="nav-emoji">📋</span><span class="nav-label">Regeln</span></div>
+        <div class="nav-btn" onclick="showSection(2)"><span class="nav-emoji">🔀</span><span class="nav-label">Zuordnung</span></div>
+        <div class="nav-btn" onclick="showSection(3)"><span class="nav-emoji">✏️</span><span class="nav-label">Lückentext</span></div>
+        <div class="nav-btn" onclick="showSection(4)"><span class="nav-emoji">☎️</span><span class="nav-label">Telefonat</span></div>
+        <div class="nav-btn" onclick="showSection(5)"><span class="nav-emoji">🔁</span><span class="nav-label">Umformen</span></div>
+        <div class="nav-btn" onclick="showSection(6)"><span class="nav-emoji">🧩</span><span class="nav-label">Satzbau</span></div>
+    </div>
+
+    <!-- ===== TAB 0: ENTDECKEN ===== -->
+    <div class="section active" id="sec-0">
+        <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFaW5lIEx1cGUgZW50ZGVja3QgZGllIGdvbGRlbmUgTWVkYWlsbGUgaW4gZGVyIFdlbGxlIj48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIyMDAiIGZpbGw9IiNFRUVERkUiLz48ZyBmaWxsPSIjRUVFREZFIiBvcGFjaXR5PSIwLjUiPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjYwIiByPSIzLjUiLz48Y2lyY2xlIGN4PSIzNjAiIGN5PSI5MiIgcj0iMyIvPjwvZz48Y2lyY2xlIGN4PSI2NDAiIGN5PSI5NiIgcj0iMzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI2MjE1QyIgc3Ryb2tlLXdpZHRoPSI3Ii8+PGNpcmNsZSBjeD0iNjQwIiBjeT0iOTYiIHI9IjI4IiBmaWxsPSIjQUZBOUVDIiBvcGFjaXR5PSIwLjM1Ii8+PGxpbmUgeDE9IjY2NiIgeTE9IjEyMiIgeDI9IjcwMCIgeTI9IjE1MCIgc3Ryb2tlPSIjMjYyMTVDIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjYzMiIgY3k9Ijk0IiByPSIxNCIgZmlsbD0iI2YzYzQ2YSIvPjxjaXJjbGUgY3g9IjYzMiIgY3k9Ijk0IiByPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjYyMTVDIiBzdHJva2Utd2lkdGg9IjEuNSIgb3BhY2l0eT0iMC40Ii8+PHBhdGggZD0iTTAsMTUwIEMyMDAsMTM0IDQyMCwxNjYgNjQwLDE1MCBDODYwLDEzNCAxMDQwLDE2NiAxMjAwLDE1MCBWMjAwIEgwIFoiIGZpbGw9IiMzQzM0ODkiLz48cGF0aCBkPSJNMCwxODAgQzI0MCwxNjYgNDgwLDE5MiA3MjAsMTc4IEM5NDAsMTY2IDEwOTAsMTg4IDEyMDAsMTc4IFYyMDAgSDAgWiIgZmlsbD0iIzI2MjE1QyIvPjwvc3ZnPg==" alt="Eine Lupe entdeckt die goldene Medaille in der Welle">
+        <div style="padding: 28px 30px;">
+            <h2>🔍 Entdecke die Regel selbst</h2>
+            <div class="entdeck-intro">
+                <p>1. <span class="hl">Wann</span> <b>beginnt</b> der Film?</p>
+                <p>2. Ich weiß nicht, <span class="hl">wann</span> der Film <b>beginnt</b>.</p>
+                <p>3. <span class="hl">Als</span> ich sechs Jahre alt <b>war</b>, bin ich in die Schule gekommen.</p>
+                <p>4. Immer <span class="hl">wenn</span> meine Oma zu Besuch <b>kam</b>, gab es Kuchen.</p>
+                <p>5. <span class="hl">Wenn</span> ich morgen in Hamburg <b>ankomme</b>, rufe ich dich an.</p>
+                <p>6. <span class="hl">Wenn</span> es <b>regnet</b>, bleiben wir zu Hause.</p>
+            </div>
+            <div class="progress-dots">
+                <div class="pdot" id="pdot0"></div>
+                <div class="pdot" id="pdot1"></div>
+                <div class="pdot" id="pdot2"></div>
+                <div class="pdot" id="pdot3"></div>
+                <div class="pdot" id="pdot4"></div>
+            </div>
+
+            <div class="mc-step active" id="mc-step0">
+                <h4>❓ Schritt 1: Sätze 1 und 2 — was macht „wann“?</h4>
+                <div class="mc-options">
+                    <button class="mc-btn" onclick="mcCheck(0, this, false)">Es nennt eine Bedingung.</button>
+                    <button class="mc-btn" onclick="mcCheck(0, this, true)">Es fragt nach der Zeit — direkt (Satz 1) oder indirekt (Satz 2).</button>
+                    <button class="mc-btn" onclick="mcCheck(0, this, false)">Es erzählt etwas aus der Vergangenheit.</button>
+                </div>
+                <div class="mc-feedback" id="mcfb0"></div>
+            </div>
+
+            <div class="mc-step" id="mc-step1">
+                <h4>❓ Schritt 2: Satz 3 — wie oft ist das passiert, und wann?</h4>
+                <div class="mc-options">
+                    <button class="mc-btn" onclick="mcCheck(1, this, true)">Einmal, in der Vergangenheit.</button>
+                    <button class="mc-btn" onclick="mcCheck(1, this, false)">Oft, in der Vergangenheit.</button>
+                    <button class="mc-btn" onclick="mcCheck(1, this, false)">Einmal, in der Zukunft.</button>
+                </div>
+                <div class="mc-feedback" id="mcfb1"></div>
+            </div>
+
+            <div class="mc-step" id="mc-step2">
+                <h4>❓ Schritt 3: Satz 4 steht auch in der Vergangenheit. Warum steht hier trotzdem „wenn“?</h4>
+                <div class="mc-options">
+                    <button class="mc-btn" onclick="mcCheck(2, this, false)">Weil es eine Frage ist.</button>
+                    <button class="mc-btn" onclick="mcCheck(2, this, false)">Weil der Satz mit „immer“ beginnt — das ist ein Fehler.</button>
+                    <button class="mc-btn" onclick="mcCheck(2, this, true)">Weil es oft passiert ist — jedes Mal, wenn die Oma kam.</button>
+                </div>
+                <div class="mc-feedback" id="mcfb2"></div>
+            </div>
+
+            <div class="mc-step" id="mc-step3">
+                <h4>❓ Schritt 4: Satz 5 passiert nur einmal. Warum steht hier nicht „als“?</h4>
+                <div class="mc-options">
+                    <button class="mc-btn" onclick="mcCheck(3, this, true)">Weil es um die Zukunft geht — „als“ gibt es nur für die Vergangenheit.</button>
+                    <button class="mc-btn" onclick="mcCheck(3, this, false)">Weil Hamburg eine Stadt ist.</button>
+                    <button class="mc-btn" onclick="mcCheck(3, this, false)">Weil „als“ am Satzanfang nicht stehen darf.</button>
+                </div>
+                <div class="mc-feedback" id="mcfb3"></div>
+            </div>
+
+            <div class="mc-step" id="mc-step4">
+                <h4>❓ Schritt 5: Wo steht das konjugierte Verb nach „als“ und „wenn“ — und nach „wann“ in Satz 2?</h4>
+                <div class="mc-options">
+                    <button class="mc-btn" onclick="mcCheck(4, this, false)">Auf Position 2, wie im Hauptsatz.</button>
+                    <button class="mc-btn" onclick="mcCheck(4, this, true)">Am Ende — es sind Nebensätze. Nur in der direkten Frage (Satz 1) steht das Verb auf Position 2.</button>
+                    <button class="mc-btn" onclick="mcCheck(4, this, false)">Immer direkt nach dem Subjekt.</button>
+                </div>
+                <div class="mc-feedback" id="mcfb4"></div>
+            </div>
+
+            <div class="regel-karte" id="regelkarte">
+                <h3>📋 Die Regel — wann, als oder wenn?</h3>
+                <ul>
+                    <li><b>wann</b> → <b>Frage</b> nach der Zeit: direkt (<i>Wann kommst du?</i>) oder indirekt (<i>Ich weiß nicht, wann er kommt.</i>)</li>
+                    <li><b>als</b> → <b>einmal</b> in der <b>Vergangenheit</b> (ein Moment oder ein Lebensabschnitt)</li>
+                    <li><b>wenn</b> → <b>mehrmals</b> (auch in der Vergangenheit), <b>Gegenwart und Zukunft</b> (auch einmal), <b>Bedingung</b></li>
+                    <li>Nach <b>als</b>, <b>wenn</b> und im indirekten Fragesatz mit <b>wann</b>: <b>Verb am Ende</b></li>
+                </ul>
+                <div class="rk-example">
+                    <b>Merksatz:</b> Als – <b>einmal damals</b>. Wenn – <b>immer, jetzt, später, falls</b>. Wann – <b>Frage</b>.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TAB 1: REGELN ===== -->
+    <div class="section" id="sec-1">
+        <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJWw7ZnZWwgemllaGVuIGluIGZlc3RlciBPcmRudW5nIOKAlCBkZXIgZ29sZGVuZSBMZWl0dm9nZWwgZ2lidCBkaWUgUmVnZWwgdm9yIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjRUVFREZFIi8+CjxnIGZpbGw9IiMyNjIxNUMiPgo8cGF0aCBkPSJNNTYwLDU4IHExNSwtMTUgMzAsMCBxMTUsLTE1IDMwLDAgbC01LDcgcS0xMCwtMTAgLTI1LDIgcS0xNSwtMTIgLTI1LC0yIFoiLz4KPHBhdGggZD0iTTQ3MCwzNiBxMTQsLTE0IDI4LDAgcTE0LC0xNCAyOCwwIGwtNSw2IHEtOSwtOSAtMjMsMiBxLTE0LC0xMSAtMjMsLTIgWiIvPgo8cGF0aCBkPSJNMzg0LDE4IHExMywtMTMgMjYsMCBxMTMsLTEzIDI2LDAgbC00LDYgcS05LC04IC0yMiwyIHEtMTMsLTEwIC0yMiwtMiBaIi8+CjxwYXRoIGQ9Ik01NjAsMTA0IHExNSwtMTUgMzAsMCBxMTUsLTE1IDMwLDAgbC01LDcgcS0xMCwtMTAgLTI1LDIgcS0xNSwtMTIgLTI1LC0yIFoiLz4KPHBhdGggZD0iTTQ3MCwxMjYgcTE0LC0xNCAyOCwwIHExNCwtMTQgMjgsMCBsLTUsNiBxLTksLTkgLTIzLDIgcS0xNCwtMTEgLTIzLC0yIFoiLz4KPHBhdGggZD0iTTM4NCwxNDQgcTEzLC0xMyAyNiwwIHExMywtMTMgMjYsMCBsLTQsNiBxLTksLTggLTIyLDIgcS0xMywtMTAgLTIyLC0yIFoiLz4KPC9nPgo8cGF0aCBkPSJNNjUyLDgwIHExNywtMTcgMzQsMCBxMTcsLTE3IDM0LDAgbC01LDggcS0xMiwtMTEgLTI5LDIgcS0xNywtMTMgLTI5LC0yIFoiIGZpbGw9IiNmM2M0NmEiLz4KPHBhdGggZD0iTTAsMTQ4IEMyMTAsMTM4IDQ3MCwxNTggNzMwLDE0OSBDOTUwLDE0MSAxMTAwLDE1MyAxMjAwLDE0NyBWMjAwIEgwIFoiIGZpbGw9IiNBRkE5RUMiLz4KPHBhdGggZD0iTTAsMTY4IEMyNTAsMTYwIDUyMCwxNzggNzgwLDE3MCBDMTAwMCwxNjQgMTEyMCwxNzQgMTIwMCwxNzAgVjIwMCBIMCBaIiBmaWxsPSIjNTM0QUI3Ii8+CjxwYXRoIGQ9Ik0wLDE4MiBDMjYwLDE3NiA1MjAsMTkyIDc4MCwxODUgQzEwMDAsMTgwIDExMjAsMTg5IDEyMDAsMTg2IFYyMDAgSDAgWiIgZmlsbD0iIzNDMzQ4OSIvPgo8cGF0aCBkPSJNMCwxOTQgQzI4MCwxOTAgNTYwLDE5OSA4MjAsMTk1IEMxMDIwLDE5MyAxMTMwLDE5NyAxMjAwLDE5NSBWMjAwIEgwIFoiIGZpbGw9IiMyNjIxNUMiLz4KPC9zdmc+Cg==" alt="Vögel ziehen in fester Ordnung — der goldene Leitvogel gibt die Regel vor">
+        <div style="padding: 28px 30px;">
+            <h2>📋 Regeln — wann, als, wenn</h2>
+
+            <div class="ww-grid">
+                <div class="ww-card ww-wann">
+                    <div class="ww-word">wann</div>
+                    <div class="ww-what">Fragewort — man fragt nach der Zeit</div>
+                    <ul>
+                        <li><b>Direkte Frage</b> (Verb auf Position 2):<br><i><b>Wann</b> fährt der nächste Bus?</i></li>
+                        <li><b>Indirekte Frage</b> (Verb am Ende):<br><i>Kannst du mir sagen, <b>wann</b> der nächste Bus fährt?</i></li>
+                    </ul>
+                    <div class="ww-test">Test: Die Antwort ist eine Zeitangabe („um acht“, „morgen“).</div>
+                </div>
+                <div class="ww-card ww-als">
+                    <div class="ww-word">als</div>
+                    <div class="ww-what">einmal — in der Vergangenheit</div>
+                    <ul>
+                        <li><b>Ein Moment:</b><br><i><b>Als</b> das Telefon klingelte, stand ich unter der Dusche.</i></li>
+                        <li><b>Ein Lebensabschnitt</b> (auch wenn er lang war):<br><i><b>Als</b> ich ein Kind war, wohnten wir am Meer.</i></li>
+                    </ul>
+                    <div class="ww-test">Test: Kann man „damals, in diesem Moment“ denken? → als</div>
+                </div>
+                <div class="ww-card ww-wenn">
+                    <div class="ww-word">wenn</div>
+                    <div class="ww-what">alles andere</div>
+                    <ul>
+                        <li><b>Wiederholung</b>, auch in der Vergangenheit:<br><i>Immer <b>wenn</b> ich nach Hause kam, war das Essen fertig.</i></li>
+                        <li><b>Gegenwart und Zukunft</b>, auch einmalig:<br><i><b>Wenn</b> ich morgen ankomme, rufe ich dich an.</i></li>
+                        <li><b>Bedingung</b> (= falls):<br><i><b>Wenn</b> du Hilfe brauchst, sag Bescheid.</i></li>
+                        <li><b>Irreale Bedingung</b> (Konjunktiv II):<br><i><b>Wenn</b> ich mehr Zeit hätte, würde ich mehr lesen.</i></li>
+                    </ul>
+                    <div class="ww-test">Test: Passt „jedes Mal, wenn“ oder „falls“? → wenn</div>
+                </div>
+            </div>
+
+            <h3 class="ww-h3">🧭 Der Entscheidungsweg</h3>
+            <table class="ww-table">
+                <tr><th>Frage</th><th>Antwort</th><th>Wort</th></tr>
+                <tr><td>Wird nach der Zeit gefragt (direkt oder indirekt)?</td><td>ja</td><td><b>wann</b></td></tr>
+                <tr><td>Vergangenheit und nur einmal (Moment oder Lebensabschnitt)?</td><td>ja</td><td><b>als</b></td></tr>
+                <tr><td>Vergangenheit, aber mehrmals?</td><td>ja</td><td><b>wenn</b> (oft mit „immer“, „jedes Mal“)</td></tr>
+                <tr><td>Gegenwart, Zukunft oder Bedingung?</td><td>ja</td><td><b>wenn</b></td></tr>
+            </table>
+
+            <h3 class="ww-h3">⚠️ Typische Fehler</h3>
+            <table class="ww-table">
+                <tr><th>falsch</th><th>richtig</th><th>warum</th></tr>
+                <tr><td class="ww-wrong">Wenn kommst du?</td><td class="ww-right">Wann kommst du?</td><td>Frage → wann</td></tr>
+                <tr><td class="ww-wrong">Wenn ich gestern nach Hause kam, …</td><td class="ww-right">Als ich gestern nach Hause kam, …</td><td>einmal, Vergangenheit → als</td></tr>
+                <tr><td class="ww-wrong">Als ich morgen ankomme, …</td><td class="ww-right">Wenn ich morgen ankomme, …</td><td>„als“ gibt es nicht für die Zukunft</td></tr>
+                <tr><td class="ww-wrong">Als ich klein war, wenn …</td><td class="ww-right">Als ich klein war, …</td><td>ein Lebensabschnitt zählt als „einmal“</td></tr>
+            </table>
+
+            <h3 class="ww-h3">🔁 Tipp: „bei + Nomen“ als Nebensatz</h3>
+            <div class="ww-card ww-tipp">
+                Oft kann man <b>bei + Nomen</b> in einen Nebensatz mit <b>wenn</b> oder <b>als</b> umformen — die Regel bleibt dieselbe:<br>
+                <i><b>Beim Kochen</b> höre ich Radio.</i> → <i><b>Wenn</b> ich koche, höre ich Radio.</i> (immer)<br>
+                <i><b>Bei meiner Ankunft</b> hat es geregnet.</i> → <i><b>Als</b> ich ankam, hat es geregnet.</i> (einmal, Vergangenheit)
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TAB 2: ZUORDNUNG ===== -->
+    <div class="section" id="sec-2">
+        <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFaW5lIFVociB1ZWJlciBkZXIgV2VsbGUg4oCUIGlociBsYW5nZXIgWmVpZ2VyIGdlaHQgaW4gZGllIFdlbGxlbmthbnRlIHVlYmVyIHVuZCB6aWVodCBkaWUgWmVpdCB1ZWJlciBkaWUgTGFuZHNjaGFmdCwgZ29sZGVuIGRlciBNaXR0ZWxwdW5rdCI+CjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI0VFRURGRSIvPgo8cGF0aCBkPSJNMCwxMjAgQzI0MCwxMTIgNDgwLDEyNiA3MjAsMTE2IEM5NDAsMTA4IDEwODAsMTIwIDEyMDAsMTE0IFYyMDAgSDAgWiIgZmlsbD0iI0FGQTlFQyIvPgo8Y2lyY2xlIGN4PSI2MDAiIGN5PSI2NiIgcj0iNDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNDMzQ4OSIgc3Ryb2tlLXdpZHRoPSI3Ii8+CjxsaW5lIHgxPSI2MDAiIHkxPSIyOCIgeDI9IjYwMCIgeTI9IjIyIiBzdHJva2U9IiMzQzM0ODkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjYxOSIgeTE9IjMzIiB4Mj0iNjIyIiB5Mj0iMjgiIHN0cm9rZT0iIzNDMzQ4OSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iNjMzIiB5MT0iNDciIHgyPSI2MzgiIHkyPSI0NCIgc3Ryb2tlPSIjM0MzNDg5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxsaW5lIHgxPSI2MzgiIHkxPSI2NiIgeDI9IjY0NCIgeTI9IjY2IiBzdHJva2U9IiMzQzM0ODkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjYzMyIgeTE9Ijg1IiB4Mj0iNjM4IiB5Mj0iODgiIHN0cm9rZT0iIzNDMzQ4OSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iNjE5IiB5MT0iOTkiIHgyPSI2MjIiIHkyPSIxMDQiIHN0cm9rZT0iIzNDMzQ4OSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iNjAwIiB5MT0iMTA0IiB4Mj0iNjAwIiB5Mj0iMTEwIiBzdHJva2U9IiMzQzM0ODkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjU4MSIgeTE9Ijk5IiB4Mj0iNTc4IiB5Mj0iMTA0IiBzdHJva2U9IiMzQzM0ODkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjU2NyIgeTE9Ijg1IiB4Mj0iNTYyIiB5Mj0iODgiIHN0cm9rZT0iIzNDMzQ4OSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48bGluZSB4MT0iNTYyIiB5MT0iNjYiIHgyPSI1NTYiIHkyPSI2NiIgc3Ryb2tlPSIjM0MzNDg5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxsaW5lIHgxPSI1NjciIHkxPSI0NyIgeDI9IjU2MiIgeTI9IjQ0IiBzdHJva2U9IiMzQzM0ODkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGxpbmUgeDE9IjU4MSIgeTE9IjMzIiB4Mj0iNTc4IiB5Mj0iMjgiIHN0cm9rZT0iIzNDMzQ4OSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KPGxpbmUgeDE9IjYwMCIgeTE9IjY2IiB4Mj0iNjAwIiB5Mj0iNDAiIHN0cm9rZT0iIzI2MjE1QyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTYwMCw2NiBDNjQwLDgwIDcyMCwxMjAgODIwLDEzMiBDOTIwLDE0NCAxMDQwLDE0MCAxMTYwLDEyMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM0MzNDg5IiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8Y2lyY2xlIGN4PSI2MDAiIGN5PSI2NiIgcj0iNyIgZmlsbD0iI2YzYzQ2YSIvPgo8cGF0aCBkPSJNMzIwLDUyIHE5LC03IDE4LDAgTTM1MCw0NCBxOSwtNyAxOCwwIiBmaWxsPSJub25lIiBzdHJva2U9IiM3Rjc3REQiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxwYXRoIGQ9Ik0wLDE1MiBDMjAwLDEzNiA0NjAsMTY4IDcwMCwxNTIgQzkwMCwxNDAgMTA1MCwxNjYgMTIwMCwxNTIgVjIwMCBIMCBaIiBmaWxsPSIjM0MzNDg5Ii8+CjxwYXRoIGQ9Ik0wLDE4MiBDMjQwLDE3MCA1MDAsMTk0IDc2MCwxODIgQzk4MCwxNzAgMTEwMCwxOTIgMTIwMCwxODIgVjIwMCBIMCBaIiBmaWxsPSIjMjYyMTVDIi8+Cjwvc3ZnPgo=" alt="Eine Uhr, deren Zeiger in die Welle übergeht und die Zeit über die Landschaft zieht, golden der Mittelpunkt">
+        <div style="padding: 28px 30px;">
+            <h2>🔀 Zuordnung — welches Wort fehlt?</h2>
+            <div class="control-bar">
+                <div class="btn-row">
+                    <button class="btn" onclick="zuoShow()">Lösungen</button>
+                    <button class="btn" onclick="zuoReset(); timerResetOne(2);">↺ Neu starten</button>
+                </div>
+                <div class="timer-display">
+                    <span class="current-time">⏱ <span id="timer-2">0:00</span></span>
+                    <span class="best-time">🏆 <span id="best-2">--:--</span></span>
+                </div>
+            </div>
+
+            <div class="chip-bank" id="zuo-bank"></div>
+            <div class="categories ww-cats">
+                <div class="category" data-cat="wann">
+                    <h3>❓ wann</h3>
+                    <div class="drop-zone" data-cat="wann"></div>
+                </div>
+                <div class="category" data-cat="als">
+                    <h3>📷 als</h3>
+                    <div class="drop-zone" data-cat="als"></div>
+                </div>
+                <div class="category" data-cat="wenn">
+                    <h3>🔁 wenn</h3>
+                    <div class="drop-zone" data-cat="wenn"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TAB 3: LÜCKENTEXT ===== -->
+    <div class="section" id="sec-3">
+        <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQZXJsZW5rZXR0ZSBkZXIgWmVpdCDDvGJlciBkZW4gV2VsbGVuIOKAlCBlaW5lIFBlcmxlIGZlaGx0Ij4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjRUVFREZFIi8+CjxwYXRoIGQ9Ik0xMDEwLDMyIGEyNCwyNCAwIDEgMCAwLDQwIGEyOCwyOCAwIDAgMSAwLC00MCBaIiBmaWxsPSIjQ0VDQkY2Ii8+CjxwYXRoIGQ9Ik0yNDAsMTEwIEMzNjAsNjAgNTIwLDQ0IDY2MCw1MiBDODAwLDYwIDkyMCw4NCAxMDEwLDExNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTM0QUI3IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8ZyBmaWxsPSIjMjYyMTVDIj4KPGNpcmNsZSBjeD0iMzAwIiBjeT0iODgiIHI9IjE3Ii8+CjxjaXJjbGUgY3g9IjM5MiIgY3k9IjY2IiByPSIxNyIvPgo8Y2lyY2xlIGN4PSI0OTAiIGN5PSI1MiIgcj0iMTciLz4KPGNpcmNsZSBjeD0iNzAwIiBjeT0iNTQiIHI9IjE3Ii8+CjxjaXJjbGUgY3g9IjgwNiIgY3k9IjY4IiByPSIxNyIvPgo8Y2lyY2xlIGN4PSI5MDYiIGN5PSI5MiIgcj0iMTciLz4KPC9nPgo8Y2lyY2xlIGN4PSI1OTYiIGN5PSIxMjgiIHI9IjE3IiBmaWxsPSIjZjNjNDZhIi8+CjxwYXRoIGQ9Ik0xODAsNzAgcTEwLC04IDIwLDAgTTIxMiw1OCBxMTAsLTggMjAsMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTM0QUI3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8cGF0aCBkPSJNMCwxNTIgQzE4MCwxNDAgMzgwLDE2MCA2MDAsMTUwIEM4MjAsMTQwIDEwMjAsMTU4IDEyMDAsMTQ5IFYyMDAgSDAgWiIgZmlsbD0iIzUzNEFCNyIvPgo8cGF0aCBkPSJNMCwxNzAgQzIxMCwxNjIgNDQwLDE4MCA2NjAsMTcxIEM4ODAsMTYyIDEwNTAsMTc4IDEyMDAsMTcwIFYyMDAgSDAgWiIgZmlsbD0iIzNDMzQ4OSIvPgo8cGF0aCBkPSJNMCwxOTAgQzI0MCwxODQgNTAwLDE5OCA3NjAsMTkyIEM5ODAsMTg2IDExMjAsMTk1IDEyMDAsMTkxIFYyMDAgSDAgWiIgZmlsbD0iIzI2MjE1QyIvPgo8L3N2Zz4K" alt="Perlenkette der Zeit über den Wellen — eine Perle fehlt">
+        <div style="padding: 28px 30px;">
+            <h2>✏️ Lückentext — Das alte Foto</h2>
+            <div class="control-bar">
+                <div class="btn-row">
+                    <button class="btn" onclick="fbLtShowLoesung()">Lösungen</button>
+                    <button class="btn" onclick="fbLtReset(); timerResetOne(3);">↺ Neu starten</button>
+                </div>
+                <div class="timer-display">
+                    <span class="current-time">⏱ <span id="timer-3">0:00</span></span>
+                    <span class="best-time">🏆 <span id="best-3">--:--</span></span>
+                </div>
+            </div>
+            <div class="wortbank" id="wortbank-luecken"></div>
+            <div id="lueckenContainer" class="luecken-story">
+                <p>Beim Aufräumen findet Karim in einer Schachtel ein altes Schwarz-Weiß-Foto: eine junge Frau am Strand, neben ihr ein Mann mit Gitarre. „Oma, <input class="blank" data-answer="wann" data-base="wann"> ist dieses Foto entstanden?“, fragt er. Seine Großmutter setzt die Brille auf und lächelt. „Im Sommer 1974. Ich war achtzehn, <input class="blank" data-answer="als" data-base="als"> ich zum ersten Mal ans Meer gefahren bin.“</p>
+                <p>„Und wer ist der Mann?“ – „Das ist Werner. Wir haben uns den ganzen Sommer lang jeden Tag am Strand getroffen. Er hat immer Gitarre gespielt, <input class="blank" data-answer="wenn" data-base="wenn"> die Sonne unterging.“ – „Und <input class="blank" data-answer="wann" data-base="wann"> hast du ihn zum letzten Mal gesehen?“ – „Ende August. <input class="blank" data-answer="Als" data-base="als"> ich nach Hause fahren musste, hat er mir einen Brief versprochen. Aber der Brief kam nie. <input class="blank" data-answer="Wenn" data-base="wenn"> der Briefträger klingelte, bin ich jedes Mal zur Tür gerannt.“</p>
+                <p>Karim dreht das Foto um. Auf der Rückseite steht in blasser Schrift: „Schreib mir, <input class="blank" data-answer="wenn" data-base="wenn"> du zu Hause bist!“ – und darunter eine Adresse. Die Großmutter wird ganz still. „Diese Adresse habe ich nie gesehen“, sagt sie leise. „<input class="blank" data-answer="Als" data-base="als"> ich das Foto bekam, habe ich nie auf die Rückseite geschaut.“</p>
+                <p>„Weißt du noch, <input class="blank" data-answer="wann" data-base="wann"> er Geburtstag hat?“, fragt Karim. „Am dritten August. Das habe ich nie vergessen.“ Karim nimmt sein Handy. „Oma, <input class="blank" data-answer="wenn" data-base="wenn"> du willst, suchen wir ihn – jetzt sofort.“</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TAB 4: TELEFONAT ===== -->
+    <div class="section" id="sec-4">
+        <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJad2VpIFNwcmVjaGJsYXNlbiBiZWdlZ25lbiBzaWNoIMO8YmVyIGRlciBXZWxsZSDigJQgZGllIGdvbGRlbmUgQW50d29ydCI+CjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI0VFRURGRSIvPgo8cGF0aCBkPSJNMTYwLDE1MCBMMzAwLDEwNiBMNDUwLDE1MCBaIiBmaWxsPSIjQ0VDQkY2Ii8+CjxwYXRoIGQ9Ik04NzAsNTAgcTEwLC04IDIwLDAgTTkwMiwzOCBxMTAsLTggMjAsMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTM0QUI3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8ZyBmaWxsPSIjM0MzNDg5Ij4KPHJlY3QgeD0iNDg0IiB5PSIzMCIgd2lkdGg9IjExMiIgaGVpZ2h0PSI1OCIgcng9IjIxIi8+CjxwYXRoIGQ9Ik01MTYsODggbC0xMCwzNCBsMzAsLTM0IFoiLz4KPC9nPgo8ZyBzdHJva2U9IiNDRUNCRjYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KPGxpbmUgeDE9IjUwOCIgeTE9IjUwIiB4Mj0iNTc0IiB5Mj0iNTAiLz4KPGxpbmUgeDE9IjUwOCIgeTE9IjY4IiB4Mj0iNTUyIiB5Mj0iNjgiLz4KPC9nPgo8ZyBmaWxsPSIjZjNjNDZhIj4KPHJlY3QgeD0iNjEyIiB5PSI2MiIgd2lkdGg9IjkwIiBoZWlnaHQ9IjQ4IiByeD0iMTkiLz4KPHBhdGggZD0iTTY3NiwxMTAgbDEyLDMwIGw2LC0zMCBaIi8+CjwvZz4KPHBhdGggZD0iTTAsMTUyIEMxOTAsMTQyIDQwMCwxNjAgNjIwLDE1MSBDODQwLDE0MiAxMDMwLDE1OCAxMjAwLDE1MCBWMjAwIEgwIFoiIGZpbGw9IiM1MzRBQjciLz4KPGNpcmNsZSBjeD0iMjUwIiBjeT0iMTYyIiByPSIzIiBmaWxsPSIjQUZBOUVDIi8+CjxwYXRoIGQ9Ik0wLDE3MiBDMjIwLDE2NCA0NTAsMTgyIDY3MCwxNzIgQzg5MCwxNjQgMTA2MCwxNzggMTIwMCwxNzEgVjIwMCBIMCBaIiBmaWxsPSIjM0MzNDg5Ii8+CjxwYXRoIGQ9Ik0wLDE5MSBDMjQwLDE4NiA1MDAsMTk4IDc2MCwxOTIgQzk4MCwxODggMTEyMCwxOTYgMTIwMCwxOTIgVjIwMCBIMCBaIiBmaWxsPSIjMjYyMTVDIi8+Cjwvc3ZnPgo=" alt="Zwei Sprechblasen begegnen sich über der Welle — die goldene Antwort">
+        <div style="padding: 28px 30px;">
+            <h2>☎️ Telefonat — Lena ruft ihre Mutter an</h2>
+            <div class="control-bar">
+                <div class="btn-row">
+                    <button class="btn" onclick="lkShow('#dlgContainer', 4)">Lösungen</button>
+                    <button class="btn" onclick="lkReset('#dlgContainer'); timerResetOne(4);">↺ Neu starten</button>
+                </div>
+                <div class="timer-display">
+                    <span class="current-time">⏱ <span id="timer-4">0:00</span></span>
+                    <span class="best-time">🏆 <span id="best-4">--:--</span></span>
+                </div>
+            </div>
+            <div class="dlg-story" id="dlgContainer">
+                <p><span class="dlg-who">Mutter:</span> „<input class="lk" data-answer="Wann"> kommst du uns endlich wieder besuchen?“</p>
+                <p><span class="dlg-who">Lena:</span> „Ich weiß noch nicht, <input class="lk" data-answer="wann"> ich Urlaub bekomme.“</p>
+                <p><span class="dlg-who">Mutter:</span> „<input class="lk" data-answer="Als"> du das letzte Mal hier warst, lag noch Schnee.“</p>
+                <p><span class="dlg-who">Lena:</span> „Ich weiß. <input class="lk" data-answer="Wenn"> ich bei euch bin, esse ich immer viel zu viel.“</p>
+                <p><span class="dlg-who">Mutter:</span> „Das ist doch schön! <input class="lk" data-answer="Wenn"> du kommst, backe ich deinen Lieblingskuchen.“</p>
+                <p><span class="dlg-who">Lena:</span> „Den Apfelkuchen? <input class="lk" data-answer="Als"> ich klein war, hast du ihn jeden Sonntag gebacken.“</p>
+                <p><span class="dlg-who">Mutter:</span> „Genau den. Und <input class="lk" data-answer="wann"> hast du deine Prüfung?“</p>
+                <p><span class="dlg-who">Lena:</span> „Am Vierzehnten. <input class="lk" data-answer="Wenn"> ich sie bestehe, nehme ich mir eine Woche frei.“</p>
+                <p><span class="dlg-who">Mutter:</span> „Papa hat sich so gefreut, <input class="lk" data-answer="als"> du ihm letzte Woche geschrieben hast.“</p>
+                <p><span class="dlg-who">Lena:</span> „Sag ihm, ich rufe ihn an, <input class="lk" data-answer="wenn"> ich heute Abend nach Hause komme.“</p>
+                <p><span class="dlg-who">Mutter:</span> „Mache ich. Weißt du schon, <input class="lk" data-answer="wann"> dein Zug ankommt?“</p>
+                <p><span class="dlg-who">Lena:</span> „Noch nicht. <input class="lk" data-answer="Wenn"> ich mehr Zeit hätte, würde ich mit dem Auto kommen.“</p>
+                <p><span class="dlg-who">Mutter:</span> „Lieber nicht! <input class="lk" data-answer="Als"> wir das letzte Mal zusammen mit dem Auto gefahren sind, hast du fast die ganze Zeit geschlafen.“</p>
+                <p><span class="dlg-who">Lena:</span> „Fast! Und immer <input class="lk" data-answer="wenn"> ich wach war, habe ich laut gesungen.“</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TAB 5: UMFORMEN ===== -->
+    <div class="section" id="sec-5">
+        <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJad2VpIEluc2VsbiDDvGJlciBkZXIgV2VsbGUsIGVpbiBnb2xkZW5lciBCcsO8Y2tlbmJvZ2VuIHZlcmJpbmRldCBzaWUg4oCUIGRlciBOZWJlbnNhdHogYmF1dCBkaWUgVmVyYmluZHVuZyI+CjxyZWN0IHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI0VFRURGRSIvPgo8Y2lyY2xlIGN4PSI4ODAiIGN5PSI0NiIgcj0iMjIiIGZpbGw9IiNDRUNCRjYiLz4KPHBhdGggZD0iTTM2MCwxMjAgcTYwLC0zMCAxMjAsMCBaIiBmaWxsPSIjN0Y3N0REIi8+CjxwYXRoIGQ9Ik03MjAsMTIwIHE2MCwtMzAgMTIwLDAgWiIgZmlsbD0iIzdGNzdERCIvPgo8cmVjdCB4PSI0MDQiIHk9IjcyIiB3aWR0aD0iMTQiIGhlaWdodD0iMzAiIGZpbGw9IiM1MzRBQjciLz48cGF0aCBkPSJNMzk4LDcyIGgyNiBsLTEzLC0xNCBaIiBmaWxsPSIjNTM0QUI3Ii8+CjxyZWN0IHg9Ijc4MiIgeT0iNzIiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzMCIgZmlsbD0iIzUzNEFCNyIvPjxwYXRoIGQ9Ik03NzYsNzIgaDI2IGwtMTMsLTE0IFoiIGZpbGw9IiM1MzRBQjciLz4KPHBhdGggZD0iTTQ3MCwxMDQgQzU0MCwzNCA2NjAsMzQgNzMwLDEwNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjNjNDZhIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8bGluZSB4MT0iNjAwIiB5MT0iNTIiIHgyPSI2MDAiIHkyPSIxMDQiIHN0cm9rZT0iI2YzYzQ2YSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CjxsaW5lIHgxPSI1MzYiIHkxPSI2NiIgeDI9IjUzNiIgeTI9IjEwNCIgc3Ryb2tlPSIjZjNjNDZhIiBzdHJva2Utd2lkdGg9IjMiIG9wYWNpdHk9IjAuOCIvPgo8bGluZSB4MT0iNjY0IiB5MT0iNjYiIHgyPSI2NjQiIHkyPSIxMDQiIHN0cm9rZT0iI2YzYzQ2YSIgc3Ryb2tlLXdpZHRoPSIzIiBvcGFjaXR5PSIwLjgiLz4KPHBhdGggZD0iTTMwMCw4NiBxMTAsLTggMjAsMCBNMzMyLDc2IHExMCwtOCAyMCwwIiBmaWxsPSJub25lIiBzdHJva2U9IiM1MzRBQjciIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CjxwYXRoIGQ9Ik0wLDEyMCBDMTkwLDEwNCA0MDAsMTM0IDYyMCwxMjAgQzg0MCwxMDYgMTAyMCwxMzYgMTIwMCwxMjAgVjIwMCBIMCBaIiBmaWxsPSIjNTM0QUI3Ii8+CjxwYXRoIGQ9Ik0wLDE1MCBDMjAwLDEzNiA0NjAsMTY4IDcyMCwxNTIgQzk0MCwxNDAgMTA5MCwxNjYgMTIwMCwxNTIgVjIwMCBIMCBaIiBmaWxsPSIjM0MzNDg5Ii8+CjxwYXRoIGQ9Ik0wLDE4MCBDMjQwLDE2OCA1MDAsMTkyIDc2MCwxODAgQzk4MCwxNzAgMTExMCwxODggMTIwMCwxODAgVjIwMCBIMCBaIiBmaWxsPSIjMjYyMTVDIi8+Cjwvc3ZnPg==" alt="Zwei Inseln über der Welle, ein goldener Brückenbogen verbindet sie — der Nebensatz baut die Verbindung">
+        <div style="padding: 28px 30px;">
+            <h2>🔁 Umformen — aus „bei + Nomen“ wird ein Nebensatz</h2>
+            <div class="control-bar">
+                <div class="btn-row">
+                    <button class="btn" onclick="lkShow('#umfContainer', 5)">Lösungen</button>
+                    <button class="btn" onclick="lkReset('#umfContainer'); timerResetOne(5);">↺ Neu starten</button>
+                </div>
+                <div class="timer-display">
+                    <span class="current-time">⏱ <span id="timer-5">0:00</span></span>
+                    <span class="best-time">🏆 <span id="best-5">--:--</span></span>
+                </div>
+            </div>
+            <div id="umfContainer">
+                <div class="umf-item"><div class="umf-src">Beim Kochen höre ich gern Radio.</div><div class="umf-tgt"><input class="lk" data-answer="Wenn"> ich <input class="lk" data-answer="koche">, höre ich gern Radio.</div></div>
+                <div class="umf-item"><div class="umf-src">Bei meiner Ankunft in Wien hat es geregnet.</div><div class="umf-tgt"><input class="lk" data-answer="Als"> ich in Wien <input class="lk wide" data-answer="ankam" data-alts="angekommen bin">, hat es geregnet.</div></div>
+                <div class="umf-item"><div class="umf-src">Beim Autofahren telefoniere ich nie.</div><div class="umf-tgt"><input class="lk" data-answer="Wenn"> ich Auto <input class="lk" data-answer="fahre">, telefoniere ich nie.</div></div>
+                <div class="umf-item"><div class="umf-src">Bei unserem ersten Treffen war ich sehr nervös.</div><div class="umf-tgt"><input class="lk" data-answer="Als"> wir uns zum ersten Mal <input class="lk wide" data-answer="trafen" data-alts="getroffen haben">, war ich sehr nervös.</div></div>
+                <div class="umf-item"><div class="umf-src">Bei schönem Wetter frühstücken wir auf dem Balkon.</div><div class="umf-tgt"><input class="lk" data-answer="Wenn"> das Wetter schön <input class="lk" data-answer="ist">, frühstücken wir auf dem Balkon.</div></div>
+                <div class="umf-item"><div class="umf-src">Bei meinem Umzug letztes Jahr hat mir mein Bruder geholfen.</div><div class="umf-tgt"><input class="lk" data-answer="Als"> ich letztes Jahr <input class="lk wide" data-answer="umzog" data-alts="umgezogen bin">, hat mir mein Bruder geholfen.</div></div>
+                <div class="umf-item"><div class="umf-src">Beim Lesen im Bett schlafe ich oft ein.</div><div class="umf-tgt"><input class="lk" data-answer="Wenn"> ich im Bett <input class="lk" data-answer="lese">, schlafe ich oft ein.</div></div>
+                <div class="umf-item"><div class="umf-src">Bei der Geburt unseres Sohnes war mein Mann dabei.</div><div class="umf-tgt"><input class="lk" data-answer="Als"> unser Sohn geboren <input class="lk" data-answer="wurde">, war mein Mann dabei.</div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TAB 6: SATZBAU ===== -->
+    <div class="section" id="sec-6">
+        <img class="tab-banner" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDIwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFaW5lIGtsZWluZSBFaXNlbmJhaG4gZsOkaHJ0IGluIGZlc3RlciBSZWloZW5mb2xnZSDDvGJlciBkaWUgV2VsbGUg4oCUIHp1ZXJzdCBkaWUgTG9rLCBkYW5uIGRpZSBXYWdnb25zIj4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iMjAwIiBmaWxsPSIjRUVFREZFIi8+CjxwYXRoIGQ9Ik0xOTAsMzQgYTI0LDI0IDAgMSAwIDAsNDAgYTI4LDI4IDAgMCAxIDAsLTQwIFoiIGZpbGw9IiNDRUNCRjYiLz4KPHBhdGggZD0iTTAsMTQwIEMxODAsMTI2IDM4MCwxNTAgNjAwLDEzOCBDODIwLDEyNiAxMDIwLDE0OCAxMjAwLDEzNyBWMjAwIEgwIFoiIGZpbGw9IiM1MzRBQjciLz4KPGc+CjxyZWN0IHg9IjQwNCIgeT0iMTAwIiB3aWR0aD0iNzIiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjMjYyMTVDIi8+CjxyZWN0IHg9IjUwMCIgeT0iMTAwIiB3aWR0aD0iNzIiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjMjYyMTVDIi8+CjxyZWN0IHg9IjU5NiIgeT0iMTAwIiB3aWR0aD0iNzIiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjMjYyMTVDIi8+CjxsaW5lIHgxPSI0NzYiIHkxPSIxMjAiIHgyPSI1MDAiIHkyPSIxMjAiIHN0cm9rZT0iIzI2MjE1QyIgc3Ryb2tlLXdpZHRoPSI2Ii8+CjxsaW5lIHgxPSI1NzIiIHkxPSIxMjAiIHgyPSI1OTYiIHkyPSIxMjAiIHN0cm9rZT0iIzI2MjE1QyIgc3Ryb2tlLXdpZHRoPSI2Ii8+CjxsaW5lIHgxPSI2NjgiIHkxPSIxMjAiIHgyPSI2OTIiIHkyPSIxMjAiIHN0cm9rZT0iIzI2MjE1QyIgc3Ryb2tlLXdpZHRoPSI2Ii8+CjxwYXRoIGQ9Ik02OTIsMTM0IEw2OTIsODYgTDczMCw4NiBMNzMwLDY0IEw3NjIsNjQgTDc2Miw4NiBMNzg2LDg2IEM4MDAsODYgODA4LDk4IDgwOCwxMTAgTDgwOCwxMzQgWiIgZmlsbD0iIzI2MjE1QyIvPgo8cmVjdCB4PSI3MzYiIHk9IjcwIiB3aWR0aD0iMjAiIGhlaWdodD0iMTYiIHJ4PSIzIiBmaWxsPSIjMjYyMTVDIi8+CjxyZWN0IHg9IjcwMCIgeT0iOTQiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMCIgcng9IjQiIGZpbGw9IiNmM2M0NmEiLz4KPGNpcmNsZSBjeD0iNDI2IiBjeT0iMTM4IiByPSI5IiBmaWxsPSIjM0MzNDg5Ii8+PGNpcmNsZSBjeD0iNDU2IiBjeT0iMTM4IiByPSI5IiBmaWxsPSIjM0MzNDg5Ii8+CjxjaXJjbGUgY3g9IjUyMiIgY3k9IjEzOCIgcj0iOSIgZmlsbD0iIzNDMzQ4OSIvPjxjaXJjbGUgY3g9IjU1MiIgY3k9IjEzOCIgcj0iOSIgZmlsbD0iIzNDMzQ4OSIvPgo8Y2lyY2xlIGN4PSI2MTgiIGN5PSIxMzgiIHI9IjkiIGZpbGw9IiMzQzM0ODkiLz48Y2lyY2xlIGN4PSI2NDgiIGN5PSIxMzgiIHI9IjkiIGZpbGw9IiMzQzM0ODkiLz4KPGNpcmNsZSBjeD0iNzE0IiBjeT0iMTM4IiByPSIxMCIgZmlsbD0iIzNDMzQ4OSIvPjxjaXJjbGUgY3g9Ijc4MiIgY3k9IjEzOCIgcj0iMTAiIGZpbGw9IiMzQzM0ODkiLz4KPGNpcmNsZSBjeD0iNzc0IiBjeT0iNTIiIHI9IjciIGZpbGw9IiNDRUNCRjYiLz4KPGNpcmNsZSBjeD0iNzkwIiBjeT0iMzYiIHI9IjEwIiBmaWxsPSIjQ0VDQkY2Ii8+CjxjaXJjbGUgY3g9IjgxMiIgY3k9IjE4IiByPSIxMyIgZmlsbD0iI0NFQ0JGNiIvPgo8L2c+CjxwYXRoIGQ9Ik0yODAsNjYgcTEwLC04IDIwLDAgTTMxMiw1NCBxMTAsLTggMjAsMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTM0QUI3IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8cGF0aCBkPSJNMCwxNjQgQzIxMCwxNTQgNDQwLDE3NiA2NjAsMTY0IEM4ODAsMTU0IDEwNTAsMTc0IDEyMDAsMTYzIFYyMDAgSDAgWiIgZmlsbD0iIzNDMzQ4OSIvPgo8cGF0aCBkPSJNMCwxODggQzI0MCwxODAgNTAwLDE5NiA3NjAsMTg5IEM5ODAsMTgzIDExMTAsMTkzIDEyMDAsMTg4IFYyMDAgSDAgWiIgZmlsbD0iIzI2MjE1QyIvPgo8L3N2Zz4K" alt="Eine kleine Eisenbahn fährt in fester Reihenfolge über die Welle — zuerst die Lok, dann die Waggons">
+        <div style="padding: 28px 30px;">
+            <h2>🧩 Satzbau — Sätze mit wann, als und wenn</h2>
+            <div class="control-bar">
+                <div class="btn-row">
+                    <button class="btn" onclick="sbShowAll()">Lösungen</button>
+                    <button class="btn" onclick="resetSatzbau(); timerResetOne(6);">↺ Neu starten</button>
+                </div>
+                <div class="timer-display">
+                    <span class="current-time">⏱ <span id="timer-6">0:00</span></span>
+                    <span class="best-time">🏆 <span id="best-6">--:--</span></span>
+                </div>
+            </div>
+            <div id="satzbauContainer"></div>
+        </div>
+    </div>
+
+    <div class="author-footer">
+        <span class="author-name">&copy; Frank Burkert</span> &middot; DaF-Materialien &middot;
+        <a href="mailto:unterricht@frankburkert-daf.de">unterricht@frankburkert-daf.de</a>
+    </div>
+
+</div><!-- /container -->
+
+<script>
+/* ========================================= */
+/*  TAB NAVIGATION                           */
+/* ========================================= */
+function showSection(idx) {
+    document.querySelectorAll('.section').forEach(function(s, i) { s.classList.toggle('active', i === idx); });
+    document.querySelectorAll('.nav-btn').forEach(function(b, i) { b.classList.toggle('active', i === idx); });
+}
+
+/* ========================================= */
+/*  HELPER                                   */
+/* ========================================= */
+function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+}
+
+/* ========================================= */
+/*  TIMER SYSTEM (Skill-Pattern)             */
+/* ========================================= */
+var TIMER_PREFIX = 'wann-als-wenn_';
+var timerStarted = [false, false, false, false, false, false, false];
+var timerRunning = [false, false, false, false, false, false, false];
+var timerSeconds = [0, 0, 0, 0, 0, 0, 0];
+var timerIntervals = [null, null, null, null, null, null, null];
+
+function timerAutoStart(n) {
+    if (timerStarted[n]) return;
+    timerStarted[n] = true;
+    timerRunning[n] = true;
+    timerIntervals[n] = setInterval(function() {
+        timerSeconds[n]++;
+        var el = document.getElementById('timer-' + n);
+        if (el) el.textContent = fmtTime(timerSeconds[n]);
+    }, 1000);
+}
+
+function timerStop(n) {
+    if (!timerRunning[n]) return;
+    clearInterval(timerIntervals[n]);
+    timerRunning[n] = false;
+    var best = parseInt(localStorage.getItem(TIMER_PREFIX + n) || '999999');
+    if (timerSeconds[n] > 0 && timerSeconds[n] < best) {
+        localStorage.setItem(TIMER_PREFIX + n, timerSeconds[n]);
+        var el = document.getElementById('best-' + n);
+        if (el) el.textContent = fmtTime(timerSeconds[n]);
+    }
+}
+
+function timerResetOne(n) {
+    clearInterval(timerIntervals[n]);
+    timerRunning[n] = false;
+    timerStarted[n] = false;
+    timerSeconds[n] = 0;
+    var el = document.getElementById('timer-' + n);
+    if (el) el.textContent = '0:00';
+}
+
+function fmtTime(s) {
+    return Math.floor(s / 60) + ':' + (s % 60 < 10 ? '0' : '') + (s % 60);
+}
+
+function loadBestTimes() {
+    for (var i = 2; i <= 6; i++) {
+        var v = localStorage.getItem(TIMER_PREFIX + i);
+        if (v) {
+            var el = document.getElementById('best-' + i);
+            if (el) el.textContent = fmtTime(parseInt(v));
+        }
+    }
+}
+
+/* ========================================= */
+/*  MC-SYSTEM (Entdeckungs-Tab)              */
+/* ========================================= */
+var mcDone = [false, false, false, false, false];
+
+function mcCheck(step, btn, correct) {
+    var btns = btn.parentElement.querySelectorAll('.mc-btn');
+    btns.forEach(function(b) { b.disabled = true; b.classList.remove('correct', 'wrong'); });
+    var fb = document.getElementById('mcfb' + step);
+    if (correct) {
+        btn.classList.add('correct');
+        fb.textContent = '\u2713 Richtig! Weiter zum nächsten Schritt.';
+        fb.className = 'mc-feedback ok';
+        mcDone[step] = true;
+        document.getElementById('pdot' + step).classList.add('done');
+        setTimeout(function() {
+            var next = document.getElementById('mc-step' + (step + 1));
+            if (next) { next.classList.add('active'); }
+            else { document.getElementById('regelkarte').style.display = 'block'; }
+        }, 700);
+    } else {
+        btn.classList.add('wrong');
+        fb.textContent = '\u2717 Nicht ganz — schau nochmal genau hin und versuche es erneut.';
+        fb.className = 'mc-feedback err';
+        setTimeout(function() {
+            btns.forEach(function(b) { b.disabled = false; b.classList.remove('wrong', 'correct'); });
+            fb.textContent = '';
+            fb.className = 'mc-feedback';
+        }, 1400);
+    }
+}
+
+/* ========================================= */
+/*  LIVE CHECK                               */
+/* ========================================= */
+function liveCheck(inp) {
+    var ans = inp.dataset.answer || '';
+    var alts = inp.dataset.alts ? inp.dataset.alts.split('|') : [];
+    var allValid = [ans].concat(alts);
+    var caseSensitive = ans.charAt(0) === ans.charAt(0).toUpperCase()
+                     && ans.charAt(0) !== ans.charAt(0).toLowerCase();
+    var val = inp.value.trim();
+    var cmpVal = caseSensitive ? val : val.toLowerCase();
+    var cmpValid = allValid.map(function(a) { return caseSensitive ? a : a.toLowerCase(); });
+    inp.classList.remove('correct', 'wrong');
+    if (!cmpVal) return;
+    if (cmpValid.indexOf(cmpVal) !== -1) {
+        inp.classList.add('correct');
+        return;
+    }
+    for (var i = 0; i < cmpValid.length; i++) {
+        if (cmpValid[i].indexOf(cmpVal) === 0) return;
+    }
+    inp.classList.add('wrong');
+}
+
+function checkAllInputs(secSelector, timerIdx) {
+    var inputs = document.querySelectorAll(secSelector);
+    var allCorrect = inputs.length > 0;
+    inputs.forEach(function(inp) {
+        if (!inp.classList.contains('correct')) allCorrect = false;
+    });
+    if (allCorrect) timerStop(timerIdx);
+}
+
+/* ========================================= */
+/*  SECTION 2: ZUORDNUNG                     */
+/* ========================================= */
+var ZUO_ITEMS = [
+    { word: "___ fährt der letzte Bus?", cat: "wann" },
+    { word: "Kannst du mir sagen, ___ das Museum öffnet?", cat: "wann" },
+    { word: "Ich habe vergessen, ___ wir uns treffen.", cat: "wann" },
+    { word: "___ hast du Geburtstag?", cat: "wann" },
+    { word: "Weißt du, ___ der Kurs beginnt?", cat: "wann" },
+    { word: "___ ich 2019 nach Berlin kam, sprach ich kein Wort Deutsch.", cat: "als" },
+    { word: "___ das Telefon klingelte, stand ich unter der Dusche.", cat: "als" },
+    { word: "___ ich ein Kind war, hatten wir einen Hund.", cat: "als" },
+    { word: "Er war erst achtzehn, ___ er sein erstes Auto kaufte.", cat: "als" },
+    { word: "Wir waren sehr glücklich, ___ unsere Tochter geboren wurde.", cat: "als" },
+    { word: "___ ich morgen früh ankomme, rufe ich dich an.", cat: "wenn" },
+    { word: "Immer ___ es regnete, spielten wir drinnen Karten.", cat: "wenn" },
+    { word: "___ ich mehr Zeit hätte, würde ich Gitarre lernen.", cat: "wenn" },
+    { word: "___ du willst, koche ich heute.", cat: "wenn" },
+    { word: "Jedes Mal, ___ ich ihn besuche, zeigt er mir neue Fotos.", cat: "wenn" }
+];
+
+var draggedChip = null;
+
+function zuoInit() {
+    var bank = document.getElementById('zuo-bank');
+    bank.innerHTML = '';
+    document.querySelectorAll('#sec-2 .drop-zone').forEach(function(z) { z.innerHTML = ''; });
+
+    shuffle(ZUO_ITEMS).forEach(function(item) {
+        var chip = document.createElement('div');
+        chip.className = 'chip';
+        chip.textContent = item.word;
+        chip.dataset.cat = item.cat;
+        chip.draggable = true;
+
+        chip.addEventListener('dragstart', function(e) {
+            draggedChip = chip;
+            e.dataTransfer.setData('text/plain', '');
+            setTimeout(function() { chip.style.opacity = '0.4'; }, 0);
+        });
+        chip.addEventListener('dragend', function() {
+            chip.style.opacity = '';
+            draggedChip = null;
+            colorAllZuoChips();
+        });
+        chip.addEventListener('click', function() {
+            if (chip.classList.contains('selected')) {
+                chip.classList.remove('selected');
+                return;
+            }
+            document.querySelectorAll('#sec-2 .chip.selected').forEach(function(c) { c.classList.remove('selected'); });
+            chip.classList.add('selected');
+        });
+        bank.appendChild(chip);
+    });
+
+    function registerZuoZone(zone) {
+        zone.addEventListener('dragover', function(e) { e.preventDefault(); zone.classList.add('dragover'); });
+        zone.addEventListener('dragleave', function(e) {
+            if (!zone.contains(e.relatedTarget)) zone.classList.remove('dragover');
+        });
+        zone.addEventListener('drop', function(e) {
+            e.preventDefault();
+            zone.classList.remove('dragover');
+            if (!draggedChip) return;
+            zone.appendChild(draggedChip);
+            draggedChip = null;
+            timerAutoStart(2);
+            colorAllZuoChips();
+        });
+        zone.addEventListener('click', function(e) {
+            var sel = document.querySelector('#sec-2 .chip.selected');
+            if (sel) {
+                zone.appendChild(sel);
+                sel.classList.remove('selected');
+                timerAutoStart(2);
+                colorAllZuoChips();
+            }
+        });
+    }
+
+    document.querySelectorAll('#sec-2 .drop-zone').forEach(registerZuoZone);
+
+    bank.addEventListener('dragover', function(e) { e.preventDefault(); });
+    bank.addEventListener('drop', function(e) {
+        e.preventDefault();
+        if (!draggedChip) return;
+        bank.appendChild(draggedChip);
+        draggedChip = null;
+        colorAllZuoChips();
+    });
+    bank.addEventListener('click', function(e) {
+        if (e.target === bank) {
+            var sel = document.querySelector('#sec-2 .chip.selected');
+            if (sel) { bank.appendChild(sel); sel.classList.remove('selected'); colorAllZuoChips(); }
+        }
+    });
+}
+
+function colorAllZuoChips() {
+    document.querySelectorAll('#sec-2 .chip').forEach(function(chip) {
+        var zone = chip.closest('.drop-zone');
+        chip.classList.remove('correct', 'wrong');
+        if (zone) {
+            chip.classList.add(chip.dataset.cat === zone.dataset.cat ? 'correct' : 'wrong');
+        }
+    });
+    checkZuoAllOk();
+}
+
+function checkZuoAllOk() {
+    var bank = document.getElementById('zuo-bank');
+    if (bank.querySelectorAll('.chip').length > 0) return;
+    var chips = document.querySelectorAll('#sec-2 .drop-zone .chip');
+    var allOk = chips.length > 0;
+    chips.forEach(function(c) { if (!c.classList.contains('correct')) allOk = false; });
+    if (allOk) timerStop(2);
+}
+
+function zuoShow() {
+    document.querySelectorAll('#sec-2 .chip').forEach(function(chip) {
+        var zone = document.querySelector('#sec-2 .drop-zone[data-cat="' + chip.dataset.cat + '"]');
+        zone.appendChild(chip);
+        chip.classList.remove('wrong', 'selected');
+        chip.classList.add('correct');
+    });
+    timerStop(2);
+}
+
+function zuoReset() {
+    zuoInit();
+}
+
+/* ========================================= */
+/*  SECTION 3: LÜCKENÜBUNG                   */
+/* ========================================= */
+/*  TAB 4 + 5: EINSETZEN (Telefonat, Umformen) */
+/* ========================================= */
+function lkTab(inp) { return inp.closest('#dlgContainer') ? 4 : 5; }
+function lkSel(t) { return (t === 4 ? '#dlgContainer' : '#umfContainer') + ' input.lk'; }
+function lkInit() {
+    document.querySelectorAll('input.lk').forEach(function(inp) {
+        inp.autocomplete = 'off'; inp.spellcheck = false; inp.setAttribute('autocapitalize', 'off');
+        inp.addEventListener('input', function() {
+            var t = lkTab(inp);
+            var h = inp.nextElementSibling;
+            if (h && h.classList.contains('lk-hint')) h.remove();
+            liveCheck(inp); timerAutoStart(t); checkAllInputs(lkSel(t), t);
+        });
+    });
+}
+function lkShow(sel, t) {
+    timerStop(t);
+    document.querySelectorAll(sel + ' input.lk').forEach(function(inp) {
+        var h = inp.nextElementSibling;
+        if (h && h.classList.contains('lk-hint')) h.remove();
+        if (!inp.classList.contains('correct')) {
+            inp.classList.add('wrong');
+            var hint = document.createElement('span');
+            hint.className = 'lk-hint';
+            hint.textContent = inp.dataset.answer;
+            inp.insertAdjacentElement('afterend', hint);
+        }
+    });
+}
+function lkReset(sel) {
+    document.querySelectorAll(sel + ' input.lk').forEach(function(inp) {
+        inp.value = ''; inp.classList.remove('correct', 'wrong');
+        var h = inp.nextElementSibling;
+        if (h && h.classList.contains('lk-hint')) h.remove();
+    });
+}
+
+/* ========================================= */
+/*  SECTION 4: SATZBAU (Skill-Pattern)       */
+/* ========================================= */
+var sbDragged = null;
+
+var satzbauData = [
+  { parts: ["als", "ich", "zum", "ersten", "Mal", "in", "Berlin", "war", ",", "habe", "ich", "mich", "sofort", "verliebt"],
+    valid: [["als", "ich", "zum", "ersten", "Mal", "in", "Berlin", "war", ",", "habe", "ich", "mich", "sofort", "verliebt"]],
+    punct: "." },
+  { parts: ["wenn", "ich", "morgen", "Nachmittag", "Zeit", "habe", ",", "helfe", "ich", "dir", "gern", "beim", "Umzug"],
+    valid: [["wenn", "ich", "morgen", "Nachmittag", "Zeit", "habe", ",", "helfe", "ich", "dir", "gern", "beim", "Umzug"]],
+    punct: "." },
+  { parts: ["ich", "weiß", "leider", "immer", "noch", "nicht", ",", "wann", "der", "Deutschkurs", "im", "Herbst", "beginnt"],
+    valid: [["ich", "weiß", "leider", "immer", "noch", "nicht", ",", "wann", "der", "Deutschkurs", "im", "Herbst", "beginnt"]],
+    punct: "." },
+  { parts: ["immer", "wenn", "meine", "Oma", "uns", "am", "Sonntag", "besuchte", ",", "brachte", "sie", "Schokolade", "mit"],
+    valid: [["immer", "wenn", "meine", "Oma", "uns", "am", "Sonntag", "besuchte", ",", "brachte", "sie", "Schokolade", "mit"]],
+    punct: "." },
+  { parts: ["wann", "hast", "du", "eigentlich", "deine", "Eltern", "in", "Hamburg", "zum", "letzten", "Mal", "besucht"],
+    valid: [["wann", "hast", "du", "eigentlich", "deine", "Eltern", "in", "Hamburg", "zum", "letzten", "Mal", "besucht"]],
+    punct: "?" },
+  { parts: ["meine", "Eltern", "waren", "damals", "noch", "sehr", "jung", ",", "als", "sie", "in", "Rom", "heirateten"],
+    valid: [["meine", "Eltern", "waren", "damals", "noch", "sehr", "jung", ",", "als", "sie", "in", "Rom", "heirateten"]],
+    punct: "." },
+  { parts: ["wenn", "ich", "mehr", "Geld", "hätte", ",", "würde", "ich", "mir", "ein", "Haus", "am", "Meer", "kaufen"],
+    valid: [["wenn", "ich", "mehr", "Geld", "hätte", ",", "würde", "ich", "mir", "ein", "Haus", "am", "Meer", "kaufen"]],
+    punct: "." },
+  { parts: ["kannst", "du", "mir", "bitte", "sagen", ",", "wann", "genau", "der", "Zug", "aus", "München", "ankommt"],
+    valid: [["kannst", "du", "mir", "bitte", "sagen", ",", "wann", "genau", "der", "Zug", "aus", "München", "ankommt"]],
+    punct: "?" }
+];
+
+function getSbCursor() {
+    var c = document.getElementById('sb-insert-cursor');
+    if (!c) {
+        c = document.createElement('div');
+        c.id = 'sb-insert-cursor';
+        c.style.cssText = 'width:3px;min-height:32px;background:#e67e22;border-radius:2px;align-self:stretch;pointer-events:none;flex-shrink:0;';
+    }
+    return c;
+}
+
+function getSbInsertPos(zone, clientX) {
+    var chips = Array.from(zone.querySelectorAll('.chip'));
+    for (var i = 0; i < chips.length; i++) {
+        var r = chips[i].getBoundingClientRect();
+        if (clientX < r.left + r.width / 2) return chips[i];
+    }
+    return null;
+}
+
+function sbCapitalize(str) {
+    return str.charAt(0).toUpperCase() + str.slice(1);
+}
+
+function sbUpdateCapitalization(row) {
+    var chips = Array.from(row.querySelectorAll('.chip'));
+    chips.forEach(function(c, i) {
+        var orig = c.dataset.orig;
+        if (orig === ',' || orig === ';') return;
+        var isProper = orig.charAt(0) === orig.charAt(0).toUpperCase()
+                    && orig.charAt(0) !== orig.charAt(0).toLowerCase();
+        if (isProper) {
+            c.textContent = orig;
+        } else {
+            c.textContent = (i === 0) ? sbCapitalize(orig) : orig;
+        }
+    });
+}
+
+function sbMakeChip(word) {
+    var chip = document.createElement('div');
+    chip.className = 'chip';
+    if (word === ',' || word === ';') chip.classList.add('sb-chip', 'punct-chip');
+    chip.textContent = word;
+    chip.dataset.orig = word;
+    chip.draggable = true;
+
+    chip.addEventListener('dragstart', function(e) {
+        sbDragged = chip;
+        timerAutoStart(6);
+        e.dataTransfer.setData('text/plain', '');
+        setTimeout(function() { chip.style.opacity = '0.4'; }, 0);
+    });
+    chip.addEventListener('dragend', function() {
+        chip.style.opacity = '';
+        sbDragged = null;
+        var c = document.getElementById('sb-insert-cursor');
+        if (c && c.parentNode) c.parentNode.removeChild(c);
+    });
+    return chip;
+}
+
+function sbRegisterZone(zone, idx) {
+    zone.addEventListener('dragover', function(e) {
+        e.preventDefault();
+        if (!sbDragged) return;
+        var cursor = getSbCursor();
+        var before = getSbInsertPos(zone, e.clientX);
+        if (before) zone.insertBefore(cursor, before);
+        else zone.appendChild(cursor);
+    });
+
+    zone.addEventListener('dragleave', function(e) {
+        if (!zone.contains(e.relatedTarget)) {
+            var c = document.getElementById('sb-insert-cursor');
+            if (c && c.parentNode === zone) zone.removeChild(c);
+        }
+    });
+
+    zone.addEventListener('drop', function(e) {
+        e.preventDefault();
+        if (!sbDragged) return;
+        var cursor = document.getElementById('sb-insert-cursor');
+        if (cursor && cursor.parentNode === zone) {
+            zone.insertBefore(sbDragged, cursor);
+            zone.removeChild(cursor);
+        } else {
+            zone.appendChild(sbDragged);
+        }
+        sbDragged = null;
+        var row = document.getElementById('sb-row-' + idx);
+        sbUpdateCapitalization(row);
+        sbCheckAuto(idx);
+    });
+}
+
+function sbColorRow(idx) {
+    var row = document.getElementById('sb-row-' + idx);
+    var chips = Array.from(row.querySelectorAll('.chip'));
+    var order = chips.map(function(c) { return c.dataset.orig; });
+    var ok = satzbauData[idx].valid.some(function(v) {
+        return JSON.stringify(v) === JSON.stringify(order);
+    });
+    chips.forEach(function(c) {
+        c.classList.remove('correct', 'incorrect');
+        c.classList.add(ok ? 'correct' : 'incorrect');
+    });
+    var existing = row.querySelector('.sb-punkt');
+    if (existing) existing.parentNode.removeChild(existing);
+    if (ok) {
+        var punkt = document.createElement('span');
+        punkt.className = 'sb-punkt';
+        punkt.textContent = satzbauData[idx].punct || '.';
+        row.appendChild(punkt);
+    }
+    return ok;
+}
+
+function sbCheckAuto(idx) {
+    var bank = document.getElementById('sb-bank-' + idx);
+    var row = document.getElementById('sb-row-' + idx);
+    var fb = document.getElementById('sb-fb-' + idx);
+
+    if (bank.querySelectorAll('.chip').length > 0) {
+        row.querySelectorAll('.chip').forEach(function(c) {
+            c.classList.remove('correct', 'incorrect');
+        });
+        row.classList.remove('correct', 'incorrect');
+        fb.textContent = '';
+        return;
+    }
+
+    setTimeout(function() {
+        timerAutoStart(6);
+        var ok = sbColorRow(idx);
+        if (ok) {
+            row.classList.add('correct'); row.classList.remove('incorrect');
+            fb.className = 'satzbau-feedback correct';
+            fb.textContent = '✓ Korrekt!';
+            sbCheckAllDone();
+        } else {
+            row.classList.add('incorrect'); row.classList.remove('correct');
+            fb.className = 'satzbau-feedback incorrect';
+            fb.textContent = '✗ Falsche Reihenfolge – verschiebe die Chips!';
+        }
+    }, 500);
+}
+
+function sbCheckAllDone() {
+    var allOk = satzbauData.every(function(_, i) {
+        var row = document.getElementById('sb-row-' + i);
+        return row && row.classList.contains('correct');
+    });
+    if (allOk) timerStop(6);
+}
+
+function sbShowSolution(idx) {
+    var bank = document.getElementById('sb-bank-' + idx);
+    var row = document.getElementById('sb-row-' + idx);
+    var fb = document.getElementById('sb-fb-' + idx);
+    var solution = satzbauData[idx].valid[0];
+
+    var allChips = {};
+    Array.from(bank.querySelectorAll('.chip')).forEach(function(c) { allChips[c.dataset.orig] = c; });
+    Array.from(row.querySelectorAll('.chip')).forEach(function(c) { allChips[c.dataset.orig] = c; });
+
+    while (bank.firstChild) bank.removeChild(bank.firstChild);
+    while (row.firstChild) row.removeChild(row.firstChild);
+
+    solution.forEach(function(word, i) {
+        var chip = allChips[word];
+        if (chip) {
+            if (word !== ',' && word !== ';') {
+                chip.textContent = (i === 0) ? sbCapitalize(word) : word;
+            }
+            chip.classList.remove('correct', 'incorrect');
+            row.appendChild(chip);
+        }
+    });
+
+    fb.textContent = '';
+    setTimeout(function() { sbCheckAuto(idx); }, 100);
+}
+
+function sbResetOne(idx) {
+    var bank = document.getElementById('sb-bank-' + idx);
+    var row = document.getElementById('sb-row-' + idx);
+    var fb = document.getElementById('sb-fb-' + idx);
+    while (bank.firstChild) bank.removeChild(bank.firstChild);
+    while (row.firstChild) row.removeChild(row.firstChild);
+    row.classList.remove('correct', 'incorrect');
+    fb.textContent = '';
+    fb.className = 'satzbau-feedback';
+    var parts = satzbauData[idx].parts.slice();
+    for (var i = parts.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = parts[i]; parts[i] = parts[j]; parts[j] = tmp;
+    }
+    parts.forEach(function(word) { bank.appendChild(sbMakeChip(word)); });
+}
+
+function initSatzbau() {
+    var container = document.getElementById('satzbauContainer');
+    container.innerHTML = '';
+    satzbauData.forEach(function(ex, idx) {
+        var item = document.createElement('div');
+        item.className = 'satzbau-item';
+
+
+        var bank = document.createElement('div');
+        bank.className = 'chips-container';
+        bank.id = 'sb-bank-' + idx;
+
+        var row = document.createElement('div');
+        row.className = 'sentence-builder';
+        row.id = 'sb-row-' + idx;
+
+        var fb = document.createElement('div');
+        fb.className = 'satzbau-feedback';
+        fb.id = 'sb-fb-' + idx;
+
+        var parts = ex.parts.slice();
+        for (var i = parts.length - 1; i > 0; i--) {
+            var j = Math.floor(Math.random() * (i + 1));
+            var tmp = parts[i]; parts[i] = parts[j]; parts[j] = tmp;
+        }
+        parts.forEach(function(word) { bank.appendChild(sbMakeChip(word)); });
+
+        sbRegisterZone(bank, idx);
+        sbRegisterZone(row, idx);
+
+        var btnRow = document.createElement('div');
+        btnRow.className = 'sb-btn-row';
+        var btnS = document.createElement('button');
+        btnS.textContent = 'Lösen';
+        btnS.className = 'btn-satzbau';
+        btnS.onclick = (function(i){ return function(){ sbShowSolution(i); }; })(idx);
+        var btnR = document.createElement('button');
+        btnR.textContent = 'Neustart';
+        btnR.className = 'btn-satzbau';
+        btnR.onclick = (function(i){ return function(){ sbResetOne(i); }; })(idx);
+        btnRow.appendChild(btnS);
+        btnRow.appendChild(btnR);
+
+        item.appendChild(bank);
+        item.appendChild(row);
+        item.appendChild(fb);
+        item.appendChild(btnRow);
+        container.appendChild(item);
+    });
+}
+
+function sbShowAll() {
+    timerStop(6);
+    satzbauData.forEach(function(_, idx) { sbShowSolution(idx); });
+}
+
+function resetSatzbau() { initSatzbau(); }
+
+/* ========================================= */
+/*  INIT                                     */
+/* ========================================= */
+zuoInit();
+lkInit();
+initSatzbau();
+loadBestTimes();
+</script>
+
+<script>
+/* ── Gerüst-Modus Add-on (B1+) — additiv generiert. Mischt row/parts zur Laufzeit in satzbauData,
+   hüllt Init/Lösung/Reset. Original-Logik für Sätze ohne row bleibt unberührt. */
+(function(){
+  var CFG = {"bank":"sb-bank-","row":"sb-row-","fb":"sb-fb-","caps":true,"click":true,"tab":6};
+  var SBGAP = [{"i": 0, "row": ["_", "ich", "_", "_", "Mal", "_", "_", "war", "_", "_", "ich", "_", "_", "_"], "parts": ["als", "zum", "ersten", "in", "Berlin", ",", "habe", "mich", "sofort", "verliebt"]}, {"i": 1, "row": ["_", "ich", "_", "_", "Zeit", "_", "_", "helfe", "_", "_", "gern", "_", "_"], "parts": ["wenn", "morgen", "Nachmittag", "habe", ",", "ich", "dir", "beim", "Umzug"]}, {"i": 2, "row": ["_", "weiß", "_", "_", "noch", "_", "_", "_", "_", "_", "im", "_", "_"], "parts": ["ich", "leider", "immer", "nicht", ",", "wann", "der", "Deutschkurs", "Herbst", "beginnt"]}, {"i": 3, "row": ["_", "_", "_", "_", "uns", "_", "_", "besuchte", "_", "_", "sie", "_", "_"], "parts": ["immer", "wenn", "meine", "Oma", "am", "Sonntag", ",", "brachte", "Schokolade", "mit"]}, {"i": 4, "row": ["_", "hast", "_", "_", "deine", "_", "_", "Hamburg", "_", "_", "Mal", "_"], "parts": ["wann", "du", "eigentlich", "Eltern", "in", "zum", "letzten", "besucht"]}, {"i": 5, "row": ["_", "Eltern", "_", "_", "noch", "_", "_", "_", "_", "_", "in", "_", "_"], "parts": ["meine", "waren", "damals", "sehr", "jung", ",", "als", "sie", "Rom", "heirateten"]}, {"i": 6, "row": ["_", "ich", "_", "_", "hätte", "_", "_", "ich", "_", "_", "Haus", "_", "_", "_"], "parts": ["wenn", "mehr", "Geld", ",", "würde", "mir", "ein", "am", "Meer", "kaufen"]}, {"i": 7, "row": ["_", "du", "_", "_", "sagen", "_", "_", "genau", "_", "_", "aus", "_", "_"], "parts": ["kannst", "mir", "bitte", ",", "wann", "der", "Zug", "München", "ankommt"]}];
+  SBGAP.forEach(function(g){ var ex = satzbauData[g.i]; if (!ex) return;
+    ex.row = g.row; ex.parts = g.parts;
+    if (typeof ex.valid[0] === "string") ex.valid = [ex.valid];
+  });
+  if (typeof window.sbDragged === "undefined") window.sbDragged = null;
+  function bankEl(i){ return document.getElementById(CFG.bank + i); }
+  function rowEl(i){ return document.getElementById(CFG.row + i); }
+  function fbEl(i){ return document.getElementById(CFG.fb + i); }
+  function cap(w){ return w.charAt(0).toUpperCase() + w.slice(1); }
+  function positions(row){ return Array.from(row.children).filter(function(n){ return n.classList.contains("sb-gap") || n.classList.contains("chip"); }); }
+  function chipOf(pos){ return pos.classList.contains("sb-gap") ? pos.querySelector(".chip") : pos; }
+  function updateCaps(row){ if (!CFG.caps) return;
+    positions(row).forEach(function(pos,i){ var c = chipOf(pos); if (!c) return;
+      var o = c.dataset.orig;
+      var proper = o.charAt(0) === o.charAt(0).toUpperCase() && o.charAt(0) !== o.charAt(0).toLowerCase();
+      c.textContent = proper ? o : (i === 0 ? cap(o) : o); });
+  }
+  function sequence(i){ var row = rowEl(i), seq = [], complete = true;
+    positions(row).forEach(function(pos){ var c = chipOf(pos); if (c) seq.push(c.dataset.orig); else complete = false; });
+    return { seq: seq, complete: complete }; }
+  function clearMarks(i){ var row = rowEl(i);
+    row.querySelectorAll(".chip").forEach(function(c){ c.classList.remove("correct","incorrect"); });
+    row.classList.remove("correct","incorrect");
+    var p = row.querySelector(".sb-punkt"); if (p) p.parentNode.removeChild(p); }
+  function afterChange(i){
+    var row = rowEl(i); updateCaps(row);
+    var fb = fbEl(i), info = sequence(i);
+    if (!info.complete){ clearMarks(i); if (fb){ fb.textContent=""; fb.className="satzbau-feedback"; } return; }
+    setTimeout(function(){
+      if (typeof timerAutoStart === "function") timerAutoStart(CFG.tab);
+      var fresh = sequence(i);
+      var ok = satzbauData[i].valid.some(function(v){ return JSON.stringify(v) === JSON.stringify(fresh.seq); });
+      var p = row.querySelector(".sb-punkt"); if (p) p.parentNode.removeChild(p);
+      if (ok){
+        row.querySelectorAll(".chip").forEach(function(c){ c.classList.remove("incorrect"); c.classList.add("correct"); });
+        var punkt = document.createElement("span"); punkt.className = "sb-punkt";
+        punkt.textContent = satzbauData[i].punct || "."; row.appendChild(punkt);
+        row.classList.add("correct"); row.classList.remove("incorrect");
+        if (fb){ fb.className = "satzbau-feedback correct"; fb.textContent = "✓ Korrekt!"; }
+        if (typeof sbCheckAllDone === "function") sbCheckAllDone();
+      } else {
+        row.querySelectorAll(".chip").forEach(function(c){ c.classList.remove("correct","incorrect"); });
+        row.querySelectorAll(".sb-gap .chip").forEach(function(c){ c.classList.add("incorrect"); });
+        row.classList.add("incorrect"); row.classList.remove("correct");
+        if (fb){ fb.className = "satzbau-feedback incorrect"; fb.textContent = "✗ Noch nicht richtig – verschiebe die Wörter!"; }
+      }
+    }, 450);
+  }
+  /* Geführter Modus (B1, 2026-06-10): Sofort-Feedback pro Chip-Platzierung.
+     Richtig (konsistent mit mind. einer valid-Reihenfolge) -> grün + fixiert.
+     Falsch -> rot + Rücksprung in die Bank nach 800 ms. */
+  function toBank(i, chip){
+    chip.textContent = chip.dataset.orig;  // Kleinschreibung wiederherstellen — Bank darf den Satzanfang nicht verraten
+    bankEl(i).appendChild(chip);
+  }
+  function consistent(i){
+    var pos = positions(rowEl(i));
+    var v = satzbauData[i].valid;
+    return v.some(function(o){
+      for (var k = 0; k < pos.length; k++){ var c = chipOf(pos[k]); if (c && c.dataset.orig !== o[k]) return false; }
+      return true; });
+  }
+  function finishRow(i){
+    var row = rowEl(i), fb = fbEl(i);
+    var p = row.querySelector(".sb-punkt"); if (p) p.parentNode.removeChild(p);
+    var punkt = document.createElement("span"); punkt.className = "sb-punkt";
+    punkt.textContent = satzbauData[i].punct || "."; row.appendChild(punkt);
+    row.classList.add("correct"); row.classList.remove("incorrect");
+    if (fb){ fb.className = "satzbau-feedback correct"; fb.textContent = "✓ Korrekt!"; }
+    if (typeof sbCheckAllDone === "function") sbCheckAllDone();
+  }
+  function placeJudge(i, chip){
+    if (typeof timerAutoStart === "function") timerAutoStart(CFG.tab);
+    var row = rowEl(i); updateCaps(row);
+    var fb = fbEl(i);
+    if (consistent(i)){
+      chip.classList.remove("incorrect"); chip.classList.add("correct");
+      chip.dataset.fixed = "1"; chip.draggable = false;
+      if (sequence(i).complete){ finishRow(i); }
+      else if (fb){ fb.className = "satzbau-feedback"; fb.textContent = ""; }
+    } else {
+      chip.classList.add("incorrect");
+      if (fb){ fb.className = "satzbau-feedback incorrect"; fb.textContent = "✗ Das passt hier nicht!"; }
+      setTimeout(function(){
+        chip.classList.remove("incorrect");
+        if (!chip.dataset.fixed && chip.closest(".sb-gap")) toBank(i, chip);
+        updateCaps(rowEl(i));
+        if (fb && /incorrect/.test(fb.className)){ fb.className = "satzbau-feedback"; fb.textContent = ""; }
+      }, 800);
+    }
+  }
+  function makeChip(word, i){
+    var chip = document.createElement("div");
+    var isPunct = [",",".","!","?",";",":"].indexOf(word) !== -1;
+    chip.className = "chip" + (isPunct ? " punct-chip" : ""); chip.textContent = word; chip.draggable = true;
+    chip.dataset.orig = word; chip.dataset.word = word; chip.dataset.sbIdx = String(i);
+    chip.addEventListener("dragstart", function(e){ if (chip.dataset.fixed){ e.preventDefault(); return; } window.sbDragged = chip; if (typeof timerAutoStart === "function") timerAutoStart(CFG.tab); e.dataTransfer.effectAllowed = "move"; });
+    if (CFG.click) chip.addEventListener("click", function(){
+      if (chip.dataset.fixed) return;
+      if (typeof timerAutoStart === "function") timerAutoStart(CFG.tab);
+      var inSlot = chip.closest(".sb-gap");
+      if (inSlot){ toBank(i, chip); updateCaps(rowEl(i)); return; }
+      var free = Array.from(rowEl(i).querySelectorAll(".sb-gap")).find(function(s){ return !s.querySelector(".chip"); });
+      if (free){ free.appendChild(chip); placeJudge(i, chip); }
+    });
+    return chip;
+  }
+  function makeLocked(word){
+    var chip = document.createElement("div");
+    chip.className = "chip sb-locked"; chip.textContent = word;
+    chip.dataset.orig = word; chip.dataset.word = word; chip.dataset.locked = "1";
+    return chip;
+  }
+  function makeSlot(i){
+    var slot = document.createElement("div"); slot.className = "sb-gap";
+    slot.addEventListener("dragover", function(e){ e.preventDefault(); if (window.sbDragged) slot.classList.add("drag-over"); });
+    slot.addEventListener("dragleave", function(){ slot.classList.remove("drag-over"); });
+    slot.addEventListener("drop", function(e){
+      e.preventDefault(); slot.classList.remove("drag-over");
+      var d = window.sbDragged; if (!d || d.dataset.sbIdx !== String(i) || d.dataset.locked || d.dataset.fixed) return;
+      if (slot.querySelector(".chip")) return;  // Lücke schon belegt
+      slot.appendChild(d); window.sbDragged = null; placeJudge(i, d);
+    });
+    return slot;
+  }
+  function registerBank(bank, i){
+    bank.addEventListener("dragover", function(e){ e.preventDefault(); });
+    bank.addEventListener("drop", function(e){
+      e.preventDefault(); var d = window.sbDragged;
+      if (!d || d.dataset.sbIdx !== String(i) || d.dataset.locked || d.dataset.fixed) return;
+      toBank(i, d); window.sbDragged = null; updateCaps(rowEl(i));
+    });
+  }
+  function freshEl(id){ var el = document.getElementById(id); if (!el) return null;
+    var c = el.cloneNode(false); el.parentNode.replaceChild(c, el); return c; }
+  function rebuild(i){
+    var ex = satzbauData[i]; if (!ex || !ex.row) return;
+    var bank = freshEl(CFG.bank + i), row = freshEl(CFG.row + i);
+    if (!bank || !row) return;
+    var fb = fbEl(i); if (fb){ fb.textContent = ""; fb.className = "satzbau-feedback"; }
+    var mov = ex.parts.slice();
+    for (var k = mov.length - 1; k > 0; k--){ var j = Math.floor(Math.random()*(k+1)); var t = mov[k]; mov[k] = mov[j]; mov[j] = t; }
+    mov.forEach(function(w){ bank.appendChild(makeChip(w, i)); });
+    ex.row.forEach(function(tok){ row.appendChild(tok === "_" ? makeSlot(i) : makeLocked(tok)); });
+    registerBank(bank, i);
+    ensureButtons(i);
+  }
+  function rebuildAll(){ satzbauData.forEach(function(ex,i){ if (ex.row) rebuild(i); }); }
+  function showSol(i){
+    rebuild(i);
+    var row = rowEl(i), bank = bankEl(i), sol = satzbauData[i].valid[0];
+    var pool = Array.from(bank.querySelectorAll(".chip"));
+    positions(row).forEach(function(pos,k){
+      if (!pos.classList.contains("sb-gap")) return;
+      var ix = pool.findIndex(function(c){ return c.dataset.orig === sol[k]; });
+      if (ix >= 0){ while (pos.firstChild) pos.removeChild(pos.firstChild); pos.appendChild(pool[ix]); pool.splice(ix,1); }
+    });
+    row.querySelectorAll(".sb-gap .chip").forEach(function(c){ c.classList.add("correct"); c.dataset.fixed = "1"; c.draggable = false; });
+    updateCaps(row);
+    finishRow(i);
+  }
+  function ensureButtons(i){
+    if (document.getElementById("sb-btns-" + i)) return;
+    var anchor = fbEl(i) || rowEl(i); if (!anchor) return;
+    var item = (anchor.closest ? anchor.closest(".satzbau-item") : null) || anchor.parentNode;
+    if (item && [].some.call(item.querySelectorAll("button"), function(b){
+      return /(Lösen|Lösung|Neustart)/.test(b.textContent); })) return;  // native Buttons vorhanden
+    var box = document.createElement("div");
+    box.id = "sb-btns-" + i;
+    box.style.cssText = "display:flex;gap:8px;margin:6px 0 14px 0;";
+    var b1 = document.createElement("button"); b1.type = "button"; b1.className = "btn"; b1.textContent = "Lösen";
+    b1.addEventListener("click", function(){ showSol(i); });
+    var b2 = document.createElement("button"); b2.type = "button"; b2.className = "btn"; b2.textContent = "↺ Neustart";
+    b2.addEventListener("click", function(){ rebuild(i); });
+    box.appendChild(b1); box.appendChild(b2);
+    anchor.parentNode.insertBefore(box, anchor.nextSibling);
+  }
+  ["initSatzbau","buildSatzbau"].forEach(function(fn){
+    if (typeof window[fn] === "function"){ var o = window[fn];
+      window[fn] = function(){ o.apply(this, arguments); rebuildAll(); }; }
+  });
+  if (typeof window.sbReset === "function" && window.sbReset.length === 0){
+    var orall = window.sbReset;
+    window.sbReset = function(){ orall.apply(this, arguments); rebuildAll(); };
+  }
+  if (typeof window.sbResetOne === "function"){
+    var orst = window.sbResetOne;
+    window.sbResetOne = function(i){ if (satzbauData[i] && satzbauData[i].row){ rebuild(i); return; } orst.apply(this, arguments); };
+  }
+  if (typeof window.sbShowSolution === "function"){
+    var osol = window.sbShowSolution;
+    window.sbShowSolution = function(i){ if (satzbauData[i] && satzbauData[i].row){ showSol(i); return; } osol.apply(this, arguments); };
+  }
+  /* Bugfix 2026-06-10: bei leerer Row (Free-Build) zusätzlich die Bank prüfen,
+     sonst baut sich das Gerüst beim Erstladen nie auf (nur nach Neustart). */
+  var pRow = rowEl(0), pBank = bankEl(0);
+  if ((pRow && pRow.children.length) || (pBank && pBank.children.length)) rebuildAll();
+})();
+</script>
+
+<!-- FB-JUMPTOP -->
+<button class="fb-jumptop" id="fbJumpTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Nach oben springen" aria-label="Nach oben springen">↑ Nach oben</button>
+<script>
+(function(){
+  var btn = document.getElementById('fbJumpTop');
+  if (!btn) return;
+  function toggle(){
+    var scrollable = document.documentElement.scrollHeight > window.innerHeight + 60;
+    btn.classList.toggle('show', scrollable);
+  }
+  window.addEventListener('scroll', toggle, {passive:true});
+  window.addEventListener('resize', toggle);
+  document.querySelectorAll('.nav-btn').forEach(function(b){ b.addEventListener('click', function(){ setTimeout(toggle, 60); }); });
+  setTimeout(toggle, 80);
+})();
+</script>
+
+
+<!-- FB-LT-STORY-ENGINE -->
+<script>
+/* ============================================================================
+   FB-LT-STORY — kanonische Lückentext-Engine (EINE Quelle der Wahrheit)
+   ----------------------------------------------------------------------------
+   Mit Frank abgenommen 2026-06-30 (Piloten 1057X Heimweh, 3065G Adjektivdeklination).
+   Diese Datei ist die EINZIGE Quelle der mechanischen Lückentext-Logik. Der
+   Produzent scripts/inject_lt.py spielt sie (plus die CSS unten) in jede Lektion
+   ein — NIE von Hand pro Datei kopieren (sonst driften die Engines, genau der
+   Fehler, den wir abschaffen).
+
+   Kanonische Form:
+     · zusammenhängende STORY (Serif-Fließtext, Inline-Lücken), KEINE Nummern;
+     · GENAU 10 Lücken;  · §7-Wortbank (gemischt, nicht klickbar, .used);
+     · case-sensitiv, kein Prüfen-Button (nur Live-Feedback);
+     · Variante erkennt sich SELBST:
+         - hat eine Lücke data-base  → Grammatik (G): Wortbank zeigt die GRUNDFORM
+           (data-base), die Zielform (data-answer) ist nie sichtbar;
+         - sonst                     → Wortschatz (V/R/X): Wortbank zeigt die
+           Vollform (= data-answer).
+     · .used streicht den Chip der getroffenen Lücke durch (G: per data-base) —
+       Fortschrittsanzeige, verrät die Zielform nicht (Frank bestätigt 2026-06-30).
+
+   Markup-Vertrag (vom Produzenten erzeugt, vom Gate check_lueckentext.py geprüft):
+     <div class="wortbank" id="wortbank-luecken"></div>
+     <div id="lueckenContainer" class="luecken-story">
+       <p>… <input class="blank" data-answer="ZIELFORM" [data-base="GRUNDFORM"]> …</p>
+     </div>
+
+   Timer-Anbindung: die Engine ruft generische Hooks window.fbLtTimerStart()/
+   fbLtTimerStop(); der Produzent verdrahtet sie pro Datei auf den richtigen
+   Tab-Index (timerAutoStart(N)/timerStop(N)). Fehlen die Hooks, läuft die Engine
+   ohne Timer weiter.
+   ============================================================================ */
+
+/* ---- KANONISCHE CSS (vom Produzenten mit eingespielt) -----------------------
+.luecken-story { font-family: Georgia, 'Times New Roman', serif; font-size: 1.05em; line-height: 2.1; color: #2c2c2c; text-align: justify; background: #f8f9ff; border-left: 4px solid #667eea; border-radius: 0 10px 10px 0; padding: 18px 22px; }
+.luecken-story p { margin: 0 0 14px; }
+.luecken-story p:last-child { margin-bottom: 0; }
+.luecken-story input.blank { font-family: Georgia, 'Times New Roman', serif; border: none; border-bottom: 2px solid #c5cae9; background: transparent; outline: none; font-size: 1em; color: #2c2c2c; text-align: center; padding: 1px 4px; min-width: 4ch; transition: all .2s; }
+.luecken-story input.blank:focus { border-bottom-color: #667eea; }
+.luecken-story input.blank.correct { border-bottom-color: #27ae60; background: #e8f8f0; color: #27ae60; font-weight: 700; }
+.luecken-story input.blank.wrong { border-bottom-color: #e74c3c; background: #fdeaea; color: #e74c3c; }
+.wortbank { display:flex; flex-wrap:wrap; gap:8px; padding:14px; background:#f0f0f8; border-radius:10px; min-height:48px; margin-bottom:18px; border:1px dashed #bbb; }
+.wortbank-chip { background:white; border:2px solid #667eea; color:#667eea; padding:5px 12px; border-radius:14px; font-weight:500; font-size:0.9em; user-select:none; }
+.wortbank-chip.used { opacity:0.35; text-decoration:line-through; }
+---------------------------------------------------------------------------- */
+
+(function () {
+  "use strict";
+  if (window.__fbLtStory) return;
+  window.__fbLtStory = true;
+
+  function gaps() {
+    return Array.prototype.slice.call(
+      document.querySelectorAll('#lueckenContainer input.blank'));
+  }
+  // Wortbank-Wort einer Lücke: Grundform (G) falls vorhanden, sonst Vollform.
+  function wordOf(i) {
+    return i.getAttribute('data-base') || i.getAttribute('data-answer') || '';
+  }
+  function shuffle(a) {
+    for (var k = a.length - 1; k > 0; k--) {
+      var j = Math.floor(Math.random() * (k + 1));
+      var t = a[k]; a[k] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function update() {
+    var bank = document.getElementById('wortbank-luecken');
+    if (!bank) return;
+    var rem = gaps().filter(function (i) { return i.classList.contains('correct'); })
+                    .map(wordOf);
+    Array.prototype.slice.call(bank.querySelectorAll('.wortbank-chip')).forEach(function (c) {
+      var idx = rem.indexOf(c.textContent);
+      if (idx >= 0) { c.classList.add('used'); rem.splice(idx, 1); }
+      else { c.classList.remove('used'); }
+    });
+  }
+
+  function done() {
+    var gg = gaps();
+    if (gg.length && gg.every(function (i) { return i.classList.contains('correct'); })
+        && typeof window.fbLtTimerStop === 'function') window.fbLtTimerStop();
+  }
+
+  function live(i) {
+    var ans = i.getAttribute('data-answer'), val = i.value;   // case-sensitive, kein trim
+    i.classList.remove('correct', 'wrong');
+    if (val) {
+      if (val === ans) i.classList.add('correct');
+      else if (ans.indexOf(val) !== 0) i.classList.add('wrong');
+      if (typeof window.fbLtTimerStart === 'function') window.fbLtTimerStart();
+    }
+    update();
+    done();
+  }
+
+  function build() {
+    var bank = document.getElementById('wortbank-luecken');
+    if (!bank) return;
+    var gg = gaps();
+    if (!gg.length) return;
+    gg.forEach(function (i) {
+      var a = i.getAttribute('data-answer') || '', b = i.getAttribute('data-base') || '';
+      i.placeholder = '';
+      i.style.width = (Math.max(a.length, b.length) + 3) + 'ch';
+      if (!i.__fbWired) {
+        i.__fbWired = true;
+        i.addEventListener('input', function () { live(i); });
+      }
+    });
+    var seen = {}, words = [];
+    gg.forEach(function (i) { var w = wordOf(i); if (w && !seen[w]) { seen[w] = true; words.push(w); } });
+    bank.innerHTML = '';
+    shuffle(words).forEach(function (w) {
+      var c = document.createElement('span');
+      c.className = 'wortbank-chip';
+      c.textContent = w;
+      bank.appendChild(c);
+    });
+    update();
+  }
+
+  // Öffentliche Hooks für die Steuer-Buttons (Produzent verdrahtet onclick darauf).
+  window.fbLtBuild = build;
+  window.fbLtShowLoesung = function () {
+    gaps().forEach(function (i) {
+      i.value = i.getAttribute('data-answer');
+      i.classList.add('correct'); i.classList.remove('wrong');
+    });
+    update();
+    if (typeof window.fbLtTimerStop === 'function') window.fbLtTimerStop();
+  };
+  window.fbLtReset = function () {
+    gaps().forEach(function (i) { i.value = ''; i.classList.remove('correct', 'wrong'); });
+    build();
+  };
+
+  function run() { build(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  else run();
+  // Beim Wechsel auf den Lückentext-Tab neu aufbauen (mischt die Wortbank).
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.closest && e.target.closest('.nav-btn')) setTimeout(build, 80);
+  });
+})();
+
+</script>
+
+<!-- FB-LT-STORY-HOOKS --><script>window.fbLtTimerStart=function(){if(typeof timerAutoStart==='function')timerAutoStart(3);};window.fbLtTimerStop=function(){if(typeof timerStop==='function')timerStop(3);};</script>
+</body>
+</html>
