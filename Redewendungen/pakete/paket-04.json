@@ -1,0 +1,857 @@
+[
+ {
+  "datei": "htmlS/C1/DE_C1_2013R-dialekte.html",
+  "alt": "verstand ein Tourist aus Hamburg seinen Fahrer kein einziges Wort lang nicht",
+  "neu": "verstand ein Tourist aus Hamburg kein einziges Wort seines Fahrers",
+  "korrektur": true,
+  "notiz": "Kein Idiom: doppelte Verneinung, Satz grammatisch verunglückt.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2013R-dialekte.html",
+  "alt": "Bis heute zeigt jede Karte, die deutsche Wortvarianten verzeichnet, eine zerklüftete Bruchlinie",
+  "neu": "Bis heute {{90:springt}} auf jeder Karte, die deutsche Wortvarianten verzeichnet, eine zerklüftete Bruchlinie {{90:ins Auge}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2013R-dialekte.html",
+  "alt": "mit dem alle Konnotationen",
+  "neu": "mit all den Konnotationen",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Kasus/Artikel falsch („mit dem alle“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2013R-dialekte.html",
+  "alt": "die schwäbischen Falle in der Bedeutung",
+  "neu": "die schwäbischen Fälle in der Bedeutung",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Tippfehler „Falle“ statt „Fälle“.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2014S-visum-staatsbuergerschaft.html",
+  "alt": "das deutsche Recht steht der Doppelstaatlichkeit nicht mehr entgegen",
+  "neu": "das deutsche Recht {{48:gibt}} der Doppelstaatlichkeit inzwischen {{48:grünes Licht}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2014S-visum-staatsbuergerschaft.html",
+  "alt": "die zwang junge Doppelstaater, sich bis zum 21. Lebensjahr",
+  "neu": "die junge Doppelstaater zwang, sich bis zum 23. Geburtstag",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Wortstellung im Relativsatz falsch (Verb muss ans Ende); Sachfehler: Die Optionspflicht galt bis zur Vollendung des 23. Lebensjahres (§ 29 StAG a. F.), nicht des 21.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2015R-umgekehrter-kulturschock.html",
+  "alt": "in der dritten allmählich ankommt",
+  "neu": "und in der dritten allmählich ankommen wird",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Konstruktion bricht ab (verzückt sein wird … verloren … ankommt); Parallelismus hergestellt.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2015R-umgekehrter-kulturschock.html",
+  "alt": "Wer per WhatsApp und Instagram täglich sieht, was die Freunde in Lissabon gerade machen",
+  "neu": "Wer per WhatsApp und Instagram täglich darüber {{20:auf dem Laufenden ist}}, was die Freunde in Lissabon gerade machen",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2016S-deutschnamibier.html",
+  "alt": "das Mandat über Südwestafrika ging an die Republik Südafrika",
+  "neu": "das Mandat über Südwestafrika ging an die Südafrikanische Union",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: 1919/20 hieß der Staat Südafrikanische Union; Republik erst ab 1961.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2016S-deutschnamibier.html",
+  "alt": "rund 20 000 Deutsche-Muttersprachler",
+  "neu": "rund 20 000 deutsche Muttersprachler",
+  "korrektur": true,
+  "notiz": "Kein Idiom: falsche Wortbildung „Deutsche-Muttersprachler“.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2016S-deutschnamibier.html",
+  "alt": "ziehen sich seither hin",
+  "neu": "{{68:ziehen sich}} seither {{68:in die Länge}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2017R-heimweh-fernweh.html",
+  "alt": "ein Wort fasst, was im Englischen oder Französischen mehrere brauchen würden",
+  "neu": "ein Wort {{12:bringt}} etwas {{12:auf den Punkt}}, wofür das Englische oder Französische mehrere Wörter bräuchte",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „auf den Punkt bringen“ braucht ein Objekt („etwas“)."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2018S-firmenkultur.html",
+  "alt": "hat fünf Minuten zu erklären, warum.",
+  "neu": "hat fünf Minuten lang {{74:Rede und Antwort zu stehen}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2024S-schwarzer-humor.html",
+  "alt": "die Filme von Roland Emmerich-Schwester Maren Ade",
+  "neu": "die Filme von Maren Ade",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Maren Ade ist nicht die Schwester von Roland Emmerich.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2024S-schwarzer-humor.html",
+  "alt": "Und einige werden ärgerlich.",
+  "neu": "Und einige {{87:gehen}} {{87:in die Luft}}.",
+  "pruefer": "angepasst",
+  "notiz": "Ersatz: Der Zweitprüfer hat „mit von der Partie sein“ (Absatz 3) zu Recht verworfen."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2025R-schoenheitsideale-feminismus.html",
+  "alt": "Es definiert, wieviel Zeit",
+  "neu": "Es definiert, wie viel Zeit",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Rechtschreibung: „wie viel“ getrennt.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2025R-schoenheitsideale-feminismus.html",
+  "alt": "Beides war für die feministische Bewegung lange ein Punkt der Empörung",
+  "neu": "Beides war der feministischen Bewegung lange {{40:ein Dorn im Auge}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2025R-schoenheitsideale-feminismus.html",
+  "alt": "Die Antwort darauf liefert die Bewegung bis heute nicht einheitlich.",
+  "neu": "Bei der Antwort darauf {{41:zieht}} die Bewegung bis heute nicht {{41:an einem Strang}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2026S-emojis-kommunikation.html",
+  "alt": "schrieb der Informatiker Scott Fahlmann",
+  "neu": "schrieb der Informatiker Scott Fahlman",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Name falsch geschrieben: Scott Fahlman (ein n).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2026S-emojis-kommunikation.html",
+  "alt": "Das war der erste belegte",
+  "neu": "Das war das erste belegte",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Genus: das Emoticon.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2026S-emojis-kommunikation.html",
+  "alt": "Fahlmann hatte ein praktisches Problem",
+  "neu": "Fahlman hatte ein praktisches Problem",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Name: Fahlman.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2026S-emojis-kommunikation.html",
+  "alt": "Was Fahlmann mit Satzzeichen begann",
+  "neu": "Was Fahlman mit Satzzeichen begann",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Name: Fahlman.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2026S-emojis-kommunikation.html",
+  "alt": "Wer sie versteht, schreibt zeitgemäß",
+  "neu": "Wer sie versteht, {{85:ist}} beim Schreiben {{85:auf der Höhe}} der Zeit",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2026S-emojis-kommunikation.html",
+  "alt": "Dass Fahlmann das 1982",
+  "neu": "Dass Fahlman das 1982",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Name: Fahlman.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2027R-kunstwerk-reproduktion.html",
+  "alt": "Die digitale Reproduktion potenziert das, was die analoge begann.",
+  "neu": "Die digitale Reproduktion {{79:treibt auf die Spitze}}, was die analoge begann.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2028S-expressionismus.html",
+  "alt": "Perspektiven verwirft",
+  "neu": "Perspektiven verschoben",
+  "korrektur": true,
+  "notiz": "Kein Idiom: sinnlose Verbform „verwirft“ in der Partizipreihe (grell, kantig, …).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2028S-expressionismus.html",
+  "alt": "Programmatisch wollte sie traditionelle Konventionen überwinden",
+  "neu": "Programmatisch wollte sie traditionellen Konventionen {{82:den Rücken kehren}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2028S-expressionismus.html",
+  "alt": "Auch Franz Marcs <em>Die Füchse</em> verteidigten 2024 ihren Platz unter den meistgesehenen Werken im Kölner Museum Ludwig.",
+  "neu": "Franz Marcs <em>Die Füchse</em>, 2022 an die Erben des jüdischen Sammlers Kurt Grawi zurückgegeben, erzielten im selben Jahr bei Christie’s in London einen Rekordpreis für den Maler.",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler. Das Bild hing nie im Museum Ludwig, sondern bis 2022 im Düsseldorfer Kunstpalast; nach der Restitution an die Grawi-Erben wurde es 2022 bei Christie’s versteigert.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2033R-buchdruck-revolution.html",
+  "alt": "lag die Lösung näher",
+  "neu": "{{15:lag}} die Lösung eher {{15:auf der Hand}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2033R-buchdruck-revolution.html",
+  "alt": "um den Druckkraft auszuhalten",
+  "neu": "um die Druckkraft auszuhalten",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Genus: die Druckkraft.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2033R-buchdruck-revolution.html",
+  "alt": "das berühmteste hängt in der Library of Congress in Washington und in der British Library in London",
+  "neu": "zwei der berühmtesten liegen in der Library of Congress in Washington und in der British Library in London",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Logikfehler: ein einziges Exemplar kann nicht an zwei Orten sein; Bücher „hängen“ nicht.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2034S-probleme-beschreiben.html",
+  "alt": "wenn der Gegenüber es ausdiskutieren möchte",
+  "neu": "wenn das Gegenüber es ausdiskutieren möchte",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Genus: das Gegenüber.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2034S-probleme-beschreiben.html",
+  "alt": "Wer die richtige Vokabel hat, gewinnt häufig den Prozess.",
+  "neu": "Wer mit seiner Vokabel {{31:ins Schwarze trifft}}, gewinnt häufig den Prozess.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2035R-berliner-mauer.html",
+  "alt": "im internationalen Pressezentrum am Mohrenstraße",
+  "neu": "im internationalen Pressezentrum in der Mohrenstraße",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Präposition/Artikel: in der Mohrenstraße.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2035R-berliner-mauer.html",
+  "alt": "96 Kilometer um West-Berlin, 43 Kilometer durch die Stadt",
+  "neu": "rund 112 Kilometer an der Grenze zum Umland, 43 Kilometer durch die Stadt",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: 96 + 43 ergibt nicht 155; die Mauer verlief rund 112 km zum Brandenburger Umland und 43 km innerstädtisch.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2035R-berliner-mauer.html",
+  "alt": "in seiner Rede an der Westminster College",
+  "neu": "in seiner Rede am Westminster College",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Genus: das College.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2035R-berliner-mauer.html",
+  "alt": "versuchte, die Bewegung zu domestizieren",
+  "neu": "versuchte, die Bewegung {{21:in den Griff zu bekommen}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2035R-berliner-mauer.html",
+  "alt": "<span class=\"vocab-hl\" title=\"📖 Vokabel aus der Vorentlastung\">Wiedervereinigung</span> war vollendet",
+  "neu": "<span class=\"vocab-hl\" title=\"📖 Vokabel aus der Vorentlastung\">Wiedervereinigung</span> war {{19:unter Dach und Fach}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2036S-wettlauf-ins-all.html",
+  "alt": "das National Defense Education Act",
+  "neu": "der National Defense Education Act",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Genus – der Act (im Deutschen maskulin).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2036S-wettlauf-ins-all.html",
+  "alt": "Das NASA-Programm Artemis plant für 2026 die erste bemannte Mondlandung",
+  "neu": "Das NASA-Programm Artemis plant für 2028 die erste bemannte Mondlandung",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachstand veraltet. Seit dem Umbau des Programms (2026) ist Artemis III ein Testflug im Erdorbit; die erste Landung ist für 2028 geplant.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2037R-nietzsche-geschichte.html",
+  "alt": "Im Sommer 1874 saß Friedrich Nietzsche",
+  "neu": "Im Winter 1873/74 saß Friedrich Nietzsche",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Die zweite Unzeitgemäße erschien bereits im Februar 1874; geschrieben 1873/74.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2037R-nietzsche-geschichte.html",
+  "alt": "Aleida Assmann, Jeffrey Olick, Maurice Halbwachs",
+  "neu": "Aleida Assmann, Jeffrey Olick, im Anschluss an Maurice Halbwachs",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Halbwachs starb 1945 und gehört nicht zu den Studien der 2010er/2020er-Jahre.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2037R-nietzsche-geschichte.html",
+  "alt": "Aleida Assmann hat in ihren Büchern dafür den Begriff der <em>kommunikativen Erinnerung</em> geprägt",
+  "neu": "Aleida und Jan Assmann haben dafür die Begriffe des <em>kommunikativen</em> und des <em>kulturellen Gedächtnisses</em> geprägt",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Der Begriff heißt „kommunikatives Gedächtnis“ und stammt von Jan Assmann (gemeinsam mit Aleida Assmann ausgearbeitet).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2037R-nietzsche-geschichte.html",
+  "alt": "immer wieder durchgeht, kann irgendwann nichts Neues mehr beginnen",
+  "neu": "immer wieder durchgeht, {{88:tritt}} irgendwann {{88:auf der Stelle}}, statt Neues zu beginnen",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Doppelung „auf der Stelle treten“ / „nichts Neues beginnen“."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2038S-elektrizitaet.html",
+  "alt": "Bis ins 17. Jahrhundert hinein blieb",
+  "neu": "Bis ins 18. Jahrhundert hinein blieb",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Widerspruch: Gray experimentierte 1729, also im 18. Jahrhundert.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2038S-elektrizitaet.html",
+  "alt": "was alle bisherigen Reibungselektroden übertraf",
+  "neu": "was alle bisherigen Reibungsmaschinen übertraf",
+  "korrektur": true,
+  "notiz": "Kein Idiom: „Reibungselektroden“ ist sachlich sinnlos; gemeint sind die Reibungsmaschinen aus [2].",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2038S-elektrizitaet.html",
+  "alt": "der ihn 1801 zum Grafen ernannte",
+  "neu": "der ihn 1810 zum Grafen ernannte",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Napoleon erhob Volta 1810 in den Grafenstand (1801 nur Präsentation/Medaille).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2038S-elektrizitaet.html",
+  "alt": "ging mit Isar 2, Emsland und Neckarwestheim 2 das letzte deutsche Atomkraftwerk vom Netz",
+  "neu": "gingen mit Isar 2, Emsland und Neckarwestheim 2 die letzten deutschen Atomkraftwerke vom Netz",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Numerus – drei Kraftwerke genannt, also Plural.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2038S-elektrizitaet.html",
+  "alt": "Smartphone-Wagstation",
+  "neu": "Smartphone-Ladestation",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Tippfehler „Wagstation“.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2038S-elektrizitaet.html",
+  "alt": "Was Thales 1929 vor Christus",
+  "neu": "Was Thales um 600 vor Christus",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Thales lebte um 600 v. Chr. (vgl. [2]).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2038S-elektrizitaet.html",
+  "alt": "Aus dem Brief wurde Wirklichkeit:",
+  "neu": "Mit dieser Prognose {{31:traf}} er {{31:ins Schwarze}}:",
+  "pruefer": "angepasst",
+  "notiz": "Ersatz: „sich etw. durch den Kopf gehen lassen“ passte nicht zu „Geschichte“."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2043R-guillotine.html",
+  "alt": "Sein Vorschlag wurde 1791 angenommen.",
+  "neu": "1791 {{48:gab}} die Nationalversammlung seinem Vorschlag {{48:grünes Licht}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2043R-guillotine.html",
+  "alt": "auf dem Place de Grève",
+  "neu": "auf der Place de Grève",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Place ist im Deutschen feminin (vgl. ‚auf der Place de la Révolution‘ im selben Text).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2043R-guillotine.html",
+  "alt": "König Ludwig XVI wurde",
+  "neu": "König Ludwig XVI. wurde",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Römische Ordinalzahl braucht im Deutschen einen Punkt.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2044S-wall-street.html",
+  "alt": "den sogenannten <em>Buttonwood",
+  "neu": "das sogenannte <em>Buttonwood",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Agreement ist neutral (vgl. ‚Mit dem Buttonwood Agreement‘).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2044S-wall-street.html",
+  "alt": "Der Mensch entscheidet die Strategie, das System exekutiert.",
+  "neu": "Bei der Strategie {{54:hat}} der Mensch {{54:das letzte Wort}}, das System exekutiert.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2044S-wall-street.html",
+  "alt": "eine neue Dimension dazugebracht",
+  "neu": "eine neue Dimension hinzugefügt",
+  "korrektur": true,
+  "notiz": "Kein Idiom: ‚dazugebracht‘ ist kein Standarddeutsch.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2045R-urheberrecht.html",
+  "alt": "kennt das Phänomen schwer aus den Affären",
+  "neu": "kennt das Phänomen gut aus den Affären",
+  "korrektur": true,
+  "notiz": "Kein Idiom: ‚schwer kennen‘ ist sinnwidrig.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2045R-urheberrecht.html",
+  "alt": "weil KI-Texterkennungs­tools nun systematisch geprüft werden können",
+  "neu": "weil Texte mit KI-Texterkennungs­tools nun systematisch geprüft werden können",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sinnfehler: Nicht die Tools werden geprüft, sondern Texte mit den Tools.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2045R-urheberrecht.html",
+  "alt": "Eine Wahl, die jeder Schöpfer heute bewusst treffen sollte.",
+  "neu": "Eine Wahl, die sich jeder Schöpfer heute gut {{3:durch den Kopf gehen lassen}} sollte.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2046S-freemium.html",
+  "alt": "ähnliches versucht",
+  "neu": "Ähnliches versucht",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Substantiviertes Adjektiv wird großgeschrieben.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2046S-freemium.html",
+  "alt": "versuchen, das Geschäftsmodell zu regulieren",
+  "neu": "versuchen, das Geschäftsmodell regulatorisch {{21:in den Griff zu bekommen}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2046S-freemium.html",
+  "alt": "zum Vorwurf des <em>predatory",
+  "neu": "zum Vorwurf der <em>predatory",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Artikel passt zum Femininum (vgl. Apposition ‚der ausbeuterischen Monetarisierung‘).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2046S-freemium.html",
+  "alt": "Diese Diagnose hat sich als prophetisch erwiesen.",
+  "neu": "Diese Diagnose {{31:hat}} geradezu prophetisch {{31:ins Schwarze getroffen}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2047R-menschenrechte.html",
+  "alt": "der französische Rechtsgelehrte und KZ-Überlebende René Cassin",
+  "neu": "der französische Rechtsgelehrte René Cassin",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: René Cassin war kein KZ-Überlebender (Exil in London bei de Gaulle).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2047R-menschenrechte.html",
+  "alt": "gegen drei Uhr morgens des 10. Dezember 1948",
+  "neu": "am späten Abend des 10. Dezember 1948",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Widerspruch zu Absatz 1 (‚den Abend‘); die Abstimmung fand am späten Abend des 10. Dezember statt.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2047R-menschenrechte.html",
+  "alt": "<em>resolution</em> der Generalversammlung",
+  "neu": "<em>Resolution</em> der Generalversammlung",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Deutsches Substantiv, großzuschreiben.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2047R-menschenrechte.html",
+  "alt": "Erst 1966 verabschiedete die UN-Generalversammlung zwei verbindliche Pakte",
+  "neu": "Erst 1966 {{19:brachte}} die UN-Generalversammlung zwei verbindliche Pakte {{19:unter Dach und Fach}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2048S-datenschutz-grundrecht.html",
+  "alt": "Damit war das deutsche Datenschutzrecht endgültig im Computerzeitalter angekommen.",
+  "neu": "Damit war das deutsche Datenschutzrecht endgültig {{85:auf der Höhe}} des Computerzeitalters.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2048S-datenschutz-grundrecht.html",
+  "alt": "in allen 27 Mitgliedstaaten",
+  "neu": "in allen damals 28 Mitgliedstaaten",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: 2018 hatte die EU noch 28 Mitgliedstaaten (Brexit 2020).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2048S-datenschutz-grundrecht.html",
+  "alt": "Im April 2026 ist die Verordnung weiter in der Schwebe",
+  "neu": "Im April 2026 {{13:steht}} die Verordnung weiter {{13:auf der Kippe}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2053R-organische-farm.html",
+  "alt": "ein ambitioniertes Ziel, das im April 2026 weiterhin als unsicher gilt",
+  "neu": "ein ambitioniertes Ziel, dessen Erreichen im April 2026 weiterhin {{61:in den Sternen steht}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2054S-informelle-kommunikation.html",
+  "alt": "Wer den Anschluss an junge Kollegen oder Verwandte halten will",
+  "neu": "Wer sprachlich {{20:auf dem Laufenden}} bleiben und den Anschluss an junge Kollegen oder Verwandte halten will",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2055R-tiny-houses.html",
+  "alt": "als manifest gegen",
+  "neu": "als Manifest gegen",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Substantiv, großzuschreiben.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2055R-tiny-houses.html",
+  "alt": "vom <span class=\"vocab-hl\" title=\"📖 Vokabel aus der Vorentlastung\">Baugenehmigung</span>-Recht",
+  "neu": "vom Recht der <span class=\"vocab-hl\" title=\"📖 Vokabel aus der Vorentlastung\">Baugenehmigung</span>",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Fugen-s fehlt.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2055R-tiny-houses.html",
+  "alt": "ein 30 m²-Haus rasch eng",
+  "neu": "ein 30-m²-Haus rasch eng",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Durchkopplung mit Bindestrich (vgl. ‚30-m²-Haus‘ in Absatz 8).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2055R-tiny-houses.html",
+  "alt": "sollte auf solche Hybrid-Modelle achten",
+  "neu": "sollte solche Hybrid-Modelle {{1:im Auge behalten}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2056S-weniger-mehr.html",
+  "alt": "wer offline geht, riskiert sozial zu verlieren",
+  "neu": "wer offline geht, riskiert, sozial {{26:den Kürzeren zu ziehen}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2057R-robinson-crusoe.html",
+  "alt": "700 Sprachen und Dialekte",
+  "neu": "700 Sprachen und Dialekten",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Dativ Plural nach ‚in‘.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2057R-robinson-crusoe.html",
+  "alt": "Im 23. Jahr trifft er das erste menschliche Wesen — den Eingeborenen,",
+  "neu": "Im 23. Jahr {{18:läuft}} ihm das erste menschliche Wesen {{18:über den Weg}} — der Eingeborene,",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2057R-robinson-crusoe.html",
+  "alt": "durch einen vor der Küste meuternden englischen Kapitän, dem Crusoe seinen Posten zurückerobert",
+  "neu": "durch einen englischen Kapitän, dessen Mannschaft vor der Küste meutert und dem Crusoe seinen Posten zurückerobert",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Im Roman meutert die Mannschaft, nicht der Kapitän.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2058S-trampen.html",
+  "alt": "In der Bundesrepublik war Trampen die Standard-Reise-Methode der studentischen Jugend",
+  "neu": "In der Bundesrepublik war Trampen als Reisemethode unter der studentischen Jugend {{24:gang und gäbe}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2063R-alte-zivilisationen.html",
+  "alt": "Doch die <em>Indus-Schrift</em>, in über 4.000 Inschriften belegt, bleibt bis heute unentziffert;",
+  "neu": "Doch bei der <em>Indus-Schrift</em>, in über 4.000 Inschriften belegt, {{35:tappt}} die Forschung bis heute {{35:im Dunkeln}};",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2063R-alte-zivilisationen.html",
+  "alt": "Hieroglyphen und Keilschrift wurden in der Antike entziffert oder im Mittelalter rekonstruiert",
+  "neu": "Hieroglyphen und Keilschrift wurden im 19. Jahrhundert entziffert",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler und Widerspruch zu Absatz 2 (Champollion 1822): Hieroglyphen und Keilschrift wurden im 19. Jahrhundert entziffert.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2064S-vorstellungsgespraech.html",
+  "alt": "ein Projekt zum Abschluss gebracht haben",
+  "neu": "ein Projekt {{45:über die Bühne gebracht}} haben",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2064S-vorstellungsgespraech.html",
+  "alt": "statt einer Punktzahl",
+  "neu": "statt eines Einzelbetrags",
+  "korrektur": true,
+  "notiz": "Kein Idiom: ‚Punktzahl‘ ist hier sinnwidrig; gemeint ist ein einzelner Betrag.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2064S-vorstellungsgespraech.html",
+  "alt": "Wer in Deutschland kommt",
+  "neu": "Wer nach Deutschland kommt",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Richtungsangabe: ‚nach Deutschland kommen‘.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2065R-frauenwahlrecht.html",
+  "alt": "aber politisch wenig Antworten bekommt",
+  "neu": "politisch aber weitgehend {{89:unter den Tisch fällt}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2066S-titanic-prophezeiung.html",
+  "alt": "eine fiktionalen Schiffsunglück",
+  "neu": "ein fiktionales Schiffsunglück",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Genus/Deklination: das Schiffsunglück.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2066S-titanic-prophezeiung.html",
+  "alt": "Die Übereinstimmungen zwischen Roman und Realität sind frappant.",
+  "neu": "Die Übereinstimmungen zwischen Roman und Realität {{90:springen}} geradezu {{90:ins Auge}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2066S-titanic-prophezeiung.html",
+  "alt": "zufällig die nächste reale Katastrophe ähneln",
+  "neu": "zufällig der nächsten realen Katastrophe ähneln",
+  "korrektur": true,
+  "notiz": "Kein Idiom: ‚ähneln‘ verlangt den Dativ.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2066S-titanic-prophezeiung.html",
+  "alt": "Die ähnlichkeit ist",
+  "neu": "Die Ähnlichkeit ist",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Substantiv, großzuschreiben.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2066S-titanic-prophezeiung.html",
+  "alt": "1845 schrieb Edgar Allan Poe",
+  "neu": "1838 schrieb Edgar Allan Poe",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler: Poes Arthur Gordon Pym erschien 1838.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2066S-titanic-prophezeiung.html",
+  "alt": "drei Jahre nach dem Untergang seines fiktiven Schiffes",
+  "neu": "drei Jahre nach dem Untergang der Titanic",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Logikfehler: Robertson starb drei Jahre nach dem Untergang der Titanic (1912), nicht seines fiktiven Schiffes (1898).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2067R-walden-thoreau.html",
+  "alt": "als ferner Anker",
+  "neu": "als fernen Anker",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Akkusativ (auf Walden als fernen Anker).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2067R-walden-thoreau.html",
+  "alt": "Wieviel brauche ich wirklich?",
+  "neu": "Wie viel brauche ich wirklich?",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Neue Rechtschreibung: ‚wie viel‘ getrennt.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2067R-walden-thoreau.html",
+  "alt": "Thoreau ging am 6. Mai 1862",
+  "neu": "Thoreau starb am 6. Mai 1862",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Verb fehlt sinngemäß: ‚ging an Tuberkulose‘ ist kein Deutsch.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2067R-walden-thoreau.html",
+  "alt": "Beides war ihm bis zum Schluss wichtiger als der Lärm seiner Zeit.",
+  "neu": "Beides {{6:lag}} ihm bis zum Schluss mehr {{6:am Herzen}} als der Lärm seiner Zeit.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2068S-konsumismus.html",
+  "alt": "Die Mittelschicht imitiert sie.",
+  "neu": "Die Mittelschicht {{39:tritt}} in ihre {{39:Fußstapfen}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2068S-konsumismus.html",
+  "alt": "ironisch und Markenkritisch",
+  "neu": "ironisch und markenkritisch",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Adjektiv, kleinzuschreiben.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2014S-visum-staatsbuergerschaft.html",
+  "alt": "Wer besondere Integrationsleistungen vorweist — etwa Sprachkenntnisse auf C1-Niveau, hervorragende schulische oder berufliche Leistungen oder dauerhaftes ehrenamtliches Engagement — kann den Antrag schon nach drei Jahren stellen.",
+  "neu": "Wer besondere Integrationsleistungen vorwies — etwa Sprachkenntnisse auf C1-Niveau, hervorragende schulische oder berufliche Leistungen oder dauerhaftes ehrenamtliches Engagement —, konnte den Antrag schon nach drei Jahren stellen; diese Möglichkeit hat der Bundestag im Oktober 2025 allerdings wieder abgeschafft.",
+  "korrektur": true,
+  "notiz": "Kein Idiom: veraltet. Die „Turbo-Einbürgerung“ nach drei Jahren wurde am 8. Oktober 2025 abgeschafft (in Kraft seit 30. Oktober 2025). Die Schreibaufgabe dazu bleibt als Diskussionsfrage sinnvoll.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2015R-umgekehrter-kulturschock.html",
+  "alt": "durchlebt die Tiefphase nicht weniger schmerzhaft, aber länger",
+  "neu": "durchlebt die Tiefphase weniger heftig, dafür aber länger",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Widerspruch im Original („nicht weniger schmerzhaft“ vs. „mittleres Niveau“ und „scharfer, kürzerer Schmerz“ früher).",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2016S-deutschnamibier.html",
+  "alt": "Im Mai 2021 erkannte der Deutsche Bundestag dies offiziell als solchen an",
+  "neu": "Im Mai 2021 erkannte die Bundesregierung dies offiziell als solchen an",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler. Die Anerkennung 2021 kam von der Bundesregierung (Außenminister Maas), nicht vom Bundestag.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2017R-heimweh-fernweh.html",
+  "alt": "Auf demselben Muster folgt <em>Fernweh</em>",
+  "neu": "Nach demselben Muster gebildet ist <em>Fernweh</em>",
+  "korrektur": true,
+  "notiz": "Kein Idiom: „auf demselben Muster folgt“ ist kein Deutsch.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2017R-heimweh-fernweh.html",
+  "alt": "Und ähnlich folgt eine ganze Reihe von <em>-weh</em>-Bildungen",
+  "neu": "Und ähnlich folgt eine ganze Reihe verwandter Gefühlswörter",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Die danach genannten Wörter sind keine -weh-Bildungen.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2026S-emojis-kommunikation.html",
+  "alt": "schreibt — ob er es weiß oder nicht — eine Generation hinter sich her",
+  "neu": "hinkt — ob er es weiß oder nicht — eine Generation hinterher",
+  "korrektur": true,
+  "notiz": "Kein Idiom: „eine Generation hinter sich her schreiben“ ist sinnlos.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2034S-probleme-beschreiben.html",
+  "alt": "Im deutschen Strafrecht gibt es das Konzept des <em>schweren Fehlers</em> seit der Reform 2002 — wer ihn macht, haftet anders als bei einem leichten Versehen.",
+  "neu": "Im Arbeitsrecht etwa entscheidet der Grad des Verschuldens darüber, wie ein Arbeitnehmer haftet — bei leichter Fahrlässigkeit in der Regel gar nicht, bei grober meist voll.",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler. Ein „Konzept des schweren Fehlers seit der Reform 2002“ gibt es im Strafrecht nicht; „haften“ gehört ins Zivilrecht.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2036S-wettlauf-ins-all.html",
+  "alt": "über 200 erfolgreiche Falcon-Starts hinter sich. Konkurrenten wie Blue Origin (gegründet 2000 von Jeff Bezos) und Rocket Lab (Peter Beck, 2006) folgen.",
+  "neu": "weit über 500 erfolgreiche Falcon-Starts hinter sich. Konkurrenten wie Blue Origin (gegründet 2000 von Jeff Bezos) und Rocket Lab (Peter Beck, 2006) folgen mit deutlichem Abstand.",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Zahl veraltet (Anfang 2026 weit über 500 Falcon-Starts). Die geplante Redewendung „auf den Fersen sein“ habe ich gestrichen: Die Konkurrenz liegt weit zurück.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2036S-wettlauf-ins-all.html",
+  "alt": "eine zivile Raumfahrtbehörde aufbauen sollte",
+  "neu": "eine zivile Raumfahrtbehörde {{33:auf die Beine stellen}} sollte",
+  "pruefer": "angepasst",
+  "notiz": "Ersatz: „auf den Fersen sein“ war sachlich falsch (Konkurrenz weit zurück)."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2048S-datenschutz-grundrecht.html",
+  "alt": "Das Europäische Parlament lehnte den ursprünglichen Vorschlag im November 2023 ab;",
+  "neu": "Das Europäische Parlament legte im November 2023 eine eigene Position fest, die das Durchleuchten verschlüsselter Kommunikation ausschließt;",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler. Das Parlament hat 2023 nicht abgelehnt, sondern eine Gegenposition beschlossen.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2054S-informelle-kommunikation.html",
+  "alt": "2025 <em>Schere</em>",
+  "neu": "2025 <em>das crazy</em>",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler. Jugendwort 2025 ist „das crazy“ (Langenscheidt, nicht Pons, organisiert die Wahl).",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2054S-informelle-kommunikation.html",
+  "alt": "jährlich vom Pons-Verlag mit der Wahl",
+  "neu": "jährlich vom Langenscheidt-Verlag mit der Wahl",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Die Wahl zum Jugendwort organisiert Langenscheidt.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2056S-weniger-mehr.html",
+  "alt": "Soziale Medien haben sie auf Dauerstellung gebracht",
+  "neu": "Soziale Medien haben sie zum Dauerzustand gemacht",
+  "korrektur": true,
+  "notiz": "Kein Idiom: „auf Dauerstellung gebracht“ ist kein Deutsch.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2057R-robinson-crusoe.html",
+  "alt": "das Schiff bringt ihn am 19. Dezember 1686 nach England zurück",
+  "neu": "das Schiff verlässt mit ihm am 19. Dezember 1686 die Insel und bringt ihn nach England zurück",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Sachfehler. Am 19.12.1686 verlässt Crusoe die Insel; England erreicht er erst 1687.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2066S-titanic-prophezeiung.html",
+  "alt": "Beide sind etwa 800 Fuß (244 m) lang — die Titanic 269 m, der Titan 800 Fuß.",
+  "neu": "Beide sind ähnlich lang — der Titan 800 Fuß (244 m), die Titanic 882 Fuß (269 m).",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Widerspruch im Original („beide etwa 244 m“, dann Titanic 269 m).",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_2067R-walden-thoreau.html",
+  "alt": "fast 175 Jahre nach Erstausgabe",
+  "neu": "gut 170 Jahre nach Erstausgabe",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Walden erschien 1854, das sind 2026 rund 172 Jahre.",
+  "pruefer": "angepasst"
+ }
+]

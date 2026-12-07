@@ -1,0 +1,416 @@
+[
+ {
+  "datei": "htmlS/C1/DE_C1_1013R-technokultur-berlin.html",
+  "alt": "Und dennoch — oder vielleicht gerade deswegen — verhandelt sie heute, anders als noch vor zehn Jahren, ihre eigene Existenz.",
+  "neu": "Und dennoch {{29:steht}} heute, anders als noch vor zehn Jahren, ihre eigene Existenz {{29:auf dem Spiel}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „gerade deswegen“ hätte behauptet, die UNESCO-Anerkennung gefährde die Szene → Einschub gestrichen."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1013R-technokultur-berlin.html",
+  "alt": "dass rund 46 Prozent der befragten Clubs eine Schließung innerhalb der nächsten zwölf Monate erwägen.",
+  "neu": "dass rund 46 Prozent der befragten Clubs erwägen, innerhalb der nächsten zwölf Monate {{50:das Handtuch zu werfen}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1014S-musikinstrumente.html",
+  "alt": "Wer derartig viel Energie in ein Instrument investiert, dem ist Musik",
+  "neu": "Wer sich für ein einziges Instrument derart {{46:ins Zeug legt}}, dem ist Musik",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1014S-musikinstrumente.html",
+  "alt": "Vor dem Hohle Fels und seinen Schwesterhöhlen stand die Wissenschaft jahrzehntelang ratlos:",
+  "neu": "Was den Hohlen Fels und seine Schwesterhöhlen betraf, {{35:tappte}} die Wissenschaft jahrzehntelang {{35:im Dunkeln}}:",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Eigenname dekliniert (den Hohlen Fels), „beim“ klang nach Ortsangabe."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1015R-musik-intelligenz.html",
+  "alt": "Die mediale Übersetzung war eine andere.",
+  "neu": "In der öffentlichen Verwertung dagegen wurde die Sache {{79:auf die Spitze getrieben}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Die Beispiele danach (Verlage, Gouverneur, Sony) sind keine „Medien“."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1016S-neue-musikrichtungen.html",
+  "alt": "Die Plattformen reagieren mit doppelter Strategie:",
+  "neu": "Die Plattformen versuchen, zwei Ziele {{38:unter einen Hut zu bringen}}:",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Doppelung mit dem Folgesatz."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1017R-musikalische-schoenheit.html",
+  "alt": "Sein Vorschlag: Musik sei nichts anderes als",
+  "neu": "Seinen Gegenentwurf {{12:brachte}} er in einer Formel {{12:auf den Punkt}}: Musik sei nichts anderes als",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1017R-musikalische-schoenheit.html",
+  "alt": "Wagner revanchierte sich auf seine Weise:",
+  "neu": "Wagner, dem dieser Kritiker {{40:ein Dorn im Auge war}}, revanchierte sich auf seine Weise:",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1018S-beethoven-mozart.html",
+  "alt": "Erst etwa mit zehn Jahren entdeckte Ludwig das eigene Interesse an Musik, danach allerdings mit der ihm später typischen Hartnäckigkeit.",
+  "neu": "Erst etwa mit zehn Jahren entdeckte Ludwig das eigene Interesse an Musik — dann aber {{34:blieb}} er mit der ihm später typischen Hartnäckigkeit {{34:am Ball}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Geviertstrich wie im übrigen Text."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1023R-sturm-und-drang.html",
+  "alt": "Der Sturm und Drang endete fast so abrupt, wie er begonnen hatte.",
+  "neu": "Der Sturm und Drang {{66:verschwand}} fast so abrupt {{66:von der Bildfläche}}, wie er aufgetaucht war.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1024S-sisyphos.html",
+  "alt": "wie Sisyphos den Götterboten Hermes überlistet",
+  "neu": "wie Sisyphos den Götterboten Hermes {{91:an der Nase herumführt}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1025R-gebrueder-grimm.html",
+  "alt": "und wurden noch im selben Jahr aus dem Staatsdienst entlassen;",
+  "neu": "und wurden noch im selben Jahr kurzerhand {{77:vor die Tür gesetzt}};",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1025R-gebrueder-grimm.html",
+  "alt": "Die Brüder kamen — bei einem Plan von rund acht Bänden — bis zum Buchstaben F, als Wilhelm 1859 starb, und bis Ende des Buchstaben F erweitert, als Jakob 1863 mitten im Wort <em>Frucht</em> die Feder fallen ließ.",
+  "neu": "Geplant waren rund acht Bände. Als Wilhelm 1859 starb, waren die Brüder beim Buchstaben D angekommen; Jakob schaffte es noch bis ins F und ließ 1863 mitten im Wort <em>Frucht</em> die Feder fallen.",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Satz im Original grammatisch kaputt („und bis Ende des Buchstaben F erweitert“) und sachlich falsch (Wilhelm starb während der Arbeit am D).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1026S-wilhelm-von-humboldt.html",
+  "alt": "In diesem knappen Zeitraum entwarf er das Konzept einer neuen Universität, die im Oktober 1810 in Berlin eröffnet wurde",
+  "neu": "In diesem knappen Zeitraum {{33:stellte}} er eine neue Universität {{33:auf die Beine}}, die im Oktober 1810 in Berlin eröffnet wurde",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1026S-wilhelm-von-humboldt.html",
+  "alt": "Er trat 1819 aus dem Staatsdienst aus, weil er",
+  "neu": "Er {{82:kehrte}} 1819 dem Staatsdienst {{82:den Rücken}}, weil er",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1027R-kant-aufklaerung.html",
+  "alt": "Kants Antwort, knapp und programmatisch, lautete:",
+  "neu": "Kant {{12:brachte}} seine Antwort programmatisch {{12:auf den Punkt}}:",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „knapp“ steckt schon in „auf den Punkt bringen“."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1027R-kant-aufklaerung.html",
+  "alt": "Wer denkt, er sei jetzt aufgeklärt, hat den Vorgang schon wieder verlassen.",
+  "neu": "Wer glaubt, er sei jetzt aufgeklärt, und sich {{76:auf seinen Lorbeeren ausruht}}, hat den Vorgang schon wieder verlassen.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1028S-bewusstseinsstrom.html",
+  "alt": "mitzudenken, scheitert.",
+  "neu": "mitzudenken, {{96:verliert}} schnell {{96:den Faden}}.",
+  "pruefer": "ok",
+  "notiz": "Zweitprüfer: Text in Ordnung; die Bedeutungsangabe von „den Faden verlieren“ war zu eng (nur „beim Sprechen“) → in der Liste erweitert."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1028S-bewusstseinsstrom.html",
+  "alt": "eines wiener Offiziers",
+  "neu": "eines Wiener Offiziers",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Rechtschreibfehler im Original (wiener → Wiener).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1033R-zeitwahrnehmung.html",
+  "alt": "Wer in besonderer Aufgabenüberlastung steckt, dem gerinnt die Gegenwart auf eine zähe Art ‚jetzt‘.",
+  "neu": "Wer dagegen {{7:alle Hände voll zu tun hat}}, dem gerinnt die Gegenwart zu einem zähen ‚Jetzt‘.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Satzrest „auf eine zähe Art ‚jetzt‘“ war schon im Original ungrammatisch → mitgeglättet."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1033R-zeitwahrnehmung.html",
+  "alt": "ist in Wahrheit Zeit-Lüftungsbeziehung im Rückblick.",
+  "neu": "ist in Wahrheit eine Dehnung im Rückblick.",
+  "korrektur": true,
+  "notiz": "Kein Idiom: „Zeit-Lüftungsbeziehung“ ist ein sinnloses Wort im Original.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1034S-warum-schlafen-wir.html",
+  "alt": "aber sie werden konsequent ignoriert.",
+  "neu": "aber im Alltag {{89:fallen}} sie regelmäßig {{89:unter den Tisch}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1035R-psychoanalyse.html",
+  "alt": "in der bis heute keine Seite endgültig gewonnen hat.",
+  "neu": "in der bis heute keine Seite {{54:das letzte Wort hat}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1036S-urknalltheorie.html",
+  "alt": "ein hartnäckiges Rauschen, das sie nicht wegbekamen",
+  "neu": "ein hartnäckiges Rauschen, das sie einfach nicht {{21:in den Griff bekamen}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1037R-kafka-verwandlung.html",
+  "alt": "Schritt für Schritt wendet sich seine Familie — Vater, Mutter, Schwester Grete — von ihm ab;",
+  "neu": "Schritt für Schritt {{11:lässt}} ihn seine Familie — Vater, Mutter, Schwester Grete — {{11:im Stich}};",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1038S-gedaechtnis.html",
+  "alt": "Was im Inneren unserer Nervenzellen geschieht, wenn etwas erinnert wird, hat der österreichisch-amerikanische Neurowissenschaftler Eric Kandel an Meeresschnecken (Aplysia) jahrzehntelang erforscht.",
+  "neu": "Der Frage, was im Inneren unserer Nervenzellen geschieht, wenn etwas erinnert wird, {{17:ging}} der österreichisch-amerikanische Neurowissenschaftler Eric Kandel an Meeresschnecken (Aplysia) jahrzehntelang {{17:auf den Grund}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Konstruktionsbruch („Was …, dieser Frage …“)."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1043R-romantik-malerei.html",
+  "alt": "Die Schlangen vor den Häusern reichten an manchen Tagen drei Stunden.",
+  "neu": "Die Häuser {{70:platzten}} {{70:aus allen Nähten}}; an manchen Tagen stand man drei Stunden an.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1044S-stummfilm-tonfilm.html",
+  "alt": "ist allerdings später erfunden worden",
+  "neu": "ist allerdings {{42:aus der Luft gegriffen}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1044S-stummfilm-tonfilm.html",
+  "alt": "Die meisten Stars überlebten den Wechsel nicht —",
+  "neu": "Die meisten Stars {{66:verschwanden}} mit dem Wechsel {{66:von der Bildfläche}} —",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1045R-van-gogh.html",
+  "alt": "Theos Witwe verwaltete nach dem Tod beider Brüder den Nachlass und sorgte",
+  "neu": "Theos Witwe {{52:nahm}} nach dem Tod beider Brüder den Nachlass {{52:in die Hand}} und sorgte",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1046S-dadaismus.html",
+  "alt": "Dadas Programm bestand bewusst aus dem Anti-Programm.",
+  "neu": "Dada {{75:fiel}} bewusst {{75:aus dem Rahmen}}: Sein Programm war das Anti-Programm.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „wollte mit Absicht“ doppelt."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1046S-dadaismus.html",
+  "alt": "wenige Künstler, wenige Geld",
+  "neu": "wenige Künstler, wenig Geld",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Grammatikfehler im Original („wenige Geld“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1047R-nietzsche-kunst-rausch.html",
+  "alt": "Nietzsche sah seine Aufgabe darin, diese Synthese",
+  "neu": "Nietzsche {{59:hatte}} es {{59:sich in den Kopf gesetzt}}, diese Synthese",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1048S-frueher-animationsfilm.html",
+  "alt": "bis Reynaud durch die billiger reproduzierbaren Lumière-Filme verdrängt wurde",
+  "neu": "bis Reynaud gegen die billiger reproduzierbaren Lumière-Filme {{26:den Kürzeren zog}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1053R-einstein.html",
+  "alt": "hatte mit seinen Professoren Ärger",
+  "neu": "{{32:geriet}} {{32:sich}} mit seinen Professoren {{32:in die Haare}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1053R-einstein.html",
+  "alt": "in den USA auf; er kehrte nicht mehr zurück.",
+  "neu": "in den USA auf; er {{82:kehrte}} Deutschland für immer {{82:den Rücken}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1053R-einstein.html",
+  "alt": "Einstein, der jüdischen Herkunft,",
+  "neu": "Einstein, jüdischer Herkunft,",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Grammatikfehler im Original („der jüdischen Herkunft“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1053R-einstein.html",
+  "alt": "lehnte aber 1952 das Angebot der israelischen Regierung ab, ihm die Präsidentschaft des neuen Staates anzubieten",
+  "neu": "lehnte aber 1952 die Präsidentschaft des neuen Staates ab, die ihm die israelische Regierung angeboten hatte",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Logikfehler im Original (er lehnte „das Angebot ab, ihm … anzubieten“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1054S-gandhi.html",
+  "alt": "Mehrere Stunden täglich spann Gandhi öffentlich Baumwolle, was zwei Botschaften enthielt:",
+  "neu": "Mehrere Stunden täglich spann Gandhi öffentlich Baumwolle — und {{97:schlug}} damit {{97:zwei Fliegen mit einer Klappe}}, denn die Geste enthielt zwei Botschaften:",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Ohne „enthielt“ hing die Aufzählung im Akkusativ in der Luft."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1055R-genealogie.html",
+  "alt": "sogar gelöste Kriminalfälle (etwa der Golden-State-Killer 2018,",
+  "neu": "sogar Verbrecher, denen die Ermittler so {{83:auf die Schliche kamen}} (etwa der Golden-State-Killer 2018,",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1056S-selbstbild.html",
+  "alt": "Der Umgang mit dieser Vielheit ist eine neue, anspruchsvolle Form der",
+  "neu": "Diese Vielheit {{38:unter einen Hut zu bringen}}, ist eine neue, anspruchsvolle Form der",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1056S-selbstbild.html",
+  "alt": "filterten Version",
+  "neu": "gefilterten Version",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Tippfehler im Original („filterten“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1057R-dichtung.html",
+  "alt": "Auf den ersten Blick sind die drei Dichter denkbar unterschiedlich:",
+  "neu": "Die Unterschiede zwischen den drei Dichtern {{15:liegen}} {{15:auf der Hand}}:",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1057R-dichtung.html",
+  "alt": "einen eingesperrten Großkatzen",
+  "neu": "eine eingesperrte Großkatze",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Genusfehler im Original (die Großkatze).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1057R-dichtung.html",
+  "alt": "Und alle drei, obwohl sie deutsche Sprache und Literatur entscheidend geprägt haben, hat das Land seine Schwierigkeiten gemacht",
+  "neu": "Und allen dreien, obwohl sie deutsche Sprache und Literatur entscheidend geprägt haben, hat das Land Schwierigkeiten gemacht",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Kasusfehler im Original („alle drei … hat das Land Schwierigkeiten gemacht“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1058S-mount-everest.html",
+  "alt": "sein Leichnam wurde erst 1999 gefunden, ohne dass je geklärt werden konnte, ob er den Gipfel erreichte.",
+  "neu": "sein Leichnam wurde erst 1999 gefunden. Ob er den Gipfel erreichte? In dieser Frage {{35:tappt}} man bis heute {{35:im Dunkeln}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1058S-mount-everest.html",
+  "alt": "it\\u2019s",
+  "neu": "it’s",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Im Original stand an fünf Stellen sichtbar „it\\u2019s“ statt „it’s“.",
+  "alle": true,
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1063R-antihelden.html",
+  "alt": "fällt eine gemeinsame Eigenheit auf",
+  "neu": "{{90:springt}} eine gemeinsame Eigenheit {{90:ins Auge}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1063R-antihelden.html",
+  "alt": "Als die Serie 1999 startete, war ihr Modell — eine Mafia-Familie als Hauptfiguren-Cluster, mit dem Mafia-Boss Tony Soprano als sympathisch gezeichnetem Mörder — eine Provokation.",
+  "neu": "Als die Serie 1999 startete, {{75:fiel}} ihr Modell — eine Mafia-Familie als Hauptfiguren-Cluster, mit dem Mafia-Boss Tony Soprano als sympathisch gezeichnetem Mörder — völlig {{75:aus dem Rahmen}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Mein Umbau hatte zwei finite Verben im Satz."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1063R-antihelden.html",
+  "alt": "Antihelden sind kein Erfindung",
+  "neu": "Antihelden sind keine Erfindung",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Grammatikfehler im Original („kein Erfindung“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1064S-ebooks.html",
+  "alt": "eine Allianz aus Thalia, Hugendubel und anderen",
+  "neu": "eine Allianz, in der Thalia, Hugendubel und andere {{41:an einem Strang ziehen}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1065R-bibliothek-zukunft.html",
+  "alt": "Damals galt die Sache als ausgemacht:",
+  "neu": "Damals {{15:lag}} es scheinbar {{15:auf der Hand}}:",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1066S-fiktion-realitaet.html",
+  "alt": "Das ist filmisch nötig, lässt aber das Original verschwimmen.",
+  "neu": "Das ist filmisch nötig, doch dabei {{4:verliert}} man das Original leicht {{4:aus den Augen}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1066S-fiktion-realitaet.html",
+  "alt": "das Leben Oskar Schindlers — ein deutscher Industrieller",
+  "neu": "das Leben Oskar Schindlers — eines deutschen Industriellen",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Kasusfehler in der Apposition (Genitiv).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1067R-stefan-zweig.html",
+  "alt": "klingt heute gefährdet.",
+  "neu": "{{13:steht}} heute {{13:auf der Kippe}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1067R-stefan-zweig.html",
+  "alt": "hat eine Generation neue Leser herangeführt",
+  "neu": "hat Zweig eine ganze Generation neuer Leser zugeführt",
+  "korrektur": true,
+  "notiz": "Kein Idiom: Satz im Original grammatisch unvollständig („hat eine Generation neue Leser herangeführt“).",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1068S-nostalgie-medien.html",
+  "alt": "Wer ‚Make America Great Again‘ liest, liest die nostalgische Grundstimmung mit.",
+  "neu": "Wer ‚Make America Great Again‘ hört, muss nicht erst {{28:zwischen den Zeilen lesen}}: Die nostalgische Grundstimmung steckt schon im ‚Again‘.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Die Nostalgie steht offen im „Again“, nicht zwischen den Zeilen."
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1043R-romantik-malerei.html",
+  "alt": "das Berliner Alte Nationalmuseum",
+  "neu": "die Berliner Alte Nationalgalerie",
+  "korrektur": true,
+  "notiz": "Kein Idiom (Zweitprüfer): Das Museum heißt Alte Nationalgalerie.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1053R-einstein.html",
+  "alt": "Wer im Jahr 1900 voraussagen wollte, welcher der damals",
+  "neu": "Wer im Jahr 1900 voraussagen wollte, ob der damals",
+  "korrektur": true,
+  "notiz": "Kein Idiom (Zweitprüfer): „welcher der damals … Student … weit kommen würde“ ungrammatisch.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1058S-mount-everest.html",
+  "alt": "beim dritten Britischen Everest-Versuch",
+  "neu": "beim dritten britischen Everest-Versuch",
+  "korrektur": true,
+  "notiz": "Kein Idiom (Zweitprüfer): Kleinschreibung des Adjektivs.",
+  "pruefer": "angepasst"
+ },
+ {
+  "datei": "htmlS/C1/DE_C1_1063R-antihelden.html",
+  "alt": "Serien der letzten 25 Jahre nebeneinander legt",
+  "neu": "Serien der letzten 25 Jahre nebeneinanderlegt",
+  "korrektur": true,
+  "notiz": "Kein Idiom (Zweitprüfer): Zusammenschreibung.",
+  "pruefer": "angepasst"
+ }
+]

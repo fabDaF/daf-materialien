@@ -1,0 +1,265 @@
+[
+ {
+  "datei": "DE_B2_1013R-erasmus.html",
+  "alt": "Die Frage nach dem Mehrwert stellt sich kaum noch.",
+  "neu": "Der Mehrwert {{15:liegt}} heute {{15:auf der Hand}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1016R-work-and-travel.html",
+  "alt": "Sofia aus Wien hatte schon immer davon geträumt, einmal",
+  "neu": "Sofia aus Wien hatte es sich schon früh {{59:in den Kopf gesetzt}}, einmal",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „schon immer … in den Kopf gesetzt“ unlogisch (Entschluss hat Zeitpunkt) → „schon früh“."
+ },
+ {
+  "datei": "DE_B2_1036R-evolutionstheorie.html",
+  "alt": "denn sie brach mit den alten Dogmen. Die Kirche konnte nicht akzeptieren, dass",
+  "neu": "denn sie brach mit den alten Dogmen. Der Kirche war die Theorie {{40:ein Dorn im Auge}}: Sie konnte nicht akzeptieren, dass",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1036R-evolutionstheorie.html",
+  "alt": "Die Starken überleben, die Schwachen dagegen sterben aus.",
+  "neu": "Die Starken überleben, die Schwachen dagegen {{26:ziehen den Kürzeren}} und sterben aus.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1043R-menschliche-maengel.html",
+  "alt": "</span> Mensch, der überreagiert;",
+  "neu": "</span> Mensch, der bei jeder Kleinigkeit {{87:in die Luft geht}};",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1046R-kuenstliche-intelligenz.html",
+  "alt": "die uns in die Irre führt?",
+  "neu": "die uns {{91:an der Nase herumführt}}?",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1046R-kuenstliche-intelligenz.html",
+  "alt": "Dabei offenbart ein genauer Blick einen gravierenden Mangel dieser künstlichen Empathie.",
+  "neu": "Dabei {{90:springt}} bei genauerem Hinsehen ein gravierender Mangel dieser künstlichen Empathie {{90:ins Auge}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „genauerem Hinsehen“ idiomatischer."
+ },
+ {
+  "datei": "DE_B2_1053R-moeglichkeiten-des-internets.html",
+  "alt": "unser Leben mit anderen zu teilen ist absolut normal.",
+  "neu": "unser Leben mit anderen zu teilen ist heute {{24:gang und gäbe}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1053R-moeglichkeiten-des-internets.html",
+  "alt": "Zum Glück gibt es viele virtuelle Shoppingmöglichkeiten.",
+  "neu": "Zum Glück {{37:greift}} dir das Internet {{37:unter die Arme}}: Es gibt viele virtuelle Shoppingmöglichkeiten.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Folgesatz wiederholte „mithilfe des Internets“ → „ohne das Haus zu verlassen“."
+ },
+ {
+  "datei": "DE_B2_1056R-wohin-bringt-uns-das-internet.html",
+  "alt": "Dabei wissen wir über alles und jeden Bescheid.",
+  "neu": "Dabei sind wir über alles und jeden {{20:auf dem Laufenden}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1056R-wohin-bringt-uns-das-internet.html",
+  "alt": "Wie fast alles im Internet ist auch seine Zukunft nicht vorhersehbar.",
+  "neu": "Wie fast alles im Internet {{61:steht}} auch seine Zukunft {{61:in den Sternen}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1063R-karma.html",
+  "alt": "der nie gelernt hat, durch seine Klausur fällt",
+  "neu": "der nie gelernt hat, in der Klausur {{81:auf die Nase fällt}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_1066R-zen-feng-shui.html",
+  "alt": "Der Kaiser war empört.",
+  "neu": "Der Kaiser war {{43:vor den Kopf gestoßen}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2016R-burosprache.html",
+  "alt": "als sei man ein Sprachpurist, der die moderne Welt ablehnt.",
+  "neu": "als sei man ein Sprachpurist, der {{23:hinter dem Mond lebt}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2023R-smart-cities.html",
+  "alt": "Schon 2003 begann Südkorea, auf einer aufgeschütteten Landfläche vor der Hafenstadt Incheon eine Stadt aus dem Nichts zu bauen: Songdo.",
+  "neu": "Schon 2003 {{33:stellte}} Südkorea ein Großprojekt {{33:auf die Beine}}: Auf einer aufgeschütteten Landfläche vor der Hafenstadt Incheon sollte eine Stadt aus dem Nichts entstehen – Songdo.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „eine Stadt auf die Beine stellen“ schief (man stellt Projekte/Veranstaltungen auf die Beine) → Satz umgebaut."
+ },
+ {
+  "datei": "DE_B2_2023R-smart-cities.html",
+  "alt": "In einer Stadt, in der jeder Schritt erfasst wird,",
+  "neu": "In einer Stadt, in der die Technik den Bürgern ständig {{58:auf die Finger schaut}},",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „jemand“ verschleierte, dass es die Technik ist."
+ },
+ {
+  "datei": "DE_B2_2026R-gentrifizierung.html",
+  "alt": "die armen Bewohner können nicht mithalten und müssen weg.",
+  "neu": "die armen Bewohner {{26:ziehen den Kürzeren}} und müssen weg.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2026R-gentrifizierung.html",
+  "alt": "um Mietern zu kündigen oder",
+  "neu": "um Mieter {{77:vor die Tür zu setzen}} oder",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2033R-festivals-konzerte.html",
+  "alt": "reagierte die Musikwelt innerhalb von zehn Tagen.",
+  "neu": "{{33:stellte}} die Musikwelt innerhalb von zehn Tagen eine Hilfsaktion {{33:auf die Beine}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2036R-subkulturen.html",
+  "alt": "Über 300 Gäste tanzten in dem kleinen Raum.",
+  "neu": "Der kleine Raum {{70:platzte aus allen Nähten}}: Über 300 Gäste tanzten.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2036R-subkulturen.html",
+  "alt": "Punk war von Anfang an eine Kultur des Protests:",
+  "neu": "Punk {{9:tanzte}} von Anfang an bewusst {{9:aus der Reihe}}: Er war eine Kultur des Protests –",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Anschluss „– als Kultur des Protests:“ holprig."
+ },
+ {
+  "datei": "DE_B2_2043R-entwicklung-videospiele.html",
+  "alt": "und Analysten erklärten die Branche für tot.",
+  "neu": "viele Firmen {{50:warfen das Handtuch}}, und Analysten erklärten die Branche für tot.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2043R-rueckkehr-des-stillen-spielens.html",
+  "alt": "die unsere Aufmerksamkeit stündlich neu umkämpfen.",
+  "neu": "die {{51:Tag und Nacht}} um unsere Aufmerksamkeit kämpfen.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2046R-esport.html",
+  "alt": "Ob E-Sport eines Tages olympisch wird, bleibt offen",
+  "neu": "Ob E-Sport eines Tages olympisch wird, {{61:steht}} noch {{61:in den Sternen}}",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2053R-medizinische-entdeckungen.html",
+  "alt": "Über fünfzig Jahre lang rätselten Biologen darüber, wie sich Proteine",
+  "neu": "Über fünfzig Jahre lang {{35:tappten}} Biologen {{35:im Dunkeln}}, wenn es um die Frage ging, wie sich Proteine",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2053R-medizinische-entdeckungen.html",
+  "alt": "Es brauchte Forscherteams, mutige Patienten",
+  "neu": "Es brauchte Forscherteams, die {{41:an einem Strang zogen}}, mutige Patienten",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2056R-higgs-teilchen.html",
+  "alt": "Doch eine entscheidende Frage blieb lange offen:",
+  "neu": "Doch bei einer entscheidenden Frage {{35:tappten}} die Physiker lange {{35:im Dunkeln}}:",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2063R-tauschwirtschaft.html",
+  "alt": "Wer heute half, durfte morgen auf Hilfe hoffen.",
+  "neu": "Wer heute dem Nachbarn {{37:unter die Arme griff}}, durfte morgen auf Hilfe hoffen.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_2066R-wirtschaft-des-teilens.html",
+  "alt": "konnten die Designer Brian Chesky und Joe Gebbia ihre Miete kaum noch bezahlen.",
+  "neu": "{{22:kamen}} die Designer Brian Chesky und Joe Gebbia kaum noch {{22:über die Runden}} – die Miete für ihre Wohnung war fast nicht mehr zu bezahlen.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Information „Miete“ war verloren gegangen."
+ },
+ {
+  "datei": "DE_B2_2066R-wirtschaft-des-teilens.html",
+  "alt": "Die Vorteile lagen schnell auf der Hand.",
+  "neu": "Die Vorteile {{15:lagen}} schnell {{15:auf der Hand}}.",
+  "pruefer": "zweifel",
+  "notiz": "Redewendung stand schon im Text, nur markiert. Nebenbei Sachfehler im Original behoben: BlaBlaCar vermittelt Mitfahrten, keine Zimmer."
+ },
+ {
+  "datei": "DE_B2_3013R-die-geschichte-der-mythologie.html",
+  "alt": "Sie lieben, streiten, täuschen und rächen sich.",
+  "neu": "Sie lieben, {{32:geraten sich in die Haare}}, täuschen und rächen sich.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3013R-die-geschichte-der-mythologie.html",
+  "alt": "Und doch sind die alten Mythen nicht verschwunden,",
+  "neu": "Und doch sind die alten Mythen nicht {{66:von der Bildfläche verschwunden}},",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3016R-raub-des-hammers-von-thor.html",
+  "alt": "Thor tobte.",
+  "neu": "Thor {{87:ging in die Luft}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3023R-vom-aussterben-der-zeitung.html",
+  "alt": "verschwinden ganz oder werden",
+  "neu": "verschwinden ganz {{66:von der Bildfläche}} oder werden",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3026R-neue-kompetenzen-digitalisierung.html",
+  "alt": "</span> besucht, wird zurückgelassen.",
+  "neu": "</span> besucht, {{26:zieht den Kürzeren}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3033R-gibt-es-leben-im-weltall.html",
+  "alt": "Ob wir allein sind, wird sich nicht kurzfristig entscheiden.",
+  "neu": "Wann wir erfahren, ob wir allein sind, {{61:steht}} noch {{61:in den Sternen}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: ob wir allein sind, steht nicht in den Sternen – nur, wann wir es erfahren."
+ },
+ {
+  "datei": "DE_B2_3036R-durch-wurmloecher-reisen.html",
+  "alt": "Thorne, Morris und Yurtsever fragten sich:",
+  "neu": "Thorne, Morris und Yurtsever wollten der Frage {{17:auf den Grund gehen}}:",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3043R-sapir-whorf-hypothese.html",
+  "alt": "Wer diese Sprache spricht, muss in jedem Moment wissen, wo Norden ist.",
+  "neu": "Wer diese Sprache spricht, muss die Himmelsrichtungen in jedem Moment {{1:im Auge behalten}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: Plural."
+ },
+ {
+  "datei": "DE_B2_3043R-sapir-whorf-hypothese.html",
+  "alt": "Der moderne Konsens lässt sich etwa so zusammenfassen:",
+  "neu": "Der moderne Konsens lässt sich etwa so {{12:auf den Punkt bringen}}:",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3046R-sprachfamilien.html",
+  "alt": "Ihre Grammatik fällt sofort auf:",
+  "neu": "Ihre Grammatik {{90:springt}} sofort {{90:ins Auge}}:",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3053R-die-europaeische-union.html",
+  "alt": "zum ersten Mal verließ ein Mitglied freiwillig die Gemeinschaft.",
+  "neu": "zum ersten Mal {{82:kehrte}} ein Mitglied der Gemeinschaft freiwillig {{82:den Rücken}}.",
+  "pruefer": "ok"
+ },
+ {
+  "datei": "DE_B2_3066R-arbeit-und-burnout.html",
+  "alt": "Hinzu kommt das Gefühl, dass die eigene Arbeit nicht gesehen wird.",
+  "neu": "Hinzu kommt das Gefühl, dass die eigene Leistung {{89:unter den Tisch fällt}}.",
+  "pruefer": "angepasst",
+  "notiz": "Zweitprüfer: „Leistung fällt unter den Tisch“ ist die gängige Kollokation."
+ }
+]
