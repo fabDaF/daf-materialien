@@ -1215,14 +1215,76 @@ var GR_CHIPS = [
 var GR_HINTS = ["Hilfsverb", "Partizip II"];
 
 var GR_UMFORM = [
-  { vor:"Erst hungerte er zwei Wochen. Dann fühlte er sich wach.", pre:"Er fühlte sich wach, nachdem er zwei Wochen", a1:"gehungert", mid:"", a2:"hatte", post:"." },
-  { vor:"Erst kam er in die Ausbildung. Dann lernte er den Hunger kennen.", pre:"Er lernte den Hunger kennen, nachdem er in die Ausbildung", a1:"gekommen", mid:"", a2:"war", post:"." },
-  { vor:"Vorher dachte er nie über Essen nach. Jetzt dachte er an nichts anderes.", pre:"Vorher", a1:"hatte", mid:"er nie über Essen", a2:"nachgedacht", post:"." },
-  { vor:"Die Gruppe zog los. Danach kam Theron an.", pre:"Als Theron ankam,", a1:"war", mid:"die Gruppe schon", a2:"losgezogen", post:"." },
-  { vor:"Zuerst brauchte der Körper seine Vorräte auf. Dann stellte er auf Fett um.", pre:"Der Körper stellte auf Fett um, nachdem er seine Vorräte", a1:"aufgebraucht", mid:"", a2:"hatte", post:"." },
-  { vor:"Er verlor Gewicht. Vorher war er kräftiger gewesen.", pre:"Vorher", a1:"war", mid:"er kräftiger", a2:"gewesen", post:"." },
-  { vor:"Erst wurde er Soldat. Davor hatte er jahrelang gehungert.", pre:"Bevor er Soldat wurde,", a1:"hatte", mid:"er jahrelang", a2:"gehungert", post:"." },
-  { vor:"Die Erzieher nannten es Agoge. Diesen Namen gaben sie ihr schon lange vorher.", pre:"Den Namen", a1:"hatten", mid:"die Erzieher schon lange vorher", a2:"gegeben", post:"." }
+ {
+  "vor": "Erst hungerte er zwei Wochen. Dann fühlte er sich wach.",
+  "pre": "Er fühlte sich wach, nachdem er zwei Wochen",
+  "a1": "gehungert",
+  "mid": "",
+  "a2": "hatte",
+  "post": ".",
+  "h1": "Partizip II",
+  "h2": "Hilfsverb"
+ },
+ {
+  "vor": "Erst kam er in die Ausbildung. Dann lernte er den Hunger kennen.",
+  "pre": "Er lernte den Hunger kennen, nachdem er in die Ausbildung",
+  "a1": "gekommen",
+  "mid": "",
+  "a2": "war",
+  "post": ".",
+  "h1": "Partizip II",
+  "h2": "Hilfsverb"
+ },
+ {
+  "vor": "Vorher dachte er nie über Essen nach. Jetzt dachte er an nichts anderes.",
+  "pre": "Vorher",
+  "a1": "hatte",
+  "mid": "er nie über Essen",
+  "a2": "nachgedacht",
+  "post": "."
+ },
+ {
+  "vor": "Die Gruppe zog los. Danach kam Theron an.",
+  "pre": "Als Theron ankam,",
+  "a1": "war",
+  "mid": "die Gruppe schon",
+  "a2": "losgezogen",
+  "post": "."
+ },
+ {
+  "vor": "Zuerst brauchte der Körper seine Vorräte auf. Dann stellte er auf Fett um.",
+  "pre": "Der Körper stellte auf Fett um, nachdem er seine Vorräte",
+  "a1": "aufgebraucht",
+  "mid": "",
+  "a2": "hatte",
+  "post": ".",
+  "h1": "Partizip II",
+  "h2": "Hilfsverb"
+ },
+ {
+  "vor": "Er verlor Gewicht. Vorher war er kräftiger gewesen.",
+  "pre": "Vorher",
+  "a1": "war",
+  "mid": "er kräftiger",
+  "a2": "gewesen",
+  "post": "."
+ },
+ {
+  "vor": "Erst wurde er Soldat. Davor hatte er jahrelang gehungert.",
+  "pre": "Bevor er Soldat wurde,",
+  "a1": "hatte",
+  "mid": "er jahrelang",
+  "a2": "gehungert",
+  "post": "."
+ },
+ {
+  "vor": "Die Erzieher nannten es Agoge. Diesen Namen gaben sie ihr schon lange vorher.",
+  "pre": "Den Namen",
+  "a1": "hatten",
+  "mid": "die Erzieher schon lange vorher",
+  "a2": "gegeben",
+  "post": "."
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -1872,7 +1934,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

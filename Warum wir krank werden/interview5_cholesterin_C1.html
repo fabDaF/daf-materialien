@@ -1735,14 +1735,72 @@ var GR_CHIPS = [
 var GR_HINTS = ["Fokuspartikel", "Verb auf Position 2"];
 
 var GR_UMFORM = [
-  { vor:"Bei niedrigem LDL finde ich schwere Verkalkungen. (hervorheben)", pre:"", a1:"Selbst", mid:"bei niedrigem LDL", a2:"finde", post:" ich schwere Verkalkungen." },
-  { vor:"Wenn ich die Fraktionen kenne, lässt sich der Befund deuten. (spät)", pre:"", a1:"Erst", mid:"wenn ich die Fraktionen kenne,", a2:"lässt", post:" sich der Befund deuten." },
-  { vor:"Die Patienten mit den höchsten Werten erreichen ein hohes Alter. (gegen die Erwartung)", pre:"", a1:"Ausgerechnet", mid:"die Patienten mit den höchsten Werten", a2:"erreichen", post:" ein hohes Alter." },
-  { vor:"Nach vier Wochen waren die Entzündungswerte besser. (früh)", pre:"", a1:"Bereits", mid:"nach vier Wochen", a2:"waren", post:" die Entzündungswerte besser." },
-  { vor:"Die Leitlinien sagen das inzwischen selbst. (zugestehen)", pre:"", a1:"Immerhin", mid:"", a2:"sagen", post:" die Leitlinien das inzwischen selbst." },
-  { vor:"Höchstens ein Glas Saft ist vertretbar. (einschränken)", pre:"", a1:"Allenfalls", mid:"ein Glas Saft", a2:"ist", post:" vertretbar." },
-  { vor:"Nur die Hälfte der Patienten kennt ihre Fraktionen — und das ist wenig. (verneinend betonen)", pre:"", a1:"Nicht einmal", mid:"die Hälfte der Patienten", a2:"kennt", post:" ihre Fraktionen." },
-  { vor:"Der Wert sagt nur etwas über die Menge aus. (einschränken)", pre:"Der Wert", a1:"sagt", mid:"lediglich etwas über die Menge", a2:"aus", post:"." }
+ {
+  "vor": "Bei niedrigem LDL finde ich schwere Verkalkungen. (hervorheben)",
+  "pre": "",
+  "a1": "Selbst",
+  "mid": "bei niedrigem LDL",
+  "a2": "finde",
+  "post": " ich schwere Verkalkungen."
+ },
+ {
+  "vor": "Wenn ich die Fraktionen kenne, lässt sich der Befund deuten. (spät)",
+  "pre": "",
+  "a1": "Erst",
+  "mid": "wenn ich die Fraktionen kenne,",
+  "a2": "lässt",
+  "post": " sich der Befund deuten."
+ },
+ {
+  "vor": "Die Patienten mit den höchsten Werten erreichen ein hohes Alter. (gegen die Erwartung)",
+  "pre": "",
+  "a1": "Ausgerechnet",
+  "mid": "die Patienten mit den höchsten Werten",
+  "a2": "erreichen",
+  "post": " ein hohes Alter."
+ },
+ {
+  "vor": "Nach vier Wochen waren die Entzündungswerte besser. (früh)",
+  "pre": "",
+  "a1": "Bereits",
+  "mid": "nach vier Wochen",
+  "a2": "waren",
+  "post": " die Entzündungswerte besser."
+ },
+ {
+  "vor": "Die Leitlinien sagen das inzwischen selbst. (zugestehen)",
+  "pre": "",
+  "a1": "Immerhin",
+  "mid": "",
+  "a2": "sagen",
+  "post": " die Leitlinien das inzwischen selbst."
+ },
+ {
+  "vor": "Höchstens ein Glas Saft ist vertretbar. (einschränken)",
+  "pre": "",
+  "a1": "Allenfalls",
+  "mid": "ein Glas Saft",
+  "a2": "ist",
+  "post": " vertretbar."
+ },
+ {
+  "vor": "Nur die Hälfte der Patienten kennt ihre Fraktionen — und das ist wenig. (verneinend betonen)",
+  "pre": "",
+  "a1": "Nicht einmal",
+  "mid": "die Hälfte der Patienten",
+  "a2": "kennt",
+  "post": " ihre Fraktionen."
+ },
+ {
+  "vor": "Der Wert sagt nur etwas über die Menge aus. (einschränken)",
+  "pre": "Der Wert",
+  "a1": "sagt",
+  "mid": "lediglich etwas über die Menge",
+  "a2": "aus",
+  "post": ".",
+  "h1": "Verb (Position 2)",
+  "h2": "Verbzusatz"
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -2392,7 +2450,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

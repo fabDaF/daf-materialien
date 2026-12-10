@@ -2434,7 +2434,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

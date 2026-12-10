@@ -1136,14 +1136,74 @@ var GR_CHIPS = [
 var GR_HINTS = ["Modalverb", "Verb"];
 
 var GR_UMFORM = [
-  { vor:"Mach längere Pausen zwischen den Mahlzeiten.", pre:"Du", a1:"solltest", mid:"längere Pausen zwischen den Mahlzeiten", a2:"machen", post:"." },
-  { vor:"Fang mit zwei kurzen Einheiten pro Woche an.", pre:"Du", a1:"könntest", mid:"mit zwei kurzen Einheiten pro Woche", a2:"anfangen", post:"." },
-  { vor:"Iss abends früher.", pre:"Es", a1:"wäre", mid:"sinnvoll, abends früher zu", a2:"essen", post:"." },
-  { vor:"Verzichte nicht auf Fett, sondern auf schnelle Kohlenhydrate.", pre:"Du", a1:"solltest", mid:"nicht auf Fett, sondern auf schnelle Kohlenhydrate", a2:"verzichten", post:"." },
-  { vor:"Bau Muskelmasse auf, denn Muskeln verbrauchen Glukose.", pre:"Du", a1:"müsstest", mid:"vor allem Muskelmasse", a2:"aufbauen", post:"." },
-  { vor:"Erwarte keine Ergebnisse nach zwei Wochen.", pre:"Du", a1:"solltest", mid:"keine Ergebnisse nach zwei Wochen", a2:"erwarten", post:"." },
-  { vor:"Lies bei Fertigprodukten die Zutatenliste.", pre:"Es", a1:"wäre", mid:"klug, bei Fertigprodukten die Zutatenliste zu", a2:"lesen", post:"." },
-  { vor:"Gib dem Körper abends mehrere Stunden Ruhe.", pre:"Du", a1:"könntest", mid:"dem Körper abends mehrere Stunden Ruhe", a2:"geben", post:"." }
+ {
+  "vor": "Mach längere Pausen zwischen den Mahlzeiten.",
+  "pre": "Du",
+  "a1": "solltest",
+  "mid": "längere Pausen zwischen den Mahlzeiten",
+  "a2": "machen",
+  "post": "."
+ },
+ {
+  "vor": "Fang mit zwei kurzen Einheiten pro Woche an.",
+  "pre": "Du",
+  "a1": "könntest",
+  "mid": "mit zwei kurzen Einheiten pro Woche",
+  "a2": "anfangen",
+  "post": "."
+ },
+ {
+  "vor": "Iss abends früher.",
+  "pre": "Es",
+  "a1": "wäre",
+  "mid": "sinnvoll, abends früher zu",
+  "a2": "essen",
+  "post": ".",
+  "h1": "Verb (Konjunktiv II)",
+  "h2": "Verb"
+ },
+ {
+  "vor": "Verzichte nicht auf Fett, sondern auf schnelle Kohlenhydrate.",
+  "pre": "Du",
+  "a1": "solltest",
+  "mid": "nicht auf Fett, sondern auf schnelle Kohlenhydrate",
+  "a2": "verzichten",
+  "post": "."
+ },
+ {
+  "vor": "Bau Muskelmasse auf, denn Muskeln verbrauchen Glukose.",
+  "pre": "Du",
+  "a1": "müsstest",
+  "mid": "vor allem Muskelmasse",
+  "a2": "aufbauen",
+  "post": "."
+ },
+ {
+  "vor": "Erwarte keine Ergebnisse nach zwei Wochen.",
+  "pre": "Du",
+  "a1": "solltest",
+  "mid": "keine Ergebnisse nach zwei Wochen",
+  "a2": "erwarten",
+  "post": "."
+ },
+ {
+  "vor": "Lies bei Fertigprodukten die Zutatenliste.",
+  "pre": "Es",
+  "a1": "wäre",
+  "mid": "klug, bei Fertigprodukten die Zutatenliste zu",
+  "a2": "lesen",
+  "post": ".",
+  "h1": "Verb (Konjunktiv II)",
+  "h2": "Verb"
+ },
+ {
+  "vor": "Gib dem Körper abends mehrere Stunden Ruhe.",
+  "pre": "Du",
+  "a1": "könntest",
+  "mid": "dem Körper abends mehrere Stunden Ruhe",
+  "a2": "geben",
+  "post": "."
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -1793,7 +1853,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

@@ -1189,14 +1189,72 @@ var GR_CHIPS = [
 var GR_HINTS = ["werden-Form", "Infinitiv"];
 
 var GR_UMFORM = [
-  { vor:"Die Zahlen steigen weiter.", pre:"Die Zahlen", a1:"werden", mid:"in den nächsten Jahren weiter", a2:"steigen", post:"." },
-  { vor:"Irgendwann sieht niemand mehr darüber hinweg.", pre:"Irgendwann", a1:"wird", mid:"niemand mehr darüber hinweg", a2:"sehen", post:"." },
-  { vor:"Vermutlich ist auch sie betroffen.", pre:"Vermutlich", a1:"wird", mid:"auch sie betroffen", a2:"sein", post:"." },
-  { vor:"Ich fordere ab Montag den Insulinwert an.", pre:"Ab Montag", a1:"werde", mid:"ich den Insulinwert", a2:"anfordern", post:"." },
-  { vor:"Bei fünf Patienten kommt vermutlich nichts Spektakuläres heraus.", pre:"Vermutlich", a1:"wird", mid:"nichts Spektakuläres dabei", a2:"herauskommen", post:"." },
-  { vor:"Du liest diese Studie bestimmt noch.", pre:"Du", a1:"wirst", mid:"diese Studie bestimmt noch", a2:"lesen", post:"." },
-  { vor:"Neues Wissen braucht Jahre, bis es in den Praxen ankommt.", pre:"Es", a1:"wird", mid:"Jahre dauern, bis das Wissen in den Praxen", a2:"ankommt", post:"." },
-  { vor:"Wir reden in zehn Jahren anders über diese Störung.", pre:"In zehn Jahren", a1:"werden", mid:"wir anders über diese Störung", a2:"reden", post:"." }
+ {
+  "vor": "Die Zahlen steigen weiter.",
+  "pre": "Die Zahlen",
+  "a1": "werden",
+  "mid": "in den nächsten Jahren weiter",
+  "a2": "steigen",
+  "post": "."
+ },
+ {
+  "vor": "Irgendwann sieht niemand mehr darüber hinweg.",
+  "pre": "Irgendwann",
+  "a1": "wird",
+  "mid": "niemand mehr darüber hinweg",
+  "a2": "sehen",
+  "post": "."
+ },
+ {
+  "vor": "Vermutlich ist auch sie betroffen.",
+  "pre": "Vermutlich",
+  "a1": "wird",
+  "mid": "auch sie betroffen",
+  "a2": "sein",
+  "post": "."
+ },
+ {
+  "vor": "Ich fordere ab Montag den Insulinwert an.",
+  "pre": "Ab Montag",
+  "a1": "werde",
+  "mid": "ich den Insulinwert",
+  "a2": "anfordern",
+  "post": "."
+ },
+ {
+  "vor": "Bei fünf Patienten kommt vermutlich nichts Spektakuläres heraus.",
+  "pre": "Vermutlich",
+  "a1": "wird",
+  "mid": "nichts Spektakuläres dabei",
+  "a2": "herauskommen",
+  "post": "."
+ },
+ {
+  "vor": "Du liest diese Studie bestimmt noch.",
+  "pre": "Du",
+  "a1": "wirst",
+  "mid": "diese Studie bestimmt noch",
+  "a2": "lesen",
+  "post": "."
+ },
+ {
+  "vor": "Neues Wissen braucht Jahre, bis es in den Praxen ankommt.",
+  "pre": "Es",
+  "a1": "wird",
+  "mid": "Jahre dauern, bis das Wissen in den Praxen",
+  "a2": "ankommt",
+  "post": ".",
+  "h1": "werden-Form",
+  "h2": "Verb"
+ },
+ {
+  "vor": "Wir reden in zehn Jahren anders über diese Störung.",
+  "pre": "In zehn Jahren",
+  "a1": "werden",
+  "mid": "wir anders über diese Störung",
+  "a2": "reden",
+  "post": "."
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -1846,7 +1904,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

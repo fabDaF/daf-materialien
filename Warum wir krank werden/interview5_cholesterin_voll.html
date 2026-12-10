@@ -1692,14 +1692,72 @@ var GR_CHIPS = [
 var GR_HINTS = ["Verneinung", "zweiter Teil"];
 
 var GR_UMFORM = [
-  { vor:"Cholesterin ist ein Baustoff, nicht ein Gift.", pre:"Cholesterin ist", a1:"kein", mid:"Gift,", a2:"sondern", post:" ein Baustoff." },
-  { vor:"Der Zustand ist das Problem, nicht die Menge.", pre:"Das Problem ist", a1:"nicht", mid:"die Menge,", a2:"sondern", post:" der Zustand." },
-  { vor:"Eier erhöhen das LDL nicht und das Risiko auch nicht.", pre:"Eier erhöhen", a1:"weder", mid:"das LDL", a2:"noch", post:" das Risiko." },
-  { vor:"Das LDL ist der Lieferwagen, nicht der Täter.", pre:"Das LDL ist", a1:"nicht", mid:"der Täter,", a2:"sondern", post:" der Lieferwagen." },
-  { vor:"Eier sind ganz sicher nicht das Problem. Sie sind ein gutes Lebensmittel.", pre:"Eier sind", a1:"keineswegs", mid:"das Problem,", a2:"sondern", post:" ein gutes Lebensmittel." },
-  { vor:"Sie hat niemals Alkohol getrunken, aber jahrelang Smoothies.", pre:"Sie hat", a1:"nie", mid:"Alkohol getrunken,", a2:"sondern", post:" jahrelang Smoothies." },
-  { vor:"Ein Liter Saft ist einfach nur Zucker.", pre:"Ein Liter Saft ist", a1:"nichts", mid:"anderes", a2:"als", post:" Zucker." },
-  { vor:"Der Wert ist fast gar nicht niedriger.", pre:"Der Wert ist", a1:"kaum", mid:"", a2:"niedriger", post:"." }
+ {
+  "vor": "Cholesterin ist ein Baustoff, nicht ein Gift.",
+  "pre": "Cholesterin ist",
+  "a1": "kein",
+  "mid": "Gift,",
+  "a2": "sondern",
+  "post": " ein Baustoff."
+ },
+ {
+  "vor": "Der Zustand ist das Problem, nicht die Menge.",
+  "pre": "Das Problem ist",
+  "a1": "nicht",
+  "mid": "die Menge,",
+  "a2": "sondern",
+  "post": " der Zustand."
+ },
+ {
+  "vor": "Eier erhöhen das LDL nicht und das Risiko auch nicht.",
+  "pre": "Eier erhöhen",
+  "a1": "weder",
+  "mid": "das LDL",
+  "a2": "noch",
+  "post": " das Risiko."
+ },
+ {
+  "vor": "Das LDL ist der Lieferwagen, nicht der Täter.",
+  "pre": "Das LDL ist",
+  "a1": "nicht",
+  "mid": "der Täter,",
+  "a2": "sondern",
+  "post": " der Lieferwagen."
+ },
+ {
+  "vor": "Eier sind ganz sicher nicht das Problem. Sie sind ein gutes Lebensmittel.",
+  "pre": "Eier sind",
+  "a1": "keineswegs",
+  "mid": "das Problem,",
+  "a2": "sondern",
+  "post": " ein gutes Lebensmittel."
+ },
+ {
+  "vor": "Sie hat niemals Alkohol getrunken, aber jahrelang Smoothies.",
+  "pre": "Sie hat",
+  "a1": "nie",
+  "mid": "Alkohol getrunken,",
+  "a2": "sondern",
+  "post": " jahrelang Smoothies."
+ },
+ {
+  "vor": "Ein Liter Saft ist einfach nur Zucker.",
+  "pre": "Ein Liter Saft ist",
+  "a1": "nichts",
+  "mid": "anderes",
+  "a2": "als",
+  "post": " Zucker."
+ },
+ {
+  "vor": "Der Wert ist fast gar nicht niedriger.",
+  "pre": "Der Wert ist",
+  "a1": "kaum",
+  "mid": "",
+  "a2": "niedriger",
+  "post": ".",
+  "h1": "Gradpartikel",
+  "h2": "Komparativ"
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -2349,7 +2407,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

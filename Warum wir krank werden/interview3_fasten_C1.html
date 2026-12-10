@@ -1749,14 +1749,76 @@ var GR_CHIPS = [
 var GR_HINTS = ["Präposition", "Artikel im richtigen Kasus"];
 
 var GR_UMFORM = [
-  { vor:"Nachdem zwölf Stunden vergangen sind, beginnt die Lipolyse.", pre:"", a1:"Nach Ablauf", mid:"", a2:"der", post:"ersten zwölf Stunden beginnt die Lipolyse." },
-  { vor:"Solange das Fasten dauert, baut die Zelle defekte Proteine ab.", pre:"", a1:"Während", mid:"", a2:"des", post:"Fastens baut die Zelle defekte Proteine ab." },
-  { vor:"Der Umbau vollzieht sich in weniger als drei Wochen.", pre:"Der Umbau vollzieht sich", a1:"innerhalb", mid:"", a2:"der", post:"ersten drei Wochen." },
-  { vor:"Vom zweiten Monat an kommt ein längeres Intervall hinzu.", pre:"", a1:"Ab", mid:"", a2:"dem", post:"zweiten Monat kommt ein längeres Intervall hinzu." },
-  { vor:"Seitdem sie den ersten Versuch gemacht hat, schläft sie besser.", pre:"", a1:"Seit", mid:"", a2:"dem", post:"ersten Versuch schläft sie besser." },
-  { vor:"Wenn die Woche vorbei ist, hat er zwei Kilo verloren.", pre:"", a1:"Bis", mid:"", a2:"zum", post:"Ende der Woche hat er zwei Kilo verloren." },
-  { vor:"Im Verlauf des Nachmittags lässt der Hunger nach.", pre:"", a1:"Im", mid:"Laufe", a2:"des", post:"Nachmittags lässt der Hunger nach." },
-  { vor:"Er trinkt den ganzen Zeitraum hindurch nur Wasser.", pre:"Er trinkt", a1:"über", mid:"", a2:"den", post:"ganzen Zeitraum hinweg nur Wasser." }
+ {
+  "vor": "Nachdem zwölf Stunden vergangen sind, beginnt die Lipolyse.",
+  "pre": "",
+  "a1": "Nach Ablauf",
+  "mid": "",
+  "a2": "der",
+  "post": "ersten zwölf Stunden beginnt die Lipolyse.",
+  "h1": "Präposition + Nomen",
+  "h2": "Artikel im richtigen Kasus"
+ },
+ {
+  "vor": "Solange das Fasten dauert, baut die Zelle defekte Proteine ab.",
+  "pre": "",
+  "a1": "Während",
+  "mid": "",
+  "a2": "des",
+  "post": "Fastens baut die Zelle defekte Proteine ab."
+ },
+ {
+  "vor": "Der Umbau vollzieht sich in weniger als drei Wochen.",
+  "pre": "Der Umbau vollzieht sich",
+  "a1": "innerhalb",
+  "mid": "",
+  "a2": "der",
+  "post": "ersten drei Wochen."
+ },
+ {
+  "vor": "Vom zweiten Monat an kommt ein längeres Intervall hinzu.",
+  "pre": "",
+  "a1": "Ab",
+  "mid": "",
+  "a2": "dem",
+  "post": "zweiten Monat kommt ein längeres Intervall hinzu."
+ },
+ {
+  "vor": "Seitdem sie den ersten Versuch gemacht hat, schläft sie besser.",
+  "pre": "",
+  "a1": "Seit",
+  "mid": "",
+  "a2": "dem",
+  "post": "ersten Versuch schläft sie besser."
+ },
+ {
+  "vor": "Wenn die Woche vorbei ist, hat er zwei Kilo verloren.",
+  "pre": "",
+  "a1": "Bis",
+  "mid": "",
+  "a2": "zum",
+  "post": "Ende der Woche hat er zwei Kilo verloren.",
+  "h1": "Präposition",
+  "h2": "Präposition + Artikel"
+ },
+ {
+  "vor": "Im Verlauf des Nachmittags lässt der Hunger nach.",
+  "pre": "",
+  "a1": "Im",
+  "mid": "Laufe",
+  "a2": "des",
+  "post": "Nachmittags lässt der Hunger nach.",
+  "h1": "Präposition + Artikel",
+  "h2": "Artikel im richtigen Kasus"
+ },
+ {
+  "vor": "Er trinkt den ganzen Zeitraum hindurch nur Wasser.",
+  "pre": "Er trinkt",
+  "a1": "über",
+  "mid": "",
+  "a2": "den",
+  "post": "ganzen Zeitraum hinweg nur Wasser."
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -2406,7 +2468,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

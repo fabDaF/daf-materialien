@@ -1199,14 +1199,76 @@ var GR_CHIPS = [
 var GR_HINTS = ["Relativpronomen", "Verb"];
 
 var GR_UMFORM = [
-  { vor:"Insulin ist ein Hormon. Der Körper bildet es selbst.", pre:"Insulin ist ein Hormon,", a1:"das", mid:"der Körper selbst", a2:"bildet", post:"." },
-  { vor:"Die Bauchspeicheldrüse ist ein Organ. Es liegt hinter dem Magen.", pre:"Die Bauchspeicheldrüse ist ein Organ,", a1:"das", mid:"hinter dem Magen", a2:"liegt", post:"." },
-  { vor:"Glukose ist ein Zucker. Die Zellen nutzen ihn als Energie.", pre:"Glukose ist ein Zucker,", a1:"den", mid:"die Zellen als Energie", a2:"nutzen", post:"." },
-  { vor:"Es gibt Zellen. Insulin bindet an sie.", pre:"Es gibt Zellen,", a1:"an die", mid:"das Insulin", a2:"bindet", post:"." },
-  { vor:"Insulin ist ein Botenstoff. Seine Stimme wird überall gehört.", pre:"Insulin ist ein Botenstoff,", a1:"dessen", mid:"Stimme überall gehört", a2:"wird", post:"." },
-  { vor:"Das sind die Gewebe. Insulin wirkt auf ihre Zellen.", pre:"Das sind die Gewebe,", a1:"auf deren", mid:"Zellen das Insulin", a2:"wirkt", post:"." },
-  { vor:"Es gibt Hormone. Man beeinflusst mit ihnen nur ein Organ.", pre:"Es gibt Hormone,", a1:"mit denen", mid:"man nur ein Organ", a2:"beeinflusst", post:"." },
-  { vor:"Jemand will das verstehen. Er muss beim Insulin anfangen.", pre:"", a1:"Wer", mid:"das verstehen will, muss beim Insulin", a2:"anfangen", post:"." }
+ {
+  "vor": "Insulin ist ein Hormon. Der Körper bildet es selbst.",
+  "pre": "Insulin ist ein Hormon,",
+  "a1": "das",
+  "mid": "der Körper selbst",
+  "a2": "bildet",
+  "post": "."
+ },
+ {
+  "vor": "Die Bauchspeicheldrüse ist ein Organ. Es liegt hinter dem Magen.",
+  "pre": "Die Bauchspeicheldrüse ist ein Organ,",
+  "a1": "das",
+  "mid": "hinter dem Magen",
+  "a2": "liegt",
+  "post": "."
+ },
+ {
+  "vor": "Glukose ist ein Zucker. Die Zellen nutzen ihn als Energie.",
+  "pre": "Glukose ist ein Zucker,",
+  "a1": "den",
+  "mid": "die Zellen als Energie",
+  "a2": "nutzen",
+  "post": "."
+ },
+ {
+  "vor": "Es gibt Zellen. Insulin bindet an sie.",
+  "pre": "Es gibt Zellen,",
+  "a1": "an die",
+  "mid": "das Insulin",
+  "a2": "bindet",
+  "post": ".",
+  "h1": "Präposition + Relativpronomen",
+  "h2": "Verb"
+ },
+ {
+  "vor": "Insulin ist ein Botenstoff. Seine Stimme wird überall gehört.",
+  "pre": "Insulin ist ein Botenstoff,",
+  "a1": "dessen",
+  "mid": "Stimme überall gehört",
+  "a2": "wird",
+  "post": "."
+ },
+ {
+  "vor": "Das sind die Gewebe. Insulin wirkt auf ihre Zellen.",
+  "pre": "Das sind die Gewebe,",
+  "a1": "auf deren",
+  "mid": "Zellen das Insulin",
+  "a2": "wirkt",
+  "post": ".",
+  "h1": "Präposition + Relativpronomen",
+  "h2": "Verb"
+ },
+ {
+  "vor": "Es gibt Hormone. Man beeinflusst mit ihnen nur ein Organ.",
+  "pre": "Es gibt Hormone,",
+  "a1": "mit denen",
+  "mid": "man nur ein Organ",
+  "a2": "beeinflusst",
+  "post": ".",
+  "h1": "Präposition + Relativpronomen",
+  "h2": "Verb"
+ },
+ {
+  "vor": "Jemand will das verstehen. Er muss beim Insulin anfangen.",
+  "pre": "",
+  "a1": "Wer",
+  "mid": "das verstehen will, muss beim Insulin",
+  "a2": "anfangen",
+  "post": "."
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -1856,7 +1918,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

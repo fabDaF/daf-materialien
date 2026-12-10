@@ -1066,14 +1066,72 @@ var GR_CHIPS = [
 var GR_HINTS = ["Modalverb", "Infinitiv"];
 
 var GR_UMFORM = [
-  { vor:"Eine durchwachte Nacht verändert vermutlich schon etwas.", pre:"Eine durchwachte Nacht", a1:"dürfte", mid:"bereits am Folgetag etwas", a2:"verändern", post:"." },
-  { vor:"Die Veranlagung spielt zugegebenermaßen eine Rolle.", pre:"Die Veranlagung", a1:"mag", mid:"durchaus eine Rolle", a2:"spielen", post:"." },
-  { vor:"Man sagt, sie habe alles Übrige selbst in der Hand.", pre:"Alles Übrige", a1:"soll", mid:"sie selbst in der Hand", a2:"haben", post:"." },
-  { vor:"Er behauptet von sich, davon nie etwas gewusst zu haben.", pre:"Er", a1:"will", mid:"davon nie etwas gewusst", a2:"haben", post:"." },
-  { vor:"Es ist denkbar, dass auch der Stress beteiligt ist.", pre:"Auch der Stress", a1:"könnte", mid:"daran beteiligt", a2:"sein", post:"." },
-  { vor:"Angeblich liegt es bei ihnen in den Genen.", pre:"Bei ihnen", a1:"soll", mid:"es in den Genen", a2:"liegen", post:"." },
-  { vor:"Mit großer Wahrscheinlichkeit hat niemand den Wert je gemessen.", pre:"Den Wert", a1:"dürfte", mid:"niemand je", a2:"gemessen", post:"haben." },
-  { vor:"Es ist nicht ausgeschlossen, dass der Saft mitverantwortlich ist.", pre:"Der Saft", a1:"kann", mid:"durchaus mitverantwortlich", a2:"sein", post:"." }
+ {
+  "vor": "Eine durchwachte Nacht verändert vermutlich schon etwas.",
+  "pre": "Eine durchwachte Nacht",
+  "a1": "dürfte",
+  "mid": "bereits am Folgetag etwas",
+  "a2": "verändern",
+  "post": "."
+ },
+ {
+  "vor": "Die Veranlagung spielt zugegebenermaßen eine Rolle.",
+  "pre": "Die Veranlagung",
+  "a1": "mag",
+  "mid": "durchaus eine Rolle",
+  "a2": "spielen",
+  "post": "."
+ },
+ {
+  "vor": "Man sagt, sie habe alles Übrige selbst in der Hand.",
+  "pre": "Alles Übrige",
+  "a1": "soll",
+  "mid": "sie selbst in der Hand",
+  "a2": "haben",
+  "post": "."
+ },
+ {
+  "vor": "Er behauptet von sich, davon nie etwas gewusst zu haben.",
+  "pre": "Er",
+  "a1": "will",
+  "mid": "davon nie etwas gewusst",
+  "a2": "haben",
+  "post": "."
+ },
+ {
+  "vor": "Es ist denkbar, dass auch der Stress beteiligt ist.",
+  "pre": "Auch der Stress",
+  "a1": "könnte",
+  "mid": "daran beteiligt",
+  "a2": "sein",
+  "post": "."
+ },
+ {
+  "vor": "Angeblich liegt es bei ihnen in den Genen.",
+  "pre": "Bei ihnen",
+  "a1": "soll",
+  "mid": "es in den Genen",
+  "a2": "liegen",
+  "post": "."
+ },
+ {
+  "vor": "Mit großer Wahrscheinlichkeit hat niemand den Wert je gemessen.",
+  "pre": "Den Wert",
+  "a1": "dürfte",
+  "mid": "niemand je",
+  "a2": "gemessen",
+  "post": "haben.",
+  "h1": "Modalverb",
+  "h2": "Partizip II"
+ },
+ {
+  "vor": "Es ist nicht ausgeschlossen, dass der Saft mitverantwortlich ist.",
+  "pre": "Der Saft",
+  "a1": "kann",
+  "mid": "durchaus mitverantwortlich",
+  "a2": "sein",
+  "post": "."
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -1723,7 +1781,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

@@ -1724,14 +1724,74 @@ var GR_CHIPS = [
 var GR_HINTS = ["Konnektor", "Verb oder zweiter Teil"];
 
 var GR_UMFORM = [
-  { vor:"Die Darmwand ist nur eine Zellschicht dick. Sie hält dicht.", pre:"", a1:"Obwohl", mid:"die Darmwand nur eine Zellschicht dick", a2:"ist", post:", hält sie dicht." },
-  { vor:"Er schläft nur fünf Stunden. Er merkt es am Blutzucker.", pre:"Er schläft nur fünf Stunden,", a1:"trotzdem", mid:"", a2:"merkt", post:" er es am Blutzucker." },
-  { vor:"Kaffee enthält lösliche Fasern. Vier Tassen sind keine Medizin.", pre:"Kaffee enthält", a1:"zwar", mid:"lösliche Fasern,", a2:"aber", post:" vier Tassen sind keine Medizin." },
-  { vor:"Obwohl er viel trainiert, ist der Kalkwert hoch.", pre:"", a1:"Trotz", mid:"", a2:"des", post:" vielen Trainings ist der Kalkwert hoch." },
-  { vor:"Der Schimmel ist unsichtbar. Er belastet das Immunsystem.", pre:"", a1:"Auch", mid:"", a2:"wenn", post:" der Schimmel unsichtbar ist, belastet er das Immunsystem." },
-  { vor:"Die Mundflora liegt weit vom Herzen entfernt. Sie wirkt auf die Klappen.", pre:"", a1:"Obwohl", mid:"die Mundflora weit vom Herzen entfernt", a2:"liegt", post:", wirkt sie auf die Klappen." },
-  { vor:"Er trinkt keinen Alkohol. Die Leber zeigt Fett.", pre:"Er trinkt keinen Alkohol,", a1:"dennoch", mid:"", a2:"zeigt", post:" die Leber Fett." },
-  { vor:"Obwohl die Werte gut sind, empfiehlt er den Kalkscore.", pre:"", a1:"Trotz", mid:"", a2:"der", post:" guten Werte empfiehlt er den Kalkscore." }
+ {
+  "vor": "Die Darmwand ist nur eine Zellschicht dick. Sie hält dicht.",
+  "pre": "",
+  "a1": "Obwohl",
+  "mid": "die Darmwand nur eine Zellschicht dick",
+  "a2": "ist",
+  "post": ", hält sie dicht."
+ },
+ {
+  "vor": "Er schläft nur fünf Stunden. Er merkt es am Blutzucker.",
+  "pre": "Er schläft nur fünf Stunden,",
+  "a1": "trotzdem",
+  "mid": "",
+  "a2": "merkt",
+  "post": " er es am Blutzucker."
+ },
+ {
+  "vor": "Kaffee enthält lösliche Fasern. Vier Tassen sind keine Medizin.",
+  "pre": "Kaffee enthält",
+  "a1": "zwar",
+  "mid": "lösliche Fasern,",
+  "a2": "aber",
+  "post": " vier Tassen sind keine Medizin."
+ },
+ {
+  "vor": "Obwohl er viel trainiert, ist der Kalkwert hoch.",
+  "pre": "",
+  "a1": "Trotz",
+  "mid": "",
+  "a2": "des",
+  "post": " vielen Trainings ist der Kalkwert hoch.",
+  "h1": "Präposition",
+  "h2": "Artikel"
+ },
+ {
+  "vor": "Der Schimmel ist unsichtbar. Er belastet das Immunsystem.",
+  "pre": "",
+  "a1": "Auch",
+  "mid": "",
+  "a2": "wenn",
+  "post": " der Schimmel unsichtbar ist, belastet er das Immunsystem."
+ },
+ {
+  "vor": "Die Mundflora liegt weit vom Herzen entfernt. Sie wirkt auf die Klappen.",
+  "pre": "",
+  "a1": "Obwohl",
+  "mid": "die Mundflora weit vom Herzen entfernt",
+  "a2": "liegt",
+  "post": ", wirkt sie auf die Klappen."
+ },
+ {
+  "vor": "Er trinkt keinen Alkohol. Die Leber zeigt Fett.",
+  "pre": "Er trinkt keinen Alkohol,",
+  "a1": "dennoch",
+  "mid": "",
+  "a2": "zeigt",
+  "post": " die Leber Fett."
+ },
+ {
+  "vor": "Obwohl die Werte gut sind, empfiehlt er den Kalkscore.",
+  "pre": "",
+  "a1": "Trotz",
+  "mid": "",
+  "a2": "der",
+  "post": " guten Werte empfiehlt er den Kalkscore.",
+  "h1": "Präposition",
+  "h2": "Artikel"
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -2381,7 +2441,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

@@ -1059,17 +1059,75 @@ var GR_CHIPS = [
   { w:"hätte … sollen", z:"gz-d" }
 ];
 
-var GR_HINTS = ["Hilfsverb", "Partizip II"];
+var GR_HINTS = ["Partizip II","Partizip II"];
 
 var GR_UMFORM = [
-  { vor:"Man hat damals nicht gefragt. Deshalb blieb die Antwort aus.", pre:"Hätte man damals", a1:"gefragt", mid:", wäre die Antwort eindeutig", a2:"gewesen", post:"." },
-  { vor:"Der Wert wurde nicht bestimmt. Deshalb konnte niemand eingreifen.", pre:"Wäre der Wert früher", a1:"bestimmt", mid:"worden, hätte man eingreifen", a2:"können", post:"." },
-  { vor:"Er hat das Insulin nicht gemessen. Deshalb kam die Diagnose spät.", pre:"Hätte er das Insulin", a1:"gemessen", mid:", wäre die Diagnose früher", a2:"gekommen", post:"." },
-  { vor:"Niemand hat den Zusammenhang gesucht. Deshalb hat ihn niemand gefunden.", pre:"Hätte jemand den Zusammenhang", a1:"gesucht", mid:", hätte er ihn auch", a2:"gefunden", post:"." },
-  { vor:"Das System hat den Laborwert nicht aufgenommen. Deshalb verlief vieles anders.", pre:"Hätte das System den Wert", a1:"aufgenommen", mid:", wäre vieles anders", a2:"verlaufen", post:"." },
-  { vor:"Er hat die Tafel nicht abgehängt. Sonst hätte er die zweite nie gebraucht.", pre:"Hätte er die alte Tafel", a1:"abgehängt", mid:", hätte er die zweite nie", a2:"gebraucht", post:"." },
-  { vor:"Die Patienten wussten nichts davon. Deshalb fragten sie nicht nach.", pre:"Hätten die Patienten davon", a1:"gewusst", mid:", hätten sie danach", a2:"gefragt", post:"." },
-  { vor:"Er hat nicht früher hingesehen. Das bereut er heute.", pre:"Hätte er zehn Jahre früher", a1:"hingesehen", mid:", wäre manches zu verhindern", a2:"gewesen", post:"." }
+ {
+  "vor": "Man hat damals nicht gefragt. Deshalb blieb die Antwort aus.",
+  "pre": "Hätte man damals",
+  "a1": "gefragt",
+  "mid": ", wäre die Antwort eindeutig",
+  "a2": "gewesen",
+  "post": "."
+ },
+ {
+  "vor": "Der Wert wurde nicht bestimmt. Deshalb konnte niemand eingreifen.",
+  "pre": "Wäre der Wert früher",
+  "a1": "bestimmt",
+  "mid": "worden, hätte man eingreifen",
+  "a2": "können",
+  "post": ".",
+  "h1": "Partizip II",
+  "h2": "Infinitiv"
+ },
+ {
+  "vor": "Er hat das Insulin nicht gemessen. Deshalb kam die Diagnose spät.",
+  "pre": "Hätte er das Insulin",
+  "a1": "gemessen",
+  "mid": ", wäre die Diagnose früher",
+  "a2": "gekommen",
+  "post": "."
+ },
+ {
+  "vor": "Niemand hat den Zusammenhang gesucht. Deshalb hat ihn niemand gefunden.",
+  "pre": "Hätte jemand den Zusammenhang",
+  "a1": "gesucht",
+  "mid": ", hätte er ihn auch",
+  "a2": "gefunden",
+  "post": "."
+ },
+ {
+  "vor": "Das System hat den Laborwert nicht aufgenommen. Deshalb verlief vieles anders.",
+  "pre": "Hätte das System den Wert",
+  "a1": "aufgenommen",
+  "mid": ", wäre vieles anders",
+  "a2": "verlaufen",
+  "post": "."
+ },
+ {
+  "vor": "Er hat die Tafel nicht abgehängt. Sonst hätte er die zweite nie gebraucht.",
+  "pre": "Hätte er die alte Tafel",
+  "a1": "abgehängt",
+  "mid": ", hätte er die zweite nie",
+  "a2": "gebraucht",
+  "post": "."
+ },
+ {
+  "vor": "Die Patienten wussten nichts davon. Deshalb fragten sie nicht nach.",
+  "pre": "Hätten die Patienten davon",
+  "a1": "gewusst",
+  "mid": ", hätten sie danach",
+  "a2": "gefragt",
+  "post": "."
+ },
+ {
+  "vor": "Er hat nicht früher hingesehen. Das bereut er heute.",
+  "pre": "Hätte er zehn Jahre früher",
+  "a1": "hingesehen",
+  "mid": ", wäre manches zu verhindern",
+  "a2": "gewesen",
+  "post": "."
+ }
 ];
 
 /* ═══════════════════════════════════════════════════════
@@ -1719,7 +1777,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }

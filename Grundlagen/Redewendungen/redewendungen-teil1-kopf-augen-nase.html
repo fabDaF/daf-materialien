@@ -1792,7 +1792,9 @@ var GR_UMFORM = [
   "a1": "behalten",
   "mid": "die Preise",
   "a2": "im",
-  "post": "Auge."
+  "post": "Auge.",
+  "h1": "Verb",
+  "h2": "Präposition + Artikel"
  },
  {
   "vor": "Nach der Schule hatten wir keinen Kontakt mehr.",
@@ -1808,7 +1810,9 @@ var GR_UMFORM = [
   "a1": "springt",
   "mid": "sofort",
   "a2": "ins",
-  "post": "Auge."
+  "post": "Auge.",
+  "h1": "Verb",
+  "h2": "Präposition + Artikel"
  },
  {
   "vor": "Mit seiner Firma hatte er keinen Erfolg.",
@@ -2491,7 +2495,7 @@ function initGrammatik(){
       i.oninput = function(){ grLive(i); };
       f.appendChild(i); z.appendChild(f);
     }
-    txt(it.pre); feld(it.a1, GR_HINTS[0]); txt(it.mid); feld(it.a2, GR_HINTS[1]); txt(it.post);
+    txt(it.pre); feld(it.a1, it.h1 || GR_HINTS[0]); txt(it.mid); feld(it.a2, it.h2 || GR_HINTS[1]); txt(it.post);
     d.appendChild(z); wrap.appendChild(d);
   });
 }
