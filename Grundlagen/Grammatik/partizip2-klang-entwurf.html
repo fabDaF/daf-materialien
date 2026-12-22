@@ -705,6 +705,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <p>Eine halbe Stunde später habe ich den freundlichen Herrn in einem Café <input class="blank" data-answer="getroffen" data-base="treffen">. Zum Dank habe ich ihm einen Kaffee bezahlt, und dann musste ich los, denn um zehn hatte ich mein Vorstellungsgespräch in der Klinik.</p>
     <p>Ich war furchtbar nervös. Endlich ist die Tür aufgegangen, und der Chefarzt ist ins Zimmer <input class="blank" data-answer="gekommen" data-base="kommen">. Es war der Herr aus dem Bus! Er hat gelächelt und nur eine einzige Frage gestellt: ‚Wann können Sie anfangen?‘“</p>
   </div>
+  <div class="k-buehne" id="fertig-5" style="margin-top:20px" aria-live="polite" hidden><div class="k-wort">Geschafft!</div><p class="k-frage" style="margin-bottom:0">Alle zehn Partizipien sind richtig.</p></div>
 </div>
 
 <div class="section" id="sec-6">
@@ -718,6 +719,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <div class="timer-display"><span class="current-time">⏱ <span id="timer-6">00:00</span></span><span class="best-time">🏆 <span id="best-6">--:--</span></span></div>
   </div>
   <div id="satzbauContainer"></div>
+  <div class="k-buehne" id="fertig-6" aria-live="polite" hidden><div class="k-wort">Geschafft!</div><p class="k-frage" style="margin-bottom:0">Alle Sätze sind richtig.</p></div>
 </div>
 
 <div class="section" id="sec-7">
@@ -791,10 +793,10 @@ function startTimer(i) { var t = T[i]; if (t.iv || t.aus) return; t.iv = setInte
 function haltTimer(i) { clearInterval(T[i].iv); T[i].iv = null; T[i].aus = true; }
 function schaffeTimer(i) {
   if (T[i].aus) return;
-  haltTimer(i); var b = best(i);
+  haltTimer(i); var g = document.getElementById('fertig-' + i); if (g) g.hidden = false; var b = best(i);
   if (!b || T[i].s < b) { try { localStorage.setItem(T_PRE + '-best-' + i, T[i].s); } catch (e) {} document.getElementById('best-' + i).textContent = fmt(T[i].s); }
 }
-function resetTimer(i) { if (T[i]) clearInterval(T[i].iv); T[i] = { s: 0, iv: null, aus: false }; var e = document.getElementById('timer-' + i); if (e) e.textContent = '00:00'; }
+function resetTimer(i) { var g = document.getElementById('fertig-' + i); if (g) g.hidden = true; if (T[i]) clearInterval(T[i].iv); T[i] = { s: 0, iv: null, aus: false }; var e = document.getElementById('timer-' + i); if (e) e.textContent = '00:00'; }
 
 // ===== DREI E =====
 function malE(muster) {
@@ -920,7 +922,13 @@ var KETTEN = [
 (function () {
   var app = document.querySelector('#ueb-2 .k-app'), nr = 0;
   function zeig() {
-    app.innerHTML = '';
+    app.innerHTML = '<div class="k-weg"><i style="width:' + (100 * nr / KETTEN.length) + '%"></i></div>';
+    if (nr >= KETTEN.length) {
+      app.appendChild(el('div', 'k-wort', 'Geschafft!'));
+      app.appendChild(el('p', 'k-frage', 'Du hast alle ' + KETTEN.length + ' Verben laut gesprochen.'));
+      var e = el('div', 'k-fuss'); e.appendChild(knopf('btn', 'Neu starten', function () { nr = 0; zeig(); })); app.appendChild(e);
+      return;
+    }
     var k = KETTEN[nr], kette = el('div', 'k-kette');
     k.forEach(function (s, i) {
       if (i) kette.appendChild(el('span', 'k-pfeil', '→'));
@@ -929,9 +937,9 @@ var KETTEN = [
     });
     app.appendChild(kette);
     var g = el('div', 'k-fuss');
-    g.appendChild(knopf('btn', '← Zurück', function () { nr = (nr + KETTEN.length - 1) % KETTEN.length; zeig(); }));
+    if (nr) g.appendChild(knopf('btn', '← Zurück', function () { nr--; zeig(); }));
     g.appendChild(el('span', '', '<span style="line-height:40px;font-size:.85em">' + (nr + 1) + ' / ' + KETTEN.length + '</span>'));
-    g.appendChild(knopf('btn', 'Weiter →', function () { nr = (nr + 1) % KETTEN.length; zeig(); }));
+    g.appendChild(knopf('btn', nr === KETTEN.length - 1 ? 'Fertig' : 'Weiter →', function () { nr++; zeig(); }));
     app.appendChild(g);
   }
   zeig();
