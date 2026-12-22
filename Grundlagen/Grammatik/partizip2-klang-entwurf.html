@@ -592,9 +592,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 
   <div class="k-block">
     <h2>Das R, das fast wie ein A klingt</h2>
-    <p class="k-lead">Auch das R hat zwei Klänge. In den unbetonten Präfixen <em>ver-, er-</em> und <em>zer-</em> werden <em>e</em> und <em>r</em> zu einem einzigen Laut. Er klingt fast wie ein kurzes A: <em>ver-</em> <span class="ipa">[fɐ]</span>, <em>er-</em> <span class="ipa">[ɐ]</span>, <em>zer-</em> <span class="ipa">[tsɐ]</span>.</p>
+    <p class="k-lead">Auch das R hat zwei Klänge. In den unbetonten Präfixen <em>ver-</em> und <em>zer-</em> werden <em>e</em> und <em>r</em> zu einem einzigen Laut. Er klingt fast wie ein kurzes A: <em>ver-</em> <span class="ipa">[fɐ]</span>, <em>zer-</em> <span class="ipa">[tsɐ]</span>. Bei <em>er-</em> hörst du beides: Der Laut beginnt als kurzes, offenes E und gleitet zum <span class="ipa">[ɐ]</span>, also <span class="ipa">[ɛɐ]</span>. Das Pronomen <em>er</em> klingt anders, nämlich lang: <span class="ipa">[eːɐ]</span>.</p>
     <div class="k-zwei">
-      <div class="k-karte rvok"><div class="k-laut ipa">[ɐ]</div><div class="k-name">Das R nach einem Vokal</div><p class="k-info">Der Mund öffnet sich leicht, das R wird selbst zum Vokal. Sein Zeichen ist ein umgedrehtes a.</p><div class="k-worte" data-worte="v[P]kaufen|v[P]stehen|[P]klären|z[P]stören|[P]zählen|h&ouml;[V]t"></div></div>
+      <div class="k-karte rvok"><div class="k-laut ipa">[ɐ]</div><div class="k-name">Das R nach einem Vokal</div><p class="k-info">Der Mund öffnet sich leicht, das R wird selbst zum Vokal. Sein Zeichen ist ein umgedrehtes a.</p><div class="k-worte" data-worte="v[P]kaufen|v[P]stehen|z[P]stören|[K][V]klären|[K][V]zählen|h&ouml;[V]t"></div></div>
       <div class="k-karte rkon"><div class="k-laut ipa">[ʁ]</div><div class="k-name">Das R vor einem Vokal</div><p class="k-info">Das R kommt hinten aus dem Hals. Sein Zeichen ist ein umgedrehtes großes R.</p><div class="k-worte" data-worte="[R]ufen|f[R]agen|b[R]ingen|fah[R]en|sp[R]echen"></div></div>
     </div>
     <div class="k-satz" style="margin-top:24px">In <em>verlieren</em> hörst du beide: v<span class="eV">er</span>lie<span class="eR">r</span>en <span class="ipa">[f<span class="iV">ɐ</span>ˈliː<span class="iR">ʁ</span><span class="iS">ə</span>n]</span>. Der kleine Strich <span class="ipa">ˈ</span> steht immer vor der betonten Silbe.</div>
@@ -877,11 +877,11 @@ function tonKnoepfe(wort) {
 
 // ===== ÜBUNG 0: WELCHES E? =====
 var E_DATEN = ['g[S]l[L]s[S]n', 'g[S]g[K]ss[S]n', 'g[S]g[L]b[S]n', 'g[S]s[L]h[S]n', 'g[S]w[L]s[S]n', 'g[S]l[L]g[S]n', 'g[S]r[L]d[S]t', 'g[S]s[K]ss[S]n', 'g[S]st[K]llt', 'g[S]s[K]tzt', 'g[S]l[K]rnt', 'g[S]komm[S]n'];
-var RR_DATEN = ['v[P]lo[R]en', 'v[P]standen', '[P]klä[V]t', '[P]zählt', 'z[P]stö[V]t', 'ge[R]ufen', 'gesp[R]ochen', 'gef[R]agt', 'geb[R]acht', 'gefah[R]en', 'gehö[V]t', 'gefüh[V]t', 'vo[V]gestellt'];
+var RR_DATEN = ['v[P]lo[R]en', 'v[P]standen', 'e[V]klä[V]t', 'e[V]zählt', 'z[P]stö[V]t', 'ge[R]ufen', 'gesp[R]ochen', 'gef[R]agt', 'geb[R]acht', 'gefah[R]en', 'gehö[V]t', 'gefüh[V]t', 'vo[V]gestellt'];
 // Lautschrift, bewusst vereinfacht: ohne Bögen und ohne Knacklaut
 var IPA = { gelesen: 'ɡəˈleːzən', gegessen: 'ɡəˈɡɛsən', gegeben: 'ɡəˈɡeːbən', gesehen: 'ɡəˈzeːən', gewesen: 'ɡəˈveːzən', gelegen: 'ɡəˈleːɡən', geredet: 'ɡəˈʁeːdət', gesessen: 'ɡəˈzɛsən', gestellt: 'ɡəˈʃtɛlt', gesetzt: 'ɡəˈzɛtst', gelernt: 'ɡəˈlɛʁnt', gekommen: 'ɡəˈkɔmən',
-  gesagt: 'ɡəˈzaːkt', gemacht: 'ɡəˈmaxt', verstanden: 'fɐˈʃtandən', 'erzählt': 'ɐˈtsɛːlt', bekommen: 'bəˈkɔmən', gearbeitet: 'ɡəˈaʁbaɪtət', vorgestellt: 'ˈfoːɐɡəʃtɛlt', dargestellt: 'ˈdaːɐɡəʃtɛlt', ausgesehen: 'ˈaʊsɡəzeːən', angefangen: 'ˈanɡəfaŋən', angerufen: 'ˈanɡəʁuːfən', passiert: 'paˈsiːɐt',
-  verloren: 'fɐˈloːʁən', 'erklärt': 'ɐˈklɛːɐt', 'zerstört': 'tsɐˈʃtøːɐt', gerufen: 'ɡəˈʁuːfən', gesprochen: 'ɡəˈʃpʁɔxən', gefragt: 'ɡəˈfʁaːkt', gebracht: 'ɡəˈbʁaxt', gefahren: 'ɡəˈfaːʁən', 'gehört': 'ɡəˈhøːɐt', 'geführt': 'ɡəˈfyːɐt' };
+  gesagt: 'ɡəˈzaːkt', gemacht: 'ɡəˈmaxt', verstanden: 'fɐˈʃtandən', 'erzählt': 'ɛɐˈtsɛːlt', bekommen: 'bəˈkɔmən', gearbeitet: 'ɡəˈaʁbaɪtət', vorgestellt: 'ˈfoːɐɡəʃtɛlt', dargestellt: 'ˈdaːɐɡəʃtɛlt', ausgesehen: 'ˈaʊsɡəzeːən', angefangen: 'ˈanɡəfaŋən', angerufen: 'ˈanɡəʁuːfən', passiert: 'paˈsiːɐt',
+  verloren: 'fɐˈloːʁən', 'erklärt': 'ɛɐˈklɛːɐt', 'zerstört': 'tsɐˈʃtøːɐt', gerufen: 'ɡəˈʁuːfən', gesprochen: 'ɡəˈʃpʁɔxən', gefragt: 'ɡəˈfʁaːkt', gebracht: 'ɡəˈbʁaxt', gefahren: 'ɡəˈfaːʁən', 'gehört': 'ɡəˈhøːɐt', 'geführt': 'ɡəˈfyːɐt' };
 function ipa(wort) {
   return IPA[wort] ? '<span class="ipa k-ipa">[' + IPA[wort].replace(/eː|ɛ(?!ː)|ə|ɐ|ʁ/g, function (x) { return '<span class="i' + ({ 'eː': 'L', 'ɛ': 'K', 'ə': 'S', 'ɐ': 'V', 'ʁ': 'R' })[x] + '">' + x + '</span>'; }) + ']</span>' : '';
 }
@@ -991,7 +991,7 @@ function bauWort(s) { return s.split(' ').map(function (x) { return x.replace(/^
 [
   ['<u>ma</u>chen', 'machen', 'g:ge *w:mach e:t', 'Der Stamm ist betont', 'Das unbetonte <em>ge-</em> steht ganz vorn.'],
   ['<u>an</u>rufen', 'anrufen', '*p:an g:ge w:ruf e:en', 'Das Präfix ist betont', 'Das unbetonte <em>ge-</em> steht in der Mitte.'],
-  ['ver<u>ste</u>hen', 'verstehen', 'p:ver *w:stand e:en', 'Das Präfix ist unbetont, der Stamm ist betont', 'Das Präfix steht ganz vorn. So auch: <em>be-, ge-</em> mit <span class="ipa">[ə]</span>, <em>er-, zer-</em> mit <span class="ipa">[ɐ]</span>, <em>ent-, emp-</em>.'],
+  ['ver<u>ste</u>hen', 'verstehen', 'p:ver *w:stand e:en', 'Das Präfix ist unbetont, der Stamm ist betont', 'Das Präfix steht ganz vorn. So auch: <em>be-, ge-</em> mit <span class="ipa">[ə]</span>, <em>zer-</em> mit <span class="ipa">[ɐ]</span>, <em>er-</em> mit <span class="ipa">[ɛɐ]</span>, <em>ent-, emp-</em>.'],
   ['pas<u>sie</u>ren', 'passieren', '*w:passier e:t', 'Das <em>-ie-</em> ist betont', 'Der Stamm steht ganz vorn, am Ende steht <em>-t</em>.']
 ].forEach(function (k) {
   var c = el('div', 'k-karte', '<div class="k-name">' + k[3] + '</div><div class="k-inf">' + k[0] + '</div>' + bau(k[2]) + '<p class="k-info">' + k[4] + '</p>');
