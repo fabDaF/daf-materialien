@@ -436,7 +436,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   </div>
 
   <div class="k-block">
-    <div class="k-satz">Das <span class="leise">ge-</span> ist immer leise. Die Kraft liegt auf dem Nachbarn: <span class="leise">ge</span><span class="kraft">le</span><span class="leise">sen</span>, <span class="kraft">an</span><span class="leise">gerufen</span>.</div>
+    <div class="k-satz">Das <span class="leise">ge-</span> ist immer leise. Betont ist die Silbe daneben: <span class="leise">ge</span><span class="kraft">le</span><span class="leise">sen</span>, <span class="kraft">an</span><span class="leise">gerufen</span>.</div>
   </div>
 
   <div class="k-block" id="ueb-0">
@@ -452,8 +452,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   </div>
 
   <div class="k-block" id="ueb-2">
-    <h2>Von der Kraft aus sprechen</h2>
-    <p class="k-lead">Beginnen Sie mit dem betonten Teil. Das leise <em>ge-</em> kommt erst danach dazu. Hören Sie jeden Schritt und sprechen Sie ihn laut nach.</p>
+    <h2>Mit der betonten Silbe anfangen</h2>
+    <p class="k-lead">Sprechen Sie zuerst nur den betonten Teil. Dann kommt das leise <em>ge-</em> dazu, zum Schluss der ganze Satz. Hören Sie jeden Schritt und sprechen Sie ihn laut nach.</p>
     <div class="k-buehne"><div class="k-app"></div></div>
   </div>
 </div>
@@ -461,13 +461,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="section" id="sec-1">
   <div class="k-block">
     <h2>Die Betonung zeigt, wo das <em>ge-</em> steht</h2>
-    <p class="k-lead">Sprechen Sie den Infinitiv laut. Wo liegt die Kraft? Die Antwort führt direkt zum Partizip.</p>
+    <p class="k-lead">Sprechen Sie den Infinitiv laut. Welcher Teil ist betont? Die Antwort führt direkt zum Partizip.</p>
     <div class="k-leg"><span style="--c:var(--k-leise)">leises ge-</span><span style="--c:var(--k-prae)">Präfix</span><span style="--c:var(--k-stamm)">Stamm</span><span style="--c:var(--k-end)">Endung</span><span class="pt" style="--c:var(--k-text)">betont</span></div>
     <div class="k-vier" id="regelKarten"></div>
   </div>
 
   <div class="k-block">
-    <h2>Trennbare Verben: Das Präfix ist immer stark</h2>
+    <h2>Trennbare Verben: Das Präfix ist immer betont</h2>
     <p class="k-lead">Das Präfix wandert im Satz, und die Betonung wandert mit. Lernen Sie jedes trennbare Verb mit dieser Melodie.</p>
     <div class="k-wahl" id="trennWahl"></div>
     <div class="k-formen" id="trennFormen"></div>
@@ -475,13 +475,13 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 
   <div class="k-block">
     <h2>Ein Stamm, zwei Melodien</h2>
-    <p class="k-lead">Hören Sie links das starke Präfix und rechts den starken Stamm.</p>
-    <div class="k-paar kopf"><div>Kraft auf dem Präfix</div><div>Kraft auf dem Stamm</div></div>
+    <p class="k-lead">Links ist das Präfix betont, rechts der Stamm. Hören Sie den Unterschied.</p>
+    <div class="k-paar kopf"><div>Präfix betont</div><div>Stamm betont</div></div>
     <div id="paare"></div>
   </div>
 
   <div class="k-block" id="ueb-3">
-    <h2>Wo liegt die Kraft?</h2>
+    <h2>Welche Silbe ist betont?</h2>
     <p class="k-lead">Sprechen Sie das Verb und tippen Sie auf die betonte Silbe. Danach baut sich das Partizip von selbst zusammen.</p>
     <div class="k-buehne"><div class="k-app"></div></div>
   </div>
@@ -698,10 +698,10 @@ function bau(s) {
 }
 function bauWort(s) { return s.split(' ').map(function (x) { return x.replace(/^\*?.:/, ''); }).join(''); }
 [
-  ['<u>ma</u>chen', 'machen', 'g:ge *w:mach e:t', 'Kraft auf dem Stamm', 'Das leise <em>ge-</em> steht ganz vorn.'],
-  ['<u>an</u>rufen', 'anrufen', '*p:an g:ge w:ruf e:en', 'Kraft auf dem Präfix', 'Das leise <em>ge-</em> steht in der Mitte.'],
-  ['ver<u>ste</u>hen', 'verstehen', 'p:ver *w:stand e:en', 'Leises Präfix, Kraft auf dem Stamm', 'Das Präfix steht ganz vorn. So auch: <em>be-, er-, ent-, emp-, ge-, zer-</em>.'],
-  ['pas<u>sie</u>ren', 'passieren', '*w:passier e:t', 'Kraft auf <em>-ie-</em>', 'Der Stamm steht ganz vorn, am Ende steht <em>-t</em>.']
+  ['<u>ma</u>chen', 'machen', 'g:ge *w:mach e:t', 'Der Stamm ist betont', 'Das leise <em>ge-</em> steht ganz vorn.'],
+  ['<u>an</u>rufen', 'anrufen', '*p:an g:ge w:ruf e:en', 'Das Präfix ist betont', 'Das leise <em>ge-</em> steht in der Mitte.'],
+  ['ver<u>ste</u>hen', 'verstehen', 'p:ver *w:stand e:en', 'Das Präfix ist leise, der Stamm ist betont', 'Das Präfix steht ganz vorn. So auch: <em>be-, er-, ent-, emp-, ge-, zer-</em>.'],
+  ['pas<u>sie</u>ren', 'passieren', '*w:passier e:t', 'Das <em>-ie-</em> ist betont', 'Der Stamm steht ganz vorn, am Ende steht <em>-t</em>.']
 ].forEach(function (k) {
   var c = el('div', 'k-karte', '<div class="k-name">' + k[3] + '</div><div class="k-inf">' + k[0] + '</div>' + bau(k[2]) + '<p class="k-info">' + k[4] + '</p>');
   var w = el('div', 'k-worte');
@@ -745,7 +745,7 @@ function sm(x) { return '<span class="st">' + x + '</span>'; }
   document.getElementById('paare').appendChild(z);
 });
 
-// ===== ÜBUNG 3: WO LIEGT DIE KRAFT? =====
+// ===== ÜBUNG 3: BETONTE SILBE =====
 var K_DATEN = [
   ['*ma chen', 'g:ge *w:mach e:t'], ['*sa gen', 'g:ge *w:sag e:t'], ['*spre chen', 'g:ge *w:sproch e:en'], ['*fin den', 'g:ge *w:fund e:en'], ['*den ken', 'g:ge *w:dach e:t'],
   ['*vor stel len', '*p:vor g:ge w:stell e:t'], ['*aus se hen', '*p:aus g:ge w:seh e:en'], ['*dar stel len', '*p:dar g:ge w:stell e:t'], ['*an ru fen', '*p:an g:ge w:ruf e:en'], ['*an fan gen', '*p:an g:ge w:fang e:en'],
