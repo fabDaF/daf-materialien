@@ -659,7 +659,7 @@ uebung(1, R_DATEN, function (feld, s, u) {
   [anzeige, frage, opts, hin, fuss].forEach(function (x) { feld.appendChild(x); });
 });
 
-// ===== ÜBUNG 2: SPRECHKETTEN MIT AUFNAHME =====
+// ===== ÜBUNG 2: SPRECHKETTEN =====
 var KETTEN = [
   ['*le sen', 'ge *le sen', 'Sie hat das Buch gelesen.'],
   ['*an', '*an ge ru fen', 'Er hat mich angerufen.'],
@@ -673,10 +673,8 @@ var KETTEN = [
   ['er *zäh len', 'er *zählt', 'Sie hat eine Geschichte erzählt.']
 ];
 (function () {
-  var app = document.querySelector('#ueb-2 .k-app'), nr = 0, rec = null, url = null, ton = null;
-  function stopp() { if (rec && rec.state !== 'inactive') rec.stop(); if (ton) ton.pause(); }
+  var app = document.querySelector('#ueb-2 .k-app'), nr = 0;
   function zeig() {
-    stopp(); if (url) { URL.revokeObjectURL(url); url = null; }
     app.innerHTML = '';
     var k = KETTEN[nr], kette = el('div', 'k-kette');
     k.forEach(function (s, i) {
@@ -685,28 +683,6 @@ var KETTEN = [
       kette.appendChild(knopf('k-hoer', satz ? s : silben(s), function (b) { sprich(t, b); }));
     });
     app.appendChild(kette);
-    var hin = el('p', 'k-frage', 'Nehmen Sie sich auf und vergleichen Sie sich mit dem Vorbild.'); hin.setAttribute('aria-live', 'polite');
-    var f = el('div', 'k-fuss');
-    var an = knopf('btn', '🎤 Aufnehmen', function (b) {
-      if (rec && rec.state === 'recording') { rec.stop(); return; }
-      if (!navigator.mediaDevices || !window.MediaRecorder) { hin.textContent = 'Dieser Browser kann nicht aufnehmen. Sprechen Sie einfach laut mit.'; return; }
-      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (str) {
-        var teile = []; speechSynthesis && speechSynthesis.cancel();
-        rec = new MediaRecorder(str);
-        rec.ondataavailable = function (e) { teile.push(e.data); };
-        rec.onstop = function () {
-          str.getTracks().forEach(function (t) { t.stop(); }); b.textContent = '🎤 Neu aufnehmen';
-          if (!document.body.contains(b)) return;
-          if (url) URL.revokeObjectURL(url);
-          url = URL.createObjectURL(new Blob(teile, { type: rec.mimeType })); mein.style.display = '';
-          hin.textContent = 'Hören Sie nun das Vorbild und danach sich selbst.';
-        };
-        rec.start(); b.textContent = '⏹ Stopp'; hin.textContent = 'Sprechen Sie jetzt.';
-      }).catch(function () { hin.textContent = 'Das Mikrofon ist nicht freigegeben. Sprechen Sie einfach laut mit.'; });
-    });
-    var mein = knopf('btn', '▶ Meine Stimme', function () { if (ton) ton.pause(); ton = new Audio(url); ton.play(); }); mein.style.display = 'none';
-    f.appendChild(an); f.appendChild(mein);
-    app.appendChild(hin); app.appendChild(f);
     var g = el('div', 'k-fuss');
     g.appendChild(knopf('btn', '← Zurück', function () { nr = (nr + KETTEN.length - 1) % KETTEN.length; zeig(); }));
     g.appendChild(el('span', '', '<span style="line-height:40px;font-size:.85em">' + (nr + 1) + ' / ' + KETTEN.length + '</span>'));
