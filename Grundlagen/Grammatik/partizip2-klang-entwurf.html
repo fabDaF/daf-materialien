@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#667eea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#23263e" media="(prefers-color-scheme: dark)">
+<title>Entwurf: Partizip II – Hören und Verstehen</title>
+<meta name="robots" content="noindex">
+<style>/* ===== FB-DESIGN-TOKENS (auto) ===== */
+:root {
+  --grad-head-a: #667eea;
+  --grad-head-b: #764ba2;
+  --grad-page-a: #667eea;
+  --grad-page-b: #764ba2;
+  --sf-container: #fff;
+  --sf-input: white;
+  --sf-pill: #fff;
+  --bd-27ae60: #27ae60;
+  --bd-667eea: #667eea;
+  --bd-764ba2: #764ba2;
+  --bd-ccc: #ccc;
+  --bd-e0e0e0: #e0e0e0;
+  --bd-e74c3c: #e74c3c;
+  --bd-eee: #eee;
+  --bd-f39c12: #f39c12;
+  --bg-27ae60: #27ae60;
+  --bg-5568d6: #5568d6;
+  --bg-667eea: #667eea;
+  --bg-e0e0e0: #e0e0e0;
+  --bg-e74c3c: #e74c3c;
+  --bg-e8f8f0: #e8f8f0;
+  --bg-ebebeb: #ebebeb;
+  --bg-f0f0f0: #f0f0f0;
+  --bg-f0f7ff: #f0f7ff;
+  --bg-f0fff4: #f0fff4;
+  --bg-f5f5f5: #f5f5f5;
+  --bg-f8f8f8: #f8f8f8;
+  --bg-f8f9ff: #f8f9ff;
+  --bg-fdeaea: #fdeaea;
+  --bg-fff3cd: #fff3cd;
+  --bg-fff5f5: #fff5f5;
+  --bg-fff8e1: #fff8e1;
+  --bg-white: white;
+  --tx-241048: #241048;
+  --tx-27ae60: #27ae60;
+  --tx-333: #333;
+  --tx-34206b: #34206b;
+  --tx-555: #555;
+  --tx-666: #666;
+  --tx-667eea: #667eea;
+  --tx-764ba2: #764ba2;
+  --tx-888: #888;
+  --tx-999: #999;
+  --tx-bbb: #bbb;
+  --tx-e67e22: #e67e22;
+  --tx-e74c3c: #e74c3c;
+  --tx-white: white;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', sans-serif; font-size: 18px; background: linear-gradient(135deg, var(--grad-page-a) 0%, var(--grad-page-b) 100%); min-height: 100vh; padding: 20px; color: var(--tx-333); }
+
+.container { max-width: 1100px; margin: 0 auto; background: var(--sf-container); border-radius: 16px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,0.2); }
+
+.header { background: linear-gradient(135deg, var(--grad-head-a), var(--grad-head-b)); color: var(--tx-white); padding: 28px 24px 20px; text-align: center; }
+.header h1 { font-size: 1.7em; margin-bottom: 6px; }
+.header p { opacity: 0.9; font-size: 0.95em; }
+.level-badge { display: inline-block; background: rgba(255,255,255,0.25); border: 1px solid rgba(255,255,255,0.5); border-radius: 20px; padding: 3px 12px; font-size: 0.8em; margin-bottom: 10px; letter-spacing: 1px; font-weight: 700; }
+
+.nav { display: flex; flex-wrap: wrap; background: var(--bg-f5f5f5); border-bottom: 2px solid var(--bd-e0e0e0); }
+.nav-btn { flex: 1; min-width: 100px; padding: 13px 8px; text-align: center; cursor: pointer; font-size: 0.82em; font-weight: 600; color: var(--tx-666); border-right: 1px solid var(--bd-e0e0e0); transition: all 0.2s; }
+.nav-btn:last-child { border-right: none; }
+.nav-btn:hover { background: var(--bg-ebebeb); }
+.nav-btn.active { background: var(--sf-pill); color: var(--tx-667eea); border-bottom: 3px solid var(--bd-667eea); }
+
+.section { display: none; padding: 28px 24px; }
+.section.active { display: block; }
+
+.section-title { font-size: 1.25em; font-weight: 700; color: var(--tx-667eea); margin-bottom: 6px; }
+.section-sub { color: var(--tx-888); font-size: 0.88em; margin-bottom: 22px; }
+
+/* TIMER */
+.timer-display { display: flex; gap: 14px; font-size: 0.82em; color: var(--tx-bbb); font-variant-numeric: tabular-nums; }
+
+/* BUTTONS */
+.btn-row { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.btn { padding: 9px 20px; border: none; border-radius: 8px; font-size: 0.88em; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.btn-sol { background: var(--bg-667eea); color: var(--tx-white); }
+.btn-sol:hover { background: var(--bg-5568d6); }
+.btn-rst { background: var(--bg-f0f0f0); color: var(--tx-555); }
+.btn-rst:hover { background: var(--bg-e0e0e0); }
+
+/* FOOTER */
+.author-footer { margin-top: 40px; padding: 16px 20px; text-align: center; font-size: 0.8em; color: var(--tx-888); border-top: 1px solid var(--bd-e0e0e0); }
+.author-footer a { color: var(--tx-667eea); text-decoration: none; font-weight: 500; }
+.author-footer a:hover { text-decoration: underline; color: var(--tx-764ba2); }
+.author-footer .author-name { font-weight: 600; color: var(--tx-555); }
+
+/* FB-JUMPTOP - Nach-oben-Button (Glas-Look) */
+.fb-jumptop {
+  position: fixed; bottom: 30px;
+  right: max(18px, calc(50vw - 500px + 14px));
+  background: rgba(118, 75, 162, 0.26);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  backdrop-filter: blur(14px) saturate(180%);
+  color: var(--tx-34206b); border: 1.5px solid rgba(255,255,255,0.75); border-radius: 28px;
+  padding: 15px 26px; font-size: 1.05em; font-weight: 800;
+  letter-spacing: 0.2px;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 8px 28px rgba(102,126,234,0.40), inset 0 1px 0 rgba(255,255,255,0.6);
+  text-shadow: 0 1px 1px rgba(255,255,255,0.55);
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .25s, visibility .25s, transform .25s, background .2s, box-shadow .2s;
+  z-index: 9999; display: inline-flex; align-items: center; gap: 8px;
+}
+.fb-jumptop.show { opacity: 1; visibility: visible; transform: translateY(0); }
+.fb-jumptop:hover { background: rgba(118, 75, 162, 0.40); color: var(--tx-241048); box-shadow: 0 10px 32px rgba(102,126,234,0.50), inset 0 1px 0 rgba(255,255,255,0.65); }
+@media (max-width: 600px) { .fb-jumptop { bottom: 18px; right: 16px; padding: 12px 18px; font-size: 0.95em; } }
+
+/* FB-THEME-TOGGLE */
+.header { position: relative; }
+.theme-toggle {
+  position: absolute; top: 14px; right: 14px;
+  width: 38px; height: 38px; border-radius: 50%;
+  background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.4);
+  color: white; font-size: 1.05em; cursor: pointer; line-height: 1;
+  transition: background 0.2s; z-index: 5;
+}
+.theme-toggle:hover { background: rgba(255,255,255,0.3); }
+
+/* ===== FB-DARK-MODE (System-Default + manueller Schalter) ===== */
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) {
+  --grad-head-a: #4a52a8;
+  --grad-head-b: #5c4585;
+  --grad-page-a: #23263e;
+  --grad-page-b: #2f2440;
+  --sf-container: #23263a;
+  --sf-input: #1a1d2e;
+  --sf-pill: #343a5e;
+  --bd-27ae60: #3f9d6d;
+  --bd-667eea: #7b88e8;
+  --bd-764ba2: #8a63b8;
+  --bd-ccc: #4a4e6a;
+  --bd-e0e0e0: #3a3e58;
+  --bd-e74c3c: #b0584d;
+  --bd-eee: #32365a;
+  --bd-f39c12: #c67f16;
+  --bg-27ae60: #2f9c5f;
+  --bg-5568d6: #1f2443;
+  --bg-667eea: #4a55b8;
+  --bg-e0e0e0: #222331;
+  --bg-e74c3c: #b0453a;
+  --bg-e8f8f0: #1e3328;
+  --bg-ebebeb: #21222f;
+  --bg-f0f0f0: #2a2d42;
+  --bg-f0f7ff: #10253e;
+  --bg-f0fff4: #103e1c;
+  --bg-f5f5f5: #20212e;
+  --bg-f8f8f8: #20202e;
+  --bg-f8f9ff: #262a44;
+  --bg-fdeaea: #3a2228;
+  --bg-fff3cd: #413510;
+  --bg-fff5f5: #3e0f0f;
+  --bg-fff8e1: #322c1c;
+  --bg-white: #262a44;
+  --tx-241048: #d9cef8;
+  --tx-27ae60: #58c98b;
+  --tx-333: #d6d8e8;
+  --tx-34206b: #cbbcf6;
+  --tx-555: #b6bad0;
+  --tx-666: #9ba0bd;
+  --tx-667eea: #93a0f2;
+  --tx-764ba2: #b592d8;
+  --tx-888: #8e93b0;
+  --tx-999: #7d8199;
+  --tx-bbb: #63677f;
+  --tx-e67e22: #eda15c;
+  --tx-e74c3c: #ef7365;
+}
+:root:not([data-theme="light"]) .tab-banner { box-shadow: 0 2px 8px rgba(0,0,0,0.45); }
+:root:not([data-theme="light"]) body { color: #c6cade; }
+:root:not([data-theme="light"]) button, :root:not([data-theme="light"]) input, :root:not([data-theme="light"]) select, :root:not([data-theme="light"]) textarea { color: inherit; }
+}
+:root[data-theme="dark"] {
+  --grad-head-a: #4a52a8;
+  --grad-head-b: #5c4585;
+  --grad-page-a: #23263e;
+  --grad-page-b: #2f2440;
+  --sf-container: #23263a;
+  --sf-input: #1a1d2e;
+  --sf-pill: #343a5e;
+  --bd-27ae60: #3f9d6d;
+  --bd-667eea: #7b88e8;
+  --bd-764ba2: #8a63b8;
+  --bd-ccc: #4a4e6a;
+  --bd-e0e0e0: #3a3e58;
+  --bd-e74c3c: #b0584d;
+  --bd-eee: #32365a;
+  --bd-f39c12: #c67f16;
+  --bg-27ae60: #2f9c5f;
+  --bg-5568d6: #1f2443;
+  --bg-667eea: #4a55b8;
+  --bg-e0e0e0: #222331;
+  --bg-e74c3c: #b0453a;
+  --bg-e8f8f0: #1e3328;
+  --bg-ebebeb: #21222f;
+  --bg-f0f0f0: #2a2d42;
+  --bg-f0f7ff: #10253e;
+  --bg-f0fff4: #103e1c;
+  --bg-f5f5f5: #20212e;
+  --bg-f8f8f8: #20202e;
+  --bg-f8f9ff: #262a44;
+  --bg-fdeaea: #3a2228;
+  --bg-fff3cd: #413510;
+  --bg-fff5f5: #3e0f0f;
+  --bg-fff8e1: #322c1c;
+  --bg-white: #262a44;
+  --tx-241048: #d9cef8;
+  --tx-27ae60: #58c98b;
+  --tx-333: #d6d8e8;
+  --tx-34206b: #cbbcf6;
+  --tx-555: #b6bad0;
+  --tx-666: #9ba0bd;
+  --tx-667eea: #93a0f2;
+  --tx-764ba2: #b592d8;
+  --tx-888: #8e93b0;
+  --tx-999: #7d8199;
+  --tx-bbb: #63677f;
+  --tx-e67e22: #eda15c;
+  --tx-e74c3c: #ef7365;
+}
+html[data-theme="dark"] .tab-banner { box-shadow: 0 2px 8px rgba(0,0,0,0.45); }
+html[data-theme="dark"] body { color: #c6cade; }
+html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="dark"] select, html[data-theme="dark"] textarea { color: inherit; }
+
+/* ===== PARTIZIP-KLANG ===== */
+:root {
+  --k-lang: #b8430f; --k-lang-bg: #fdeee4;
+  --k-kurz: #0b6f68; --k-kurz-bg: #e2f4f1;
+  --k-leise: #6a6f8c; --k-leise-bg: #eff0f6;
+  --k-stamm: #4a3aa7; --k-stamm-bg: #edeafb;
+  --k-prae: #a82667; --k-prae-bg: #fbe8f1;
+  --k-end: #1a63a8; --k-end-bg: #e5f0fb;
+  --k-karte: #ffffff; --k-linie: #e2e4f2; --k-text: #2b2d42; --k-ruhe: #f7f8fd;
+  --k-navband: #eef0fb; --k-navhover: #e1e5fb;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --k-lang: #ffab82; --k-lang-bg: #46291d;
+  --k-kurz: #6fd6cb; --k-kurz-bg: #173a39;
+  --k-leise: #a3a8c4; --k-leise-bg: #2f334c;
+  --k-stamm: #bdb2ff; --k-stamm-bg: #37325f;
+  --k-prae: #ff9fcb; --k-prae-bg: #4a2539;
+  --k-end: #92c6fa; --k-end-bg: #1f3852;
+  --k-karte: #2a2e47; --k-linie: #3d4262; --k-text: #e2e4f2; --k-ruhe: #262a42;
+  --k-navband: #1e2134; --k-navhover: #2c3050;
+} }
+:root[data-theme="dark"] {
+  --k-lang: #ffab82; --k-lang-bg: #46291d;
+  --k-kurz: #6fd6cb; --k-kurz-bg: #173a39;
+  --k-leise: #a3a8c4; --k-leise-bg: #2f334c;
+  --k-stamm: #bdb2ff; --k-stamm-bg: #37325f;
+  --k-prae: #ff9fcb; --k-prae-bg: #4a2539;
+  --k-end: #92c6fa; --k-end-bg: #1f3852;
+  --k-karte: #2a2e47; --k-linie: #3d4262; --k-text: #e2e4f2; --k-ruhe: #262a42;
+  --k-navband: #1e2134; --k-navhover: #2c3050;
+}
+.container { max-width: 1000px; border-radius: 12px; }
+.header { padding: 30px; }
+.header h1 { font-size: 2.1em; font-family: Georgia, 'Times New Roman', serif; font-weight: 700; margin-bottom: 8px; }
+.header p { font-size: 1.05em; font-family: Georgia, 'Times New Roman', serif; opacity: .95; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px; background: var(--k-navband); padding: 6px; border-bottom: 2px solid var(--k-linie); }
+.nav-btn { flex: 1 1 auto; min-width: 64px; padding: 12px 8px; border: none; background: none; cursor: pointer; font-size: 1em; font-weight: 500; color: var(--tx-666); transition: all .2s; border-radius: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.nav-btn:hover { background: var(--k-navhover); color: var(--tx-667eea); }
+.nav-btn.active { background: var(--sf-pill); color: var(--tx-667eea); font-weight: 700; border-bottom: none; box-shadow: 0 1px 4px rgba(102,126,234,.25); }
+.nav-emoji { font-size: 1.3em; line-height: 1.2; }
+.nav-label { font-size: .78em; margin-top: 2px; line-height: 1.2; }
+.section { padding: 36px 40px 20px; color: var(--k-text); }
+.k-block { margin-bottom: 56px; }
+.k-block h2 { font-family: Georgia, 'Times New Roman', serif; font-size: 1.55em; line-height: 1.25; margin-bottom: 8px; color: var(--k-text); text-wrap: balance; }
+.k-lead { font-size: 1em; line-height: 1.65; color: var(--k-text); max-width: 62ch; margin-bottom: 22px; }
+.k-satz { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3em; line-height: 1.5; padding: 22px 28px; border-radius: 14px; background: var(--k-stamm-bg); color: var(--k-text); margin-bottom: 24px; text-wrap: balance; }
+.k-satz .leise { color: var(--k-leise); font-size: .85em; }
+.k-satz .kraft { color: var(--k-stamm); font-weight: 700; }
+.k-drei { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.k-vier { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.k-karte { background: var(--k-karte); border: 1px solid var(--k-linie); border-radius: 14px; padding: 22px; }
+.k-karte.lang { background: var(--k-lang-bg); border-color: transparent; }
+.k-karte.kurz { background: var(--k-kurz-bg); border-color: transparent; }
+.k-karte.schwa { background: var(--k-leise-bg); border-color: transparent; }
+.k-laut { height: 78px; display: flex; align-items: center; font-family: Georgia, serif; font-weight: 700; line-height: 1; }
+.lang .k-laut { color: var(--k-lang); font-size: 4em; letter-spacing: .02em; }
+.kurz .k-laut { color: var(--k-kurz); font-size: 3.2em; }
+.schwa .k-laut { color: var(--k-leise); font-size: 1.7em; font-weight: 400; }
+.k-name { font-weight: 700; margin-bottom: 2px; }
+.k-info { font-size: .86em; line-height: 1.5; margin-bottom: 14px; }
+.k-worte { display: flex; flex-wrap: wrap; gap: 8px; }
+.k-hoer { font: inherit; font-size: .95em; background: var(--k-karte); color: var(--k-text); border: 1px solid var(--k-linie); border-radius: 10px; padding: 8px 13px; min-height: 42px; cursor: pointer; transition: border-color .15s, transform .1s; }
+.k-hoer:hover, .k-opt:hover, .k-silbe:hover { border-color: var(--bd-667eea); }
+.k-hoer:active { transform: scale(.97); }
+.k-hoer.spielt { border-color: var(--bd-667eea); box-shadow: 0 0 0 3px rgba(102,126,234,.22); }
+.k-hoer:focus-visible, .k-opt:focus-visible, .k-silbe:focus-visible, .btn:focus-visible { outline: 3px solid var(--bd-667eea); outline-offset: 2px; }
+.eL { color: var(--k-lang); font-weight: 700; border-bottom: 3px solid currentColor; }
+.eK { color: var(--k-kurz); font-weight: 700; border-bottom: 3px dotted currentColor; }
+.eS { color: var(--k-leise); font-weight: 400; font-size: .78em; }
+.eOffen { color: var(--k-text); border-bottom: 3px solid var(--k-linie); }
+.eJetzt { background: var(--bg-fff3cd); border-radius: 6px; padding: 0 5px; outline: 2px solid var(--bd-f39c12); }
+.k-buehne { background: var(--k-ruhe); border: 1px solid var(--k-linie); border-radius: 16px; padding: 26px 28px; }
+.control-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+.control-bar .btn-row { margin-top: 0; }
+.btn { background: var(--k-karte); border: 1px solid var(--k-linie); border-radius: 8px; padding: 8px 16px; font-size: .85em; color: var(--tx-667eea); font-weight: 600; min-height: 40px; }
+.btn:hover { background: var(--bg-667eea); color: #fff; }
+.timer-display { color: var(--k-leise); }
+.k-wort { font-size: 2.9em; font-weight: 600; text-align: center; line-height: 1.3; min-height: 1.5em; letter-spacing: .01em; }
+.k-frage { text-align: center; font-size: .95em; margin: 4px 0 18px; }
+.k-opts { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+.k-opt { font: inherit; background: var(--k-karte); color: var(--k-text); border: 2px solid var(--k-linie); border-radius: 12px; padding: 12px 22px; min-height: 58px; min-width: 128px; cursor: pointer; transition: all .15s; }
+.k-opt.o-L { color: var(--k-lang); font-weight: 700; }
+.k-opt.o-K { color: var(--k-kurz); font-weight: 700; }
+.k-opt.o-S { color: var(--k-leise); }
+.k-opt.richtig, .k-silbe.richtig { border-color: var(--bd-27ae60); background: var(--bg-e8f8f0); }
+.k-hinweis { text-align: center; min-height: 1.6em; margin-top: 16px; font-size: .95em; color: var(--tx-27ae60); font-weight: 600; }
+.k-fuss { display: flex; justify-content: center; gap: 10px; margin-top: 14px; min-height: 42px; }
+.k-weg { height: 6px; border-radius: 3px; background: var(--k-linie); overflow: hidden; margin-bottom: 22px; }
+.k-weg i { display: block; height: 100%; width: 0; background: var(--bg-667eea); transition: width .35s; }
+.rh { display: inline-flex; align-items: center; gap: 7px; height: 24px; }
+.rh i { display: block; border-radius: 50%; width: 9px; height: 9px; background: var(--k-leise); opacity: .7; }
+.rh i.s { width: 22px; height: 22px; background: var(--k-stamm); opacity: 1; }
+.sil { display: inline-flex; align-items: flex-end; gap: 5px; }
+.sil b { display: flex; flex-direction: column; align-items: center; gap: 9px; font-weight: 400; font-size: .68em; color: var(--k-leise); line-height: 1.15; }
+.sil b::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--k-leise); opacity: .7; }
+.sil b.s { font-size: 1em; font-weight: 700; color: var(--k-stamm); }
+.sil b.s::before { width: 20px; height: 20px; background: var(--k-stamm); opacity: 1; }
+.bau { display: inline-flex; align-items: flex-end; gap: 4px; flex-wrap: wrap; }
+.bau span { position: relative; padding: 7px 12px; border-radius: 9px; font-weight: 700; line-height: 1.25; }
+.bau .g { background: var(--k-leise-bg); color: var(--k-leise); font-weight: 400; font-size: .72em; }
+.bau .p { background: var(--k-prae-bg); color: var(--k-prae); }
+.bau .w { background: var(--k-stamm-bg); color: var(--k-stamm); }
+.bau .e { background: var(--k-end-bg); color: var(--k-end); }
+.bau .x::before { content: ""; position: absolute; top: -17px; left: 50%; margin-left: -6px; width: 12px; height: 12px; border-radius: 50%; background: currentColor; }
+.k-karte .bau { font-size: 1.45em; margin: 24px 0 14px; }
+.k-inf { font-size: 1.05em; }
+.k-inf u { text-decoration-thickness: 3px; text-underline-offset: 5px; font-weight: 700; }
+.k-leg { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .84em; margin-bottom: 18px; }
+.k-leg span::before { content: ""; display: inline-block; width: 13px; height: 13px; border-radius: 4px; margin-right: 7px; vertical-align: -1px; background: var(--c); }
+.k-leg .pt::before { border-radius: 50%; }
+.k-wahl { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.k-wahl .k-hoer[aria-pressed="true"] { background: var(--k-prae-bg); border-color: var(--k-prae); color: var(--k-prae); font-weight: 700; }
+.k-formen { border-top: 1px solid var(--k-linie); }
+.k-form { display: grid; grid-template-columns: 130px minmax(0,1fr) auto; align-items: center; gap: 14px; padding: 13px 4px; border-bottom: 1px solid var(--k-linie); }
+.k-form small { font-size: .84em; color: var(--k-leise); }
+.k-form .z { font-size: 1.3em; }
+.pr { color: var(--k-prae); font-weight: 700; border-bottom: 3px solid currentColor; }
+.st { color: var(--k-stamm); font-weight: 700; border-bottom: 3px solid currentColor; }
+.lg { color: var(--k-leise); font-size: .82em; }
+.k-paar { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid var(--k-linie); }
+.k-paar.kopf { font-weight: 700; font-size: .9em; }
+.k-paar > * { padding: 12px 6px; }
+.k-paar button { font: inherit; font-size: 1.3em; text-align: left; background: none; border: none; color: var(--k-text); cursor: pointer; border-radius: 8px; }
+.k-paar button:hover, .k-paar button.spielt { background: var(--k-leise-bg); }
+.k-silben { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
+.k-silbe { font: inherit; font-size: 1.9em; font-weight: 600; background: var(--k-karte); color: var(--k-text); border: 2px solid var(--k-linie); border-radius: 12px; padding: 10px 18px; min-height: 66px; cursor: pointer; transition: all .15s; }
+.k-ergebnis { min-height: 104px; display: flex; align-items: flex-end; justify-content: center; font-size: 1.75em; padding-top: 22px; }
+.k-kette { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.k-kette .k-hoer { font-size: 1.35em; padding: 12px 20px; }
+.k-pfeil { color: var(--k-leise); }
+.k-zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.k-zwei .z { font-size: 1.15em; line-height: 1.55; margin: 10px 0 14px; }
+.author-footer { margin-top: 10px; }
+@media (max-width: 700px) {
+  body { padding: 8px; font-size: 17px; }
+  .header { padding: 24px 16px; } .header h1 { font-size: 1.6em; }
+  .section { padding: 26px 18px 12px; }
+  .k-drei, .k-vier, .k-zwei { grid-template-columns: minmax(0,1fr); }
+  .k-buehne { padding: 20px 14px; }
+  .k-wort { font-size: 2.2em; } .k-silbe { font-size: 1.45em; padding: 8px 13px; min-height: 56px; }
+  .k-opt { min-width: 92px; padding: 10px 14px; }
+  .k-form { grid-template-columns: minmax(0,1fr) auto; } .k-form small { grid-column: 1 / -1; margin-bottom: -10px; }
+  .k-paar button { font-size: 1.05em; }
+  .k-ergebnis { font-size: 1.4em; }
+}
+.bau .p:not(.x) { font-weight: 400; font-size: .8em; }
+.k-opt.o-L { color: var(--k-lang) !important; } .k-opt.o-K { color: var(--k-kurz) !important; } .k-opt.o-S { color: var(--k-leise) !important; }
+.k-wahl .k-hoer[aria-pressed="true"] { color: var(--k-prae) !important; }
+@media (max-width: 700px) { .header h1 { padding: 0 38px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<script>/* FB-THEME-INIT */
+(function(){
+  var saved = null;
+  try { saved = localStorage.getItem('fb-theme'); } catch(e) {}
+  if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+  function effDark() {
+    var t = document.documentElement.dataset.theme;
+    if (t === 'dark') return true;
+    if (t === 'light') return false;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+  }
+  function paint() {
+    var b = document.getElementById('themeToggle');
+    if (b) b.textContent = effDark() ? '☀️' : '🌙';
+  }
+  window.fbToggleTheme = function() {
+    var next = effDark() ? 'light' : 'dark';
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem('fb-theme', next); } catch(e) {}
+    paint();
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', paint); else paint();
+})();
+</script>
+</head>
+<body>
+<div class="container">
+<div class="header">
+  <button class="theme-toggle" id="themeToggle" onclick="fbToggleTheme()" aria-label="Hell/Dunkel umschalten">🌙</button>
+  <h1>Partizip II – 100 häufigste Verben</h1>
+  <p>B1 / B2 · Erst hören, dann bilden</p>
+</div>
+<div class="nav">
+  <div class="nav-btn active" onclick="showSection(0)"><span class="nav-emoji">👂</span><span class="nav-label">Hören</span></div>
+  <div class="nav-btn" onclick="showSection(1)"><span class="nav-emoji">💡</span><span class="nav-label">Verstehen</span></div>
+</div>
+
+<div class="section active" id="sec-0">
+  <div class="k-block">
+    <h2>Ein Buchstabe, drei Klänge</h2>
+    <p class="k-lead">Das E klingt im Deutschen auf drei Arten. Tippen Sie auf ein Wort und hören Sie genau hin.</p>
+    <div class="k-drei">
+      <div class="k-karte lang"><div class="k-laut">eee</div><div class="k-name">Das lange E</div><p class="k-info">Der Mund lächelt, der Ton dauert.</p><div class="k-worte" data-worte="l[L]sen|g[L]ben|s[L]hen|r[L]den"></div></div>
+      <div class="k-karte kurz"><div class="k-laut">e</div><div class="k-name">Das kurze E</div><p class="k-info">Der Mund ist offener, der Ton ist schnell vorbei.</p><div class="k-worte" data-worte="B[K]tt|[K]ssen|h[K]lfen|st[K]llen"></div></div>
+      <div class="k-karte schwa"><div class="k-laut">e</div><div class="k-name">Das leise E (Schwa)</div><p class="k-info">Der Mund ist ganz entspannt. Dieses E ist immer unbetont.</p><div class="k-worte" data-worte="g[S]sagt|g[S]macht|b[S]kommen|Frag[S]"></div></div>
+    </div>
+  </div>
+
+  <div class="k-block">
+    <div class="k-satz">Das <span class="leise">ge-</span> ist immer leise. Die Kraft liegt auf dem Nachbarn: <span class="leise">ge</span><span class="kraft">le</span><span class="leise">sen</span>, <span class="kraft">an</span><span class="leise">gerufen</span>.</div>
+  </div>
+
+  <div class="k-block" id="ueb-0">
+    <h2>Welches E hören Sie?</h2>
+    <p class="k-lead">Hören Sie das Wort. Bestimmen Sie dann jedes E der Reihe nach.</p>
+    <div class="k-buehne"><div class="k-app"></div></div>
+  </div>
+
+  <div class="k-block" id="ueb-1">
+    <h2>Welcher Rhythmus passt?</h2>
+    <p class="k-lead">Der große Punkt ist die betonte Silbe. Hören Sie das Wort und wählen Sie seinen Rhythmus.</p>
+    <div class="k-buehne"><div class="k-app"></div></div>
+  </div>
+
+  <div class="k-block" id="ueb-2">
+    <h2>Von der Kraft aus sprechen</h2>
+    <p class="k-lead">Beginnen Sie mit dem betonten Teil. Das leise <em>ge-</em> kommt erst danach dazu. Hören Sie jeden Schritt und sprechen Sie ihn laut nach.</p>
+    <div class="k-buehne"><div class="k-app"></div></div>
+  </div>
+</div>
+
+<div class="section" id="sec-1">
+  <div class="k-block">
+    <h2>Die Betonung zeigt, wo das <em>ge-</em> steht</h2>
+    <p class="k-lead">Sprechen Sie den Infinitiv laut. Wo liegt die Kraft? Die Antwort führt direkt zum Partizip.</p>
+    <div class="k-leg"><span style="--c:var(--k-leise)">leises ge-</span><span style="--c:var(--k-prae)">Präfix</span><span style="--c:var(--k-stamm)">Stamm</span><span style="--c:var(--k-end)">Endung</span><span class="pt" style="--c:var(--k-text)">betont</span></div>
+    <div class="k-vier" id="regelKarten"></div>
+  </div>
+
+  <div class="k-block">
+    <h2>Trennbare Verben: Das Präfix ist immer stark</h2>
+    <p class="k-lead">Das Präfix wandert im Satz, und die Betonung wandert mit. Lernen Sie jedes trennbare Verb mit dieser Melodie.</p>
+    <div class="k-wahl" id="trennWahl"></div>
+    <div class="k-formen" id="trennFormen"></div>
+  </div>
+
+  <div class="k-block">
+    <h2>Ein Stamm, zwei Melodien</h2>
+    <p class="k-lead">Hören Sie links das starke Präfix und rechts den starken Stamm.</p>
+    <div class="k-paar kopf"><div>Kraft auf dem Präfix</div><div>Kraft auf dem Stamm</div></div>
+    <div id="paare"></div>
+  </div>
+
+  <div class="k-block" id="ueb-3">
+    <h2>Wo liegt die Kraft?</h2>
+    <p class="k-lead">Sprechen Sie das Verb und tippen Sie auf die betonte Silbe. Danach baut sich das Partizip von selbst zusammen.</p>
+    <div class="k-buehne"><div class="k-app"></div></div>
+  </div>
+
+  <div class="k-block">
+    <h2>Hier entscheidet allein die Betonung</h2>
+    <p class="k-lead">Diese Verben sehen gleich aus. Ihre Betonung bestimmt die Bedeutung und das Partizip.</p>
+    <div class="k-zwei" id="doppel"></div>
+  </div>
+</div>
+
+<div class="author-footer">
+  <span class="author-name">&copy; Frank Burkert</span> &middot; DaF-Materialien &middot;
+  <a href="mailto:unterricht@frankburkert-daf.de">unterricht@frankburkert-daf.de</a>
+</div>
+</div><!-- /container -->
+<script>
+function showSection(idx) {
+  document.querySelectorAll('.section').forEach(function (s, i) { s.classList.toggle('active', i === idx); });
+  document.querySelectorAll('.nav-btn').forEach(function (b, i) { b.classList.toggle('active', i === idx); });
+}
+
+// ===== TON =====
+// Eigene Aufnahmen: AUDIO['gelesen'] = 'audio/gelesen.mp3'. Ohne Eintrag spricht die Browser-Stimme.
+var AUDIO = {};
+var stimme = null, laufend = null;
+function waehleStimme() {
+  if (!window.speechSynthesis) return;
+  var de = speechSynthesis.getVoices().filter(function (v) { return /^de(-|_|$)/i.test(v.lang); });
+  function wert(v) { return (/premium|enhanced|natural|erweitert/i.test(v.name) ? 4 : 0) + (/google|anna|petra|markus|katja/i.test(v.name) ? 2 : 0) + (/de.DE/i.test(v.lang) ? 1 : 0); }
+  de.sort(function (a, b) { return wert(b) - wert(a); });
+  stimme = de[0] || null;
+}
+if (window.speechSynthesis) { waehleStimme(); speechSynthesis.onvoiceschanged = waehleStimme; }
+function sprich(text, knopf, langsam) {
+  document.querySelectorAll('.spielt').forEach(function (e) { e.classList.remove('spielt'); });
+  function fertig() { if (knopf) knopf.classList.remove('spielt'); }
+  if (knopf) knopf.classList.add('spielt');
+  if (laufend) { laufend.pause(); laufend = null; }
+  if (AUDIO[text]) {
+    laufend = new Audio(AUDIO[text]); laufend.playbackRate = langsam ? 0.75 : 1;
+    laufend.onended = fertig; laufend.play().catch(fertig); return;
+  }
+  if (!window.speechSynthesis) { fertig(); return; }
+  speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(text);
+  u.lang = 'de-DE'; if (stimme) u.voice = stimme; u.rate = langsam ? 0.55 : 0.85;
+  u.onend = fertig; u.onerror = fertig;
+  speechSynthesis.speak(u);
+}
+
+// ===== HELFER =====
+function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+function knopf(cls, html, fn) { var b = el('button', cls, html); b.type = 'button'; b.onclick = function () { fn(b); }; return b; }
+function mische(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+function klar(s) { return s.replace(/<[^>]+>/g, ''); }
+
+// ===== TIMER =====
+var T_PRE = 'partizip2-klang', T = {};
+function fmt(s) { return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+function best(i) { try { return parseInt(localStorage.getItem(T_PRE + '-best-' + i)) || 0; } catch (e) { return 0; } }
+function startTimer(i) { var t = T[i]; if (t.iv || t.aus) return; t.iv = setInterval(function () { t.s++; document.getElementById('timer-' + i).textContent = fmt(t.s); }, 1000); }
+function haltTimer(i) { clearInterval(T[i].iv); T[i].iv = null; T[i].aus = true; }
+function schaffeTimer(i) {
+  haltTimer(i); var b = best(i);
+  if (!b || T[i].s < b) { try { localStorage.setItem(T_PRE + '-best-' + i, T[i].s); } catch (e) {} document.getElementById('best-' + i).textContent = fmt(T[i].s); }
+}
+function resetTimer(i) { if (T[i]) clearInterval(T[i].iv); T[i] = { s: 0, iv: null, aus: false }; var e = document.getElementById('timer-' + i); if (e) e.textContent = '00:00'; }
+
+// ===== DREI E =====
+function malE(muster) {
+  return muster.replace(/\[([LKS])\]/g, function (_, k) { return '<span class="e' + k + '">' + 'e' + '</span>'; });
+}
+document.querySelectorAll('[data-worte]').forEach(function (box) {
+  box.dataset.worte.split('|').forEach(function (w) { var h = malE(w); box.appendChild(knopf('k-hoer', h, function (b) { sprich(klar(h), b); })); });
+});
+
+// ===== ÜBUNGSRAHMEN: Unsicheres kommt später noch einmal =====
+function uebung(i, daten, zeige) {
+  var app = document.querySelector('#ueb-' + i + ' .k-app'), schlange, gesamt, fertig;
+  function start() { schlange = mische(daten); gesamt = daten.length; fertig = 0; resetTimer(i); rahmen(); weiter(); }
+  function rahmen() {
+    app.innerHTML = '';
+    var bar = el('div', 'control-bar'), r = el('div', 'btn-row');
+    r.appendChild(knopf('btn btn-reset', 'Neu starten', start));
+    bar.appendChild(r);
+    bar.appendChild(el('div', 'timer-display', '<span class="current-time">⏱ <span id="timer-' + i + '">00:00</span></span><span class="best-time">🏆 <span id="best-' + i + '">' + (best(i) ? fmt(best(i)) : '--:--') + '</span></span>'));
+    app.appendChild(bar);
+    app.appendChild(el('div', 'k-weg', '<i></i>'));
+    app.appendChild(el('div', 'k-feld'));
+  }
+  function balken() { app.querySelector('.k-weg i').style.width = (100 * fertig / gesamt) + '%'; }
+  function weiter() {
+    balken();
+    var feld = app.querySelector('.k-feld'); feld.innerHTML = '';
+    if (!schlange.length) {
+      schaffeTimer(i);
+      feld.appendChild(el('div', 'k-wort', 'Geschafft!'));
+      feld.appendChild(el('p', 'k-frage', 'Alle ' + gesamt + ' Wörter sitzen.'));
+      return;
+    }
+    var d = schlange.shift(), sicher = true;
+    zeige(feld, d, {
+      start: function () { startTimer(i); },
+      unsicher: function () { sicher = false; },
+      ende: function (fuss) {
+        if (sicher) fertig++; else schlange.splice(Math.min(3, schlange.length), 0, d);
+        balken();
+        var b = knopf('btn', schlange.length ? 'Weiter' : 'Fertig', weiter); fuss.appendChild(b); b.focus({ preventScroll: true });
+      }
+    });
+  }
+  start();
+}
+function tonKnoepfe(wort) {
+  var f = el('div', 'k-fuss');
+  f.appendChild(knopf('btn', '🔊 Hören', function (b) { sprich(wort, b); }));
+  f.appendChild(knopf('btn', 'Langsam', function (b) { sprich(wort, b, true); }));
+  return f;
+}
+
+// ===== ÜBUNG 0: WELCHES E? =====
+var E_DATEN = ['g[S]l[L]s[S]n', 'g[S]g[K]ss[S]n', 'g[S]g[L]b[S]n', 'g[S]s[L]h[S]n', 'g[S]w[L]s[S]n', 'g[S]l[L]g[S]n', 'g[S]r[L]d[S]t', 'g[S]s[K]ss[S]n', 'g[S]st[K]llt', 'g[S]s[K]tzt', 'g[S]l[K]rnt', 'g[S]komm[S]n'];
+uebung(0, E_DATEN, function (feld, muster, u) {
+  var arten = (muster.match(/\[([LKS])\]/g) || []).map(function (x) { return x[1]; }), nr = 0, wort = klar(malE(muster));
+  var anzeige = el('div', 'k-wort'), frage = el('p', 'k-frage'), opts = el('div', 'k-opts'), hin = el('div', 'k-hinweis'), fuss = tonKnoepfe(wort);
+  hin.setAttribute('aria-live', 'polite');
+  function mal() { var n = -1; anzeige.innerHTML = muster.replace(/\[([LKS])\]/g, function (_, k) { n++; return '<span class="' + (n < nr ? 'e' + k : n === nr ? 'eJetzt' : 'eOffen') + '">e</span>'; }); }
+  var NAME = { L: 'lang', K: 'kurz', S: 'leise' };
+  ['L', 'K', 'S'].forEach(function (k) {
+    var b = knopf('k-opt o-' + k, NAME[k], function () {
+      if (nr >= arten.length || opts.dataset.zu) return;
+      u.start();
+      var r = arten[nr];
+      if (k !== r) { u.unsicher(); sprich(wort, null, true); }
+      hin.textContent = 'Dieses E ist ' + NAME[r] + '.';
+      var rb = opts.querySelector('.o-' + r); rb.classList.add('richtig'); opts.dataset.zu = '1';
+      nr++; mal();
+      setTimeout(function () {
+        rb.classList.remove('richtig'); delete opts.dataset.zu;
+        if (nr >= arten.length) { opts.style.display = 'none'; frage.textContent = 'Sprechen Sie das Wort jetzt laut.'; hin.textContent = ''; if (k === r) sprich(wort); u.ende(fuss); }
+      }, k === r ? 450 : 1100);
+    });
+    opts.appendChild(b);
+  });
+  frage.textContent = 'Wie klingt das markierte E?';
+  mal();
+  [anzeige, frage, opts, hin, fuss].forEach(function (x) { feld.appendChild(x); });
+});
+
+// ===== ÜBUNG 1: RHYTHMUS (* = betonte Silbe) =====
+var R_DATEN = ['ge *sagt', 'ge *macht', 'ge *le sen', 'ge *kom men', 'ver *stan den', 'er *zählt', 'be *kom men', 'ge *ar bei tet', '*vor ge stellt', '*dar ge stellt', '*aus ge se hen', '*an ge fan gen', '*an ge ru fen', 'pas *siert'];
+function takt(s) { return s.split(' ').map(function (x) { return x[0] === '*' ? 'S' : 'u'; }).join(''); }
+function punkte(t) { return '<span class="rh">' + t.split('').map(function (c) { return '<i' + (c === 'S' ? ' class="s"' : '') + '></i>'; }).join('') + '</span>'; }
+function silben(s) { return '<span class="sil">' + s.split(' ').map(function (x) { return x[0] === '*' ? '<b class="s">' + x.slice(1) + '</b>' : '<b>' + x + '</b>'; }).join('') + '</span>'; }
+var TAKTE = R_DATEN.map(takt).filter(function (t, i, a) { return a.indexOf(t) === i; });
+uebung(1, R_DATEN, function (feld, s, u) {
+  var wort = s.replace(/[ *]/g, ''), r = takt(s);
+  var anzeige = el('div', 'k-wort', wort), frage = el('p', 'k-frage', 'Hören Sie und wählen Sie.'), opts = el('div', 'k-opts'), hin = el('div', 'k-hinweis'), fuss = tonKnoepfe(wort);
+  hin.setAttribute('aria-live', 'polite');
+  mische(TAKTE.filter(function (t) { return t !== r; })).slice(0, 2).concat(r).sort().forEach(function (t) {
+    var b = knopf('k-opt', punkte(t), function () {
+      if (opts.dataset.zu) return; opts.dataset.zu = '1'; u.start();
+      if (t !== r) u.unsicher();
+      Array.prototype.forEach.call(opts.children, function (c) { if (c.dataset.t !== r) c.style.display = 'none'; else c.classList.add('richtig'); });
+      anzeige.innerHTML = silben(s);
+      frage.textContent = 'So klingt es. Sprechen Sie laut mit.';
+      sprich(wort, null, t !== r);
+      u.ende(fuss);
+    });
+    b.dataset.t = t;
+    b.setAttribute('aria-label', t.split('').map(function (c) { return c === 'S' ? 'betont' : 'unbetont'; }).join(', '));
+    opts.appendChild(b);
+  });
+  [anzeige, frage, opts, hin, fuss].forEach(function (x) { feld.appendChild(x); });
+});
+
+// ===== ÜBUNG 2: SPRECHKETTEN MIT AUFNAHME =====
+var KETTEN = [
+  ['*le sen', 'ge *le sen', 'Sie hat das Buch gelesen.'],
+  ['*an', '*an ge ru fen', 'Er hat mich angerufen.'],
+  ['*es sen', 'ge *ges sen', 'Wir haben zusammen gegessen.'],
+  ['*vor', '*vor ge stellt', 'Sie hat sich kurz vorgestellt.'],
+  ['*spre chen', 'ge *spro chen', 'Sie hat klar und deutlich gesprochen.'],
+  ['*aus', '*aus ge se hen', 'Er hat müde ausgesehen.'],
+  ['*ge ben', 'ge *ge ben', 'Er hat mir die Hand gegeben.'],
+  ['ver *ste hen', 'ver *stan den', 'Ich habe alles verstanden.'],
+  ['*an', '*an ge fan gen', 'Der Kurs hat pünktlich angefangen.'],
+  ['er *zäh len', 'er *zählt', 'Sie hat eine Geschichte erzählt.']
+];
+(function () {
+  var app = document.querySelector('#ueb-2 .k-app'), nr = 0, rec = null, url = null, ton = null;
+  function stopp() { if (rec && rec.state !== 'inactive') rec.stop(); if (ton) ton.pause(); }
+  function zeig() {
+    stopp(); if (url) { URL.revokeObjectURL(url); url = null; }
+    app.innerHTML = '';
+    var k = KETTEN[nr], kette = el('div', 'k-kette');
+    k.forEach(function (s, i) {
+      if (i) kette.appendChild(el('span', 'k-pfeil', '→'));
+      var satz = i === 2, t = satz ? s : s.replace(/[ *]/g, '');
+      kette.appendChild(knopf('k-hoer', satz ? s : silben(s), function (b) { sprich(t, b); }));
+    });
+    app.appendChild(kette);
+    var hin = el('p', 'k-frage', 'Nehmen Sie sich auf und vergleichen Sie sich mit dem Vorbild.'); hin.setAttribute('aria-live', 'polite');
+    var f = el('div', 'k-fuss');
+    var an = knopf('btn', '🎤 Aufnehmen', function (b) {
+      if (rec && rec.state === 'recording') { rec.stop(); return; }
+      if (!navigator.mediaDevices || !window.MediaRecorder) { hin.textContent = 'Dieser Browser kann nicht aufnehmen. Sprechen Sie einfach laut mit.'; return; }
+      navigator.mediaDevices.getUserMedia({ audio: true }).then(function (str) {
+        var teile = []; speechSynthesis && speechSynthesis.cancel();
+        rec = new MediaRecorder(str);
+        rec.ondataavailable = function (e) { teile.push(e.data); };
+        rec.onstop = function () {
+          str.getTracks().forEach(function (t) { t.stop(); }); b.textContent = '🎤 Neu aufnehmen';
+          if (!document.body.contains(b)) return;
+          if (url) URL.revokeObjectURL(url);
+          url = URL.createObjectURL(new Blob(teile, { type: rec.mimeType })); mein.style.display = '';
+          hin.textContent = 'Hören Sie nun das Vorbild und danach sich selbst.';
+        };
+        rec.start(); b.textContent = '⏹ Stopp'; hin.textContent = 'Sprechen Sie jetzt.';
+      }).catch(function () { hin.textContent = 'Das Mikrofon ist nicht freigegeben. Sprechen Sie einfach laut mit.'; });
+    });
+    var mein = knopf('btn', '▶ Meine Stimme', function () { if (ton) ton.pause(); ton = new Audio(url); ton.play(); }); mein.style.display = 'none';
+    f.appendChild(an); f.appendChild(mein);
+    app.appendChild(hin); app.appendChild(f);
+    var g = el('div', 'k-fuss');
+    g.appendChild(knopf('btn', '← Zurück', function () { nr = (nr + KETTEN.length - 1) % KETTEN.length; zeig(); }));
+    g.appendChild(el('span', '', '<span style="line-height:40px;font-size:.85em">' + (nr + 1) + ' / ' + KETTEN.length + '</span>'));
+    g.appendChild(knopf('btn', 'Weiter →', function () { nr = (nr + 1) % KETTEN.length; zeig(); }));
+    app.appendChild(g);
+  }
+  zeig();
+})();
+
+// ===== WORTBAUSTEINE: g=ge-, p=Präfix, w=Stamm, e=Endung, *=betont =====
+function bau(s) {
+  return '<span class="bau">' + s.split(' ').map(function (x) { var st = x[0] === '*'; if (st) x = x.slice(1); return '<span class="' + x[0] + (st ? ' x' : '') + '">' + x.slice(2) + '</span>'; }).join('') + '</span>';
+}
+function bauWort(s) { return s.split(' ').map(function (x) { return x.replace(/^\*?.:/, ''); }).join(''); }
+[
+  ['<u>ma</u>chen', 'machen', 'g:ge *w:mach e:t', 'Kraft auf dem Stamm', 'Das leise <em>ge-</em> steht ganz vorn.'],
+  ['<u>an</u>rufen', 'anrufen', '*p:an g:ge w:ruf e:en', 'Kraft auf dem Präfix', 'Das leise <em>ge-</em> steht in der Mitte.'],
+  ['ver<u>ste</u>hen', 'verstehen', 'p:ver *w:stand e:en', 'Leises Präfix, Kraft auf dem Stamm', 'Das Präfix steht ganz vorn. So auch: <em>be-, er-, ent-, emp-, ge-, zer-</em>.'],
+  ['pas<u>sie</u>ren', 'passieren', '*w:passier e:t', 'Kraft auf <em>-ie-</em>', 'Der Stamm steht ganz vorn, am Ende steht <em>-t</em>.']
+].forEach(function (k) {
+  var c = el('div', 'k-karte', '<div class="k-name">' + k[3] + '</div><div class="k-inf">' + k[0] + '</div>' + bau(k[2]) + '<p class="k-info">' + k[4] + '</p>');
+  var w = el('div', 'k-worte');
+  w.appendChild(knopf('k-hoer', '🔊 ' + k[1], function (b) { sprich(k[1], b); }));
+  w.appendChild(knopf('k-hoer', '🔊 ' + bauWort(k[2]), function (b) { sprich(bauWort(k[2]), b); }));
+  c.appendChild(w); document.getElementById('regelKarten').appendChild(c);
+});
+
+// ===== TRENNBARE VERBEN =====
+function pr(x) { return '<span class="pr">' + x + '</span>'; }
+function lg(x) { return '<span class="lg">' + x + '</span>'; }
+var TRENN = [
+  ['vorstellen', pr('vor') + 'stellen', 'Sie stellt sich ' + pr('vor') + '.', 'Sie hat sich ' + pr('vor') + lg('ge') + 'stellt.', 'Sie freut sich darauf, sich ' + pr('vor') + lg('zu') + 'stellen.'],
+  ['aussehen', pr('aus') + 'sehen', 'Er sieht gut ' + pr('aus') + '.', 'Er hat gut ' + pr('aus') + lg('ge') + 'sehen.', 'Er versucht, gut ' + pr('aus') + lg('zu') + 'sehen.'],
+  ['darstellen', pr('dar') + 'stellen', 'Die Grafik stellt die Entwicklung ' + pr('dar') + '.', 'Die Grafik hat die Entwicklung ' + pr('dar') + lg('ge') + 'stellt.', 'Es gelingt ihr, die Entwicklung klar ' + pr('dar') + lg('zu') + 'stellen.'],
+  ['anrufen', pr('an') + 'rufen', 'Er ruft mich ' + pr('an') + '.', 'Er hat mich ' + pr('an') + lg('ge') + 'rufen.', 'Er verspricht, mich ' + pr('an') + lg('zu') + 'rufen.'],
+  ['anfangen', pr('an') + 'fangen', 'Der Kurs fängt pünktlich ' + pr('an') + '.', 'Der Kurs hat pünktlich ' + pr('an') + lg('ge') + 'fangen.', 'Wir planen, pünktlich ' + pr('an') + lg('zu') + 'fangen.']
+];
+function zeigTrenn(i) {
+  Array.prototype.forEach.call(document.getElementById('trennWahl').children, function (b, j) { b.setAttribute('aria-pressed', i === j); });
+  var f = document.getElementById('trennFormen'); f.innerHTML = '';
+  ['Infinitiv', 'Präsens', 'Partizip II', 'mit „zu“'].forEach(function (n, j) {
+    var h = TRENN[i][j + 1], z = el('div', 'k-form', '<small>' + n + '</small><div class="z">' + h + '</div>');
+    var b = knopf('k-hoer', '🔊', function (b) { sprich(klar(h), b); }); b.setAttribute('aria-label', n + ' anhören');
+    z.appendChild(b); f.appendChild(z);
+  });
+}
+TRENN.forEach(function (t, i) { document.getElementById('trennWahl').appendChild(knopf('k-hoer', t[0], function () { zeigTrenn(i); })); });
+zeigTrenn(0);
+
+// ===== PAARE =====
+function sm(x) { return '<span class="st">' + x + '</span>'; }
+[
+  [pr('an') + lg('ge') + 'kommen', lg('be') + sm('kom') + 'men'],
+  [pr('auf') + lg('ge') + 'standen', lg('ver') + sm('stan') + 'den'],
+  [pr('vor') + lg('ge') + 'stellt', lg('be') + sm('stellt')],
+  [pr('aus') + lg('ge') + 'sprochen', lg('ver') + sm('spro') + 'chen'],
+  [pr('an') + lg('ge') + 'fangen', lg('emp') + sm('fan') + 'gen']
+].forEach(function (p) {
+  var z = el('div', 'k-paar'); p.forEach(function (h) { z.appendChild(knopf('', h, function (b) { sprich(klar(h), b); })); });
+  document.getElementById('paare').appendChild(z);
+});
+
+// ===== ÜBUNG 3: WO LIEGT DIE KRAFT? =====
+var K_DATEN = [
+  ['*ma chen', 'g:ge *w:mach e:t'], ['*sa gen', 'g:ge *w:sag e:t'], ['*spre chen', 'g:ge *w:sproch e:en'], ['*fin den', 'g:ge *w:fund e:en'], ['*den ken', 'g:ge *w:dach e:t'],
+  ['*vor stel len', '*p:vor g:ge w:stell e:t'], ['*aus se hen', '*p:aus g:ge w:seh e:en'], ['*dar stel len', '*p:dar g:ge w:stell e:t'], ['*an ru fen', '*p:an g:ge w:ruf e:en'], ['*an fan gen', '*p:an g:ge w:fang e:en'],
+  ['ver *ste hen', 'p:ver *w:stand e:en'], ['be *kom men', 'p:be *w:komm e:en'], ['er *zäh len', 'p:er *w:zähl e:t'], ['ent *schei den', 'p:ent *w:schied e:en'], ['be *gin nen', 'p:be *w:gonn e:en'],
+  ['pas *sie ren', '*w:passier e:t']
+];
+uebung(3, K_DATEN, function (feld, d, u) {
+  var inf = d[0].replace(/[ *]/g, ''), p2 = bauWort(d[1]);
+  var reihe = el('div', 'k-silben'), erg = el('div', 'k-ergebnis'), hin = el('div', 'k-hinweis'), fuss = tonKnoepfe(inf);
+  hin.setAttribute('aria-live', 'polite');
+  d[0].split(' ').forEach(function (s) {
+    var st = s[0] === '*';
+    var b = knopf('k-silbe', st ? s.slice(1) : s, function () {
+      if (reihe.dataset.zu) return; reihe.dataset.zu = '1'; u.start();
+      if (!st) u.unsicher();
+      reihe.querySelector('[data-s="1"]').classList.add('richtig');
+      erg.innerHTML = bau(d[1]);
+      hin.textContent = 'Sprechen Sie: ' + inf + ', ' + p2 + '.';
+      sprich(inf + ', ' + p2, null, !st);
+      fuss.innerHTML = '';
+      fuss.appendChild(knopf('btn', '🔊 ' + p2, function (b) { sprich(p2, b); }));
+      u.ende(fuss);
+    });
+    if (st) b.dataset.s = '1';
+    reihe.appendChild(b);
+  });
+  [reihe, erg, hin, fuss].forEach(function (x) { feld.appendChild(x); });
+});
+
+// ===== DOPPELVERBEN =====
+[
+  ['über', 'setzen', 'Die Fähre hat uns ans andere Ufer ' + pr('über') + lg('ge') + 'setzt.', 'Sie hat den Text ins Englische ' + lg('über') + sm('setzt') + '.', 'mit der Fähre fahren', 'in eine andere Sprache bringen'],
+  ['um', 'fahren', 'Er hat das Schild ' + pr('um') + lg('ge') + 'fahren.', 'Wir haben den Stau ' + lg('um') + sm('fah') + 'ren.', 'mit dem Auto umstoßen', 'außen herum fahren']
+].forEach(function (d) {
+  [[pr(d[0]) + d[1], d[4], d[2]], [lg(d[0]) + sm(d[1] === 'setzen' ? 'set' : 'fah') + (d[1] === 'setzen' ? 'zen' : 'ren'), d[5], d[3]]].forEach(function (x) {
+    var c = el('div', 'k-karte', '<div class="k-inf" style="font-size:1.35em">' + x[0] + '</div><p class="k-info" style="margin:6px 0 0">' + x[1] + '</p><div class="z">' + x[2] + '</div>');
+    c.appendChild(knopf('k-hoer', '🔊 Satz hören', function (b) { sprich(klar(x[2]), b); }));
+    document.getElementById('doppel').appendChild(c);
+  });
+});
+</script>
+
+<!-- FB-JUMPTOP -->
+<button class="fb-jumptop" id="fbJumpTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Nach oben springen" aria-label="Nach oben springen">↑ Nach oben</button>
+<script>
+(function(){
+  var btn = document.getElementById('fbJumpTop');
+  if (!btn) return;
+  function toggle(){
+    var scrollable = document.documentElement.scrollHeight > window.innerHeight + 60;
+    btn.classList.toggle('show', scrollable);
+  }
+  window.addEventListener('scroll', toggle, {passive:true});
+  window.addEventListener('resize', toggle);
+  document.querySelectorAll('.nav-btn').forEach(function(b){ b.addEventListener('click', function(){ setTimeout(toggle, 60); }); });
+  setTimeout(toggle, 80);
+})();
+</script>
+
+</body>
+</html>
