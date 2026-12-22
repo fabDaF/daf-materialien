@@ -516,6 +516,15 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 }
 .k-fam { display: block; columns: 3 240px; column-gap: 16px; } .k-fam .k-karte { break-inside: avoid; margin-bottom: 16px; }
 .sentence-builder .sb-gap:has(.chip.correct) { border-color: transparent; padding: 0; min-width: 0; }
+.ipa { font-family: 'Charis SIL', 'Doulos SIL', 'Lucida Grande', 'Lucida Sans Unicode', 'Segoe UI', 'Noto Sans', 'DejaVu Sans', sans-serif; letter-spacing: .01em; }
+.k-laut.ipa { font-weight: 400 !important; } .lang .k-laut.ipa { font-size: 3.1em; } .kurz .k-laut.ipa { font-size: 2.7em; } .schwa .k-laut.ipa { font-size: 2.2em; }
+.k-karte.rvok { background: var(--k-end-bg); border-color: transparent; } .k-karte.rkon { background: var(--k-prae-bg); border-color: transparent; }
+.rvok .k-laut { color: var(--k-end); font-size: 2.6em; } .rkon .k-laut { color: var(--k-prae); font-size: 2.6em; }
+.eV { color: var(--k-end); font-weight: 700; border-bottom: 3px dotted currentColor; } .eR { color: var(--k-prae); font-weight: 700; border-bottom: 3px solid currentColor; }
+.iL { color: var(--k-lang); } .iK { color: var(--k-kurz); } .iS { color: var(--k-leise); } .iV { color: var(--k-end); } .iR { color: var(--k-prae); }
+.k-ipa { font-size: 1.5em; font-weight: 400; color: var(--k-text); }
+.k-opt .ipa { font-weight: 400; margin-left: 4px; } .k-opt.o-V { color: var(--k-end) !important; font-weight: 700; } .k-opt.o-R { color: var(--k-prae) !important; font-weight: 700; }
+.k-hinweis { min-height: 2.4em; }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -563,21 +572,37 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="section active" id="sec-0">
   <div class="k-block">
     <h2>Ein Buchstabe, drei Klänge</h2>
-    <p class="k-lead">Das E klingt im Deutschen auf drei Arten. Tippe auf ein Wort und höre genau hin.</p>
+    <p class="k-lead">Das E klingt im Deutschen auf drei Arten. In eckigen Klammern steht das Lautzeichen, so wie im Wörterbuch. Tippe auf ein Wort und höre genau hin.</p>
     <div class="k-drei">
-      <div class="k-karte lang"><div class="k-laut">eee</div><div class="k-name">Das lange E</div><p class="k-info">Der Mund lächelt, der Ton dauert.</p><div class="k-worte" data-worte="l[L]sen|g[L]ben|s[L]hen|r[L]den"></div></div>
-      <div class="k-karte kurz"><div class="k-laut">e</div><div class="k-name">Das kurze E</div><p class="k-info">Der Mund ist offener, der Ton ist schnell vorbei.</p><div class="k-worte" data-worte="B[K]tt|[K]ssen|h[K]lfen|st[K]llen"></div></div>
-      <div class="k-karte schwa"><div class="k-laut">e</div><div class="k-name">Das leise E (Schwa)</div><p class="k-info">Der Mund ist ganz entspannt. Dieses E ist immer unbetont.</p><div class="k-worte" data-worte="g[S]sagt|g[S]macht|b[S]kommen|Frag[S]"></div></div>
+      <div class="k-karte lang"><div class="k-laut ipa">[eː]</div><div class="k-name">Das lange E</div><p class="k-info">Der Mund lächelt, der Ton dauert. Die zwei Punkte <span class="ipa">ː</span> bedeuten: lang.</p><div class="k-worte" data-worte="l[L]sen|g[L]ben|s[L]hen|r[L]den"></div></div>
+      <div class="k-karte kurz"><div class="k-laut ipa">[ɛ]</div><div class="k-name">Das kurze E</div><p class="k-info">Der Mund ist offener, der Ton ist schnell vorbei.</p><div class="k-worte" data-worte="B[K]tt|[K]ssen|h[K]lfen|st[K]llen"></div></div>
+      <div class="k-karte schwa"><div class="k-laut ipa">[ə]</div><div class="k-name">Das leise E (Schwa)</div><p class="k-info">Der Mund ist ganz entspannt. Dieses E ist immer unbetont. Sein Zeichen ist ein umgedrehtes e.</p><div class="k-worte" data-worte="g[S]sagt|g[S]macht|b[S]kommen|Frag[S]"></div></div>
     </div>
   </div>
 
   <div class="k-block">
-    <div class="k-satz">Das <span class="leise">ge-</span> ist immer leise. Betont ist die Silbe daneben: <span class="leise">ge</span><span class="kraft">le</span><span class="leise">sen</span>, <span class="kraft">an</span><span class="leise">gerufen</span>.</div>
+    <div class="k-satz">Das <span class="leise">ge-</span> <span class="leise ipa">[ɡə]</span> ist immer leise. Betont ist die Silbe daneben: <span class="leise">ge</span><span class="kraft">le</span><span class="leise">sen</span>, <span class="kraft">an</span><span class="leise">gerufen</span>.</div>
   </div>
 
   <div class="k-block" id="ueb-0">
     <h2>Welches E hörst du?</h2>
     <p class="k-lead">Höre das Wort. Bestimme dann jedes E der Reihe nach.</p>
+    <div class="k-buehne"><div class="k-app"></div></div>
+  </div>
+
+  <div class="k-block">
+    <h2>Das R, das fast wie ein A klingt</h2>
+    <p class="k-lead">Auch das R hat zwei Klänge. In den leisen Präfixen <em>ver-, er-</em> und <em>zer-</em> hörst du am Ende fast ein kurzes A.</p>
+    <div class="k-zwei">
+      <div class="k-karte rvok"><div class="k-laut ipa">[ɐ]</div><div class="k-name">Das R nach einem Vokal</div><p class="k-info">Der Mund öffnet sich leicht, das R wird selbst zum Vokal. Sein Zeichen ist ein umgedrehtes a.</p><div class="k-worte" data-worte="ve[V]stehen|e[V]klären|ze[V]stören|e[V]zählen|h&ouml;[V]t"></div></div>
+      <div class="k-karte rkon"><div class="k-laut ipa">[ʁ]</div><div class="k-name">Das R vor einem Vokal</div><p class="k-info">Das R kommt hinten aus dem Hals. Sein Zeichen ist ein umgedrehtes großes R.</p><div class="k-worte" data-worte="[R]ufen|f[R]agen|b[R]ingen|fah[R]en|sp[R]echen"></div></div>
+    </div>
+    <div class="k-satz" style="margin-top:24px">In <em>verlieren</em> hörst du beide: ve<span class="eV">r</span>lie<span class="eR">r</span>en <span class="ipa">[f<span class="iK">ɛ</span><span class="iV">ɐ</span>ˈliː<span class="iR">ʁ</span><span class="iS">ə</span>n]</span>. Der kleine Strich <span class="ipa">ˈ</span> steht immer vor der betonten Silbe.</div>
+  </div>
+
+  <div class="k-block" id="ueb-6">
+    <h2>Welches R hörst du?</h2>
+    <p class="k-lead">Höre das Wort. Bestimme dann jedes R der Reihe nach.</p>
     <div class="k-buehne"><div class="k-app"></div></div>
   </div>
 
@@ -800,7 +825,7 @@ function resetTimer(i) { var g = document.getElementById('fertig-' + i); if (g) 
 
 // ===== DREI E =====
 function malE(muster) {
-  return muster.replace(/\[([LKS])\]/g, function (_, k) { return '<span class="e' + k + '">' + 'e' + '</span>'; });
+  return muster.replace(/\[([LKSVR])\]/g, function (_, k) { return '<span class="e' + k + '">' + (/[VR]/.test(k) ? 'r' : 'e') + '</span>'; });
 }
 document.querySelectorAll('[data-worte]').forEach(function (box) {
   box.dataset.worte.split('|').forEach(function (w) { var h = malE(w); box.appendChild(knopf('k-hoer', h, function (b) { sprich(klar(h), b); })); });
@@ -852,32 +877,45 @@ function tonKnoepfe(wort) {
 
 // ===== ÜBUNG 0: WELCHES E? =====
 var E_DATEN = ['g[S]l[L]s[S]n', 'g[S]g[K]ss[S]n', 'g[S]g[L]b[S]n', 'g[S]s[L]h[S]n', 'g[S]w[L]s[S]n', 'g[S]l[L]g[S]n', 'g[S]r[L]d[S]t', 'g[S]s[K]ss[S]n', 'g[S]st[K]llt', 'g[S]s[K]tzt', 'g[S]l[K]rnt', 'g[S]komm[S]n'];
-uebung(0, E_DATEN, function (feld, muster, u) {
-  var arten = (muster.match(/\[([LKS])\]/g) || []).map(function (x) { return x[1]; }), nr = 0, wort = klar(malE(muster));
+var RR_DATEN = ['ve[V]lo[R]en', 've[V]standen', 'e[V]klä[V]t', 'e[V]zählt', 'ze[V]stö[V]t', 'ge[R]ufen', 'gesp[R]ochen', 'gef[R]agt', 'geb[R]acht', 'gefah[R]en', 'gehö[V]t', 'gefüh[V]t', 'vo[V]gestellt'];
+// Lautschrift, bewusst vereinfacht: ohne Bögen und ohne Knacklaut
+var IPA = { gelesen: 'ɡəˈleːzən', gegessen: 'ɡəˈɡɛsən', gegeben: 'ɡəˈɡeːbən', gesehen: 'ɡəˈzeːən', gewesen: 'ɡəˈveːzən', gelegen: 'ɡəˈleːɡən', geredet: 'ɡəˈʁeːdət', gesessen: 'ɡəˈzɛsən', gestellt: 'ɡəˈʃtɛlt', gesetzt: 'ɡəˈzɛtst', gelernt: 'ɡəˈlɛʁnt', gekommen: 'ɡəˈkɔmən',
+  gesagt: 'ɡəˈzaːkt', gemacht: 'ɡəˈmaxt', verstanden: 'fɛɐˈʃtandən', 'erzählt': 'ɛɐˈtsɛːlt', bekommen: 'bəˈkɔmən', gearbeitet: 'ɡəˈaʁbaɪtət', vorgestellt: 'ˈfoːɐɡəʃtɛlt', dargestellt: 'ˈdaːɐɡəʃtɛlt', ausgesehen: 'ˈaʊsɡəzeːən', angefangen: 'ˈanɡəfaŋən', angerufen: 'ˈanɡəʁuːfən', passiert: 'paˈsiːɐt',
+  verloren: 'fɛɐˈloːʁən', 'erklärt': 'ɛɐˈklɛːɐt', 'zerstört': 'tsɛɐˈʃtøːɐt', gerufen: 'ɡəˈʁuːfən', gesprochen: 'ɡəˈʃpʁɔxən', gefragt: 'ɡəˈfʁaːkt', gebracht: 'ɡəˈbʁaxt', gefahren: 'ɡəˈfaːʁən', 'gehört': 'ɡəˈhøːɐt', 'geführt': 'ɡəˈfyːɐt' };
+function ipa(wort) {
+  return IPA[wort] ? '<span class="ipa k-ipa">[' + IPA[wort].replace(/eː|ɛ(?!ː)|ə|ɐ|ʁ/g, function (x) { return '<span class="i' + ({ 'eː': 'L', 'ɛ': 'K', 'ə': 'S', 'ɐ': 'V', 'ʁ': 'R' })[x] + '">' + x + '</span>'; }) + ']</span>' : '';
+}
+// art: { arten: [[Kürzel, Name, Zeichen] …], buchstabe }
+function lautUebung(nummer, daten, art) {
+uebung(nummer, daten, function (feld, muster, u) {
+  var arten = (muster.match(/\[([LKSVR])\]/g) || []).map(function (x) { return x[1]; }), nr = 0, wort = klar(malE(muster));
   var anzeige = el('div', 'k-wort'), frage = el('p', 'k-frage'), opts = el('div', 'k-opts'), hin = el('div', 'k-hinweis'), fuss = tonKnoepfe(wort);
   hin.setAttribute('aria-live', 'polite');
-  function mal() { var n = -1; anzeige.innerHTML = muster.replace(/\[([LKS])\]/g, function (_, k) { n++; return '<span class="' + (n < nr ? 'e' + k : n === nr ? 'eJetzt' : 'eOffen') + '">e</span>'; }); }
-  var NAME = { L: 'lang', K: 'kurz', S: 'leise' };
-  ['L', 'K', 'S'].forEach(function (k) {
-    var b = knopf('k-opt o-' + k, NAME[k], function () {
+  function mal() { var n = -1; anzeige.innerHTML = muster.replace(/\[([LKSVR])\]/g, function (_, k) { n++; return '<span class="' + (n < nr ? 'e' + k : n === nr ? 'eJetzt' : 'eOffen') + '">' + art.buchstabe.toLowerCase() + '</span>'; }); }
+  var NAME = {}; art.arten.forEach(function (a) { NAME[a[0]] = a[1] + ' <span class="ipa">[' + a[2] + ']</span>'; });
+  art.arten.forEach(function (a) {
+    var k = a[0], b = knopf('k-opt o-' + k, NAME[k], function () {
       if (nr >= arten.length || opts.dataset.zu) return;
       u.start();
       var r = arten[nr];
       if (k !== r) { u.unsicher(); sprich(wort, null, true); }
-      hin.textContent = 'Dieses E ist ' + NAME[r] + '.';
+      hin.innerHTML = 'Dieses ' + art.buchstabe + ': ' + NAME[r];
       var rb = opts.querySelector('.o-' + r); rb.classList.add('richtig'); opts.dataset.zu = '1';
       nr++; mal();
       setTimeout(function () {
         rb.classList.remove('richtig'); delete opts.dataset.zu;
-        if (nr >= arten.length) { opts.style.display = 'none'; frage.textContent = 'Sprich das Wort jetzt laut.'; hin.textContent = ''; if (k === r) sprich(wort); u.ende(fuss); }
+        if (nr >= arten.length) { opts.style.display = 'none'; frage.textContent = 'Sprich das Wort jetzt laut.'; hin.innerHTML = ipa(wort); if (k === r) sprich(wort); u.ende(fuss); }
       }, k === r ? 450 : 1100);
     });
     opts.appendChild(b);
   });
-  frage.textContent = 'Wie klingt das markierte E?';
+  frage.textContent = 'Wie klingt das markierte ' + art.buchstabe + '?';
   mal();
   [anzeige, frage, opts, hin, fuss].forEach(function (x) { feld.appendChild(x); });
 });
+}
+lautUebung(0, E_DATEN, { buchstabe: 'E', arten: [['L', 'lang', 'eː'], ['K', 'kurz', 'ɛ'], ['S', 'leise', 'ə']] });
+lautUebung(6, RR_DATEN, { buchstabe: 'R', arten: [['V', 'fast wie A', 'ɐ'], ['R', 'aus dem Hals', 'ʁ']] });
 
 // ===== ÜBUNG 1: RHYTHMUS (* = betonte Silbe) =====
 var R_DATEN = ['ge *sagt', 'ge *macht', 'ge *le sen', 'ge *kom men', 'ver *stan den', 'er *zählt', 'be *kom men', 'ge *ar bei tet', '*vor ge stellt', '*dar ge stellt', '*aus ge se hen', '*an ge fan gen', '*an ge ru fen', 'pas *siert'];
@@ -895,7 +933,7 @@ uebung(1, R_DATEN, function (feld, s, u) {
       if (t !== r) u.unsicher();
       Array.prototype.forEach.call(opts.children, function (c) { if (c.dataset.t !== r) c.style.display = 'none'; else c.classList.add('richtig'); });
       anzeige.innerHTML = silben(s);
-      frage.textContent = 'So klingt es. Sprich laut mit.';
+      frage.textContent = 'So klingt es. Sprich laut mit.'; hin.innerHTML = ipa(wort);
       sprich(wort, null, t !== r);
       u.ende(fuss);
     });
@@ -953,7 +991,7 @@ function bauWort(s) { return s.split(' ').map(function (x) { return x.replace(/^
 [
   ['<u>ma</u>chen', 'machen', 'g:ge *w:mach e:t', 'Der Stamm ist betont', 'Das leise <em>ge-</em> steht ganz vorn.'],
   ['<u>an</u>rufen', 'anrufen', '*p:an g:ge w:ruf e:en', 'Das Präfix ist betont', 'Das leise <em>ge-</em> steht in der Mitte.'],
-  ['ver<u>ste</u>hen', 'verstehen', 'p:ver *w:stand e:en', 'Das Präfix ist leise, der Stamm ist betont', 'Das Präfix steht ganz vorn. So auch: <em>be-, er-, ent-, emp-, ge-, zer-</em>.'],
+  ['ver<u>ste</u>hen', 'verstehen', 'p:ver *w:stand e:en', 'Das Präfix ist leise, der Stamm ist betont', 'Das Präfix steht ganz vorn. So auch: <em>be-, ge-</em> mit <span class="ipa">[ə]</span>, <em>er-, zer-</em> mit <span class="ipa">[ɐ]</span>, <em>ent-, emp-</em>.'],
   ['pas<u>sie</u>ren', 'passieren', '*w:passier e:t', 'Das <em>-ie-</em> ist betont', 'Der Stamm steht ganz vorn, am Ende steht <em>-t</em>.']
 ].forEach(function (k) {
   var c = el('div', 'k-karte', '<div class="k-name">' + k[3] + '</div><div class="k-inf">' + k[0] + '</div>' + bau(k[2]) + '<p class="k-info">' + k[4] + '</p>');
