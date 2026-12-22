@@ -572,7 +572,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="section active" id="sec-0">
   <div class="k-block">
     <h2>Ein Buchstabe, drei Klänge</h2>
-    <p class="k-lead">Das E klingt im Deutschen auf drei Arten. In eckigen Klammern steht das Lautzeichen, so wie im Wörterbuch. Tippe auf ein Wort und höre genau hin.</p>
+    <p class="k-lead">Das E klingt im Deutschen auf drei Arten. In eckigen Klammern steht das Lautzeichen. Tippe auf ein Wort und höre genau hin.</p>
     <div class="k-drei">
       <div class="k-karte lang"><div class="k-laut ipa">[eː]</div><div class="k-name">Das lange, gespannte E</div><p class="k-info">Der Mund lächelt, der Ton dauert. Die zwei Punkte <span class="ipa">ː</span> bedeuten: lang.</p><div class="k-worte" data-worte="l[L]sen|g[L]ben|s[L]hen|r[L]den"></div></div>
       <div class="k-karte kurz"><div class="k-laut ipa">[ɛ]</div><div class="k-name">Das kurze, ungespannte E</div><p class="k-info">Der Mund ist offener, der Ton ist schnell vorbei.</p><div class="k-worte" data-worte="B[K]tt|[K]ssen|h[K]lfen|st[K]llen"></div></div>
@@ -592,12 +592,12 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 
   <div class="k-block">
     <h2>Das R, das fast wie ein A klingt</h2>
-    <p class="k-lead">Auch das R hat zwei Klänge. In den unbetonten Präfixen <em>ver-, er-</em> und <em>zer-</em> hörst du am Ende fast ein kurzes A.</p>
+    <p class="k-lead">Auch das R hat zwei Klänge. In den unbetonten Präfixen <em>ver-, er-</em> und <em>zer-</em> werden <em>e</em> und <em>r</em> zu einem einzigen Laut. Er klingt fast wie ein kurzes A: <em>ver-</em> <span class="ipa">[fɐ]</span>, <em>er-</em> <span class="ipa">[ɐ]</span>, <em>zer-</em> <span class="ipa">[tsɐ]</span>.</p>
     <div class="k-zwei">
-      <div class="k-karte rvok"><div class="k-laut ipa">[ɐ]</div><div class="k-name">Das R nach einem Vokal</div><p class="k-info">Der Mund öffnet sich leicht, das R wird selbst zum Vokal. Sein Zeichen ist ein umgedrehtes a.</p><div class="k-worte" data-worte="ve[V]stehen|e[V]klären|ze[V]stören|e[V]zählen|h&ouml;[V]t"></div></div>
+      <div class="k-karte rvok"><div class="k-laut ipa">[ɐ]</div><div class="k-name">Das R nach einem Vokal</div><p class="k-info">Der Mund öffnet sich leicht, das R wird selbst zum Vokal. Sein Zeichen ist ein umgedrehtes a.</p><div class="k-worte" data-worte="v[P]kaufen|v[P]stehen|[P]klären|z[P]stören|[P]zählen|h&ouml;[V]t"></div></div>
       <div class="k-karte rkon"><div class="k-laut ipa">[ʁ]</div><div class="k-name">Das R vor einem Vokal</div><p class="k-info">Das R kommt hinten aus dem Hals. Sein Zeichen ist ein umgedrehtes großes R.</p><div class="k-worte" data-worte="[R]ufen|f[R]agen|b[R]ingen|fah[R]en|sp[R]echen"></div></div>
     </div>
-    <div class="k-satz" style="margin-top:24px">In <em>verlieren</em> hörst du beide: ve<span class="eV">r</span>lie<span class="eR">r</span>en <span class="ipa">[f<span class="iK">ɛ</span><span class="iV">ɐ</span>ˈliː<span class="iR">ʁ</span><span class="iS">ə</span>n]</span>. Der kleine Strich <span class="ipa">ˈ</span> steht immer vor der betonten Silbe.</div>
+    <div class="k-satz" style="margin-top:24px">In <em>verlieren</em> hörst du beide: v<span class="eV">er</span>lie<span class="eR">r</span>en <span class="ipa">[f<span class="iV">ɐ</span>ˈliː<span class="iR">ʁ</span><span class="iS">ə</span>n]</span>. Der kleine Strich <span class="ipa">ˈ</span> steht immer vor der betonten Silbe.</div>
   </div>
 
   <div class="k-block" id="ueb-6">
@@ -825,7 +825,7 @@ function resetTimer(i) { var g = document.getElementById('fertig-' + i); if (g) 
 
 // ===== DREI E =====
 function malE(muster) {
-  return muster.replace(/\[([LKSVR])\]/g, function (_, k) { return '<span class="e' + k + '">' + (/[VR]/.test(k) ? 'r' : 'e') + '</span>'; });
+  return muster.replace(/\[([LKSVRP])\]/g, function (_, k) { return '<span class="e' + (k === 'P' ? 'V' : k) + '">' + (k === 'P' ? 'er' : /[VR]/.test(k) ? 'r' : 'e') + '</span>'; });
 }
 document.querySelectorAll('[data-worte]').forEach(function (box) {
   box.dataset.worte.split('|').forEach(function (w) { var h = malE(w); box.appendChild(knopf('k-hoer', h, function (b) { sprich(klar(h), b); })); });
@@ -877,21 +877,21 @@ function tonKnoepfe(wort) {
 
 // ===== ÜBUNG 0: WELCHES E? =====
 var E_DATEN = ['g[S]l[L]s[S]n', 'g[S]g[K]ss[S]n', 'g[S]g[L]b[S]n', 'g[S]s[L]h[S]n', 'g[S]w[L]s[S]n', 'g[S]l[L]g[S]n', 'g[S]r[L]d[S]t', 'g[S]s[K]ss[S]n', 'g[S]st[K]llt', 'g[S]s[K]tzt', 'g[S]l[K]rnt', 'g[S]komm[S]n'];
-var RR_DATEN = ['ve[V]lo[R]en', 've[V]standen', 'e[V]klä[V]t', 'e[V]zählt', 'ze[V]stö[V]t', 'ge[R]ufen', 'gesp[R]ochen', 'gef[R]agt', 'geb[R]acht', 'gefah[R]en', 'gehö[V]t', 'gefüh[V]t', 'vo[V]gestellt'];
+var RR_DATEN = ['v[P]lo[R]en', 'v[P]standen', '[P]klä[V]t', '[P]zählt', 'z[P]stö[V]t', 'ge[R]ufen', 'gesp[R]ochen', 'gef[R]agt', 'geb[R]acht', 'gefah[R]en', 'gehö[V]t', 'gefüh[V]t', 'vo[V]gestellt'];
 // Lautschrift, bewusst vereinfacht: ohne Bögen und ohne Knacklaut
 var IPA = { gelesen: 'ɡəˈleːzən', gegessen: 'ɡəˈɡɛsən', gegeben: 'ɡəˈɡeːbən', gesehen: 'ɡəˈzeːən', gewesen: 'ɡəˈveːzən', gelegen: 'ɡəˈleːɡən', geredet: 'ɡəˈʁeːdət', gesessen: 'ɡəˈzɛsən', gestellt: 'ɡəˈʃtɛlt', gesetzt: 'ɡəˈzɛtst', gelernt: 'ɡəˈlɛʁnt', gekommen: 'ɡəˈkɔmən',
-  gesagt: 'ɡəˈzaːkt', gemacht: 'ɡəˈmaxt', verstanden: 'fɛɐˈʃtandən', 'erzählt': 'ɛɐˈtsɛːlt', bekommen: 'bəˈkɔmən', gearbeitet: 'ɡəˈaʁbaɪtət', vorgestellt: 'ˈfoːɐɡəʃtɛlt', dargestellt: 'ˈdaːɐɡəʃtɛlt', ausgesehen: 'ˈaʊsɡəzeːən', angefangen: 'ˈanɡəfaŋən', angerufen: 'ˈanɡəʁuːfən', passiert: 'paˈsiːɐt',
-  verloren: 'fɛɐˈloːʁən', 'erklärt': 'ɛɐˈklɛːɐt', 'zerstört': 'tsɛɐˈʃtøːɐt', gerufen: 'ɡəˈʁuːfən', gesprochen: 'ɡəˈʃpʁɔxən', gefragt: 'ɡəˈfʁaːkt', gebracht: 'ɡəˈbʁaxt', gefahren: 'ɡəˈfaːʁən', 'gehört': 'ɡəˈhøːɐt', 'geführt': 'ɡəˈfyːɐt' };
+  gesagt: 'ɡəˈzaːkt', gemacht: 'ɡəˈmaxt', verstanden: 'fɐˈʃtandən', 'erzählt': 'ɐˈtsɛːlt', bekommen: 'bəˈkɔmən', gearbeitet: 'ɡəˈaʁbaɪtət', vorgestellt: 'ˈfoːɐɡəʃtɛlt', dargestellt: 'ˈdaːɐɡəʃtɛlt', ausgesehen: 'ˈaʊsɡəzeːən', angefangen: 'ˈanɡəfaŋən', angerufen: 'ˈanɡəʁuːfən', passiert: 'paˈsiːɐt',
+  verloren: 'fɐˈloːʁən', 'erklärt': 'ɐˈklɛːɐt', 'zerstört': 'tsɐˈʃtøːɐt', gerufen: 'ɡəˈʁuːfən', gesprochen: 'ɡəˈʃpʁɔxən', gefragt: 'ɡəˈfʁaːkt', gebracht: 'ɡəˈbʁaxt', gefahren: 'ɡəˈfaːʁən', 'gehört': 'ɡəˈhøːɐt', 'geführt': 'ɡəˈfyːɐt' };
 function ipa(wort) {
   return IPA[wort] ? '<span class="ipa k-ipa">[' + IPA[wort].replace(/eː|ɛ(?!ː)|ə|ɐ|ʁ/g, function (x) { return '<span class="i' + ({ 'eː': 'L', 'ɛ': 'K', 'ə': 'S', 'ɐ': 'V', 'ʁ': 'R' })[x] + '">' + x + '</span>'; }) + ']</span>' : '';
 }
 // art: { arten: [[Kürzel, Name, Zeichen] …], buchstabe }
 function lautUebung(nummer, daten, art) {
 uebung(nummer, daten, function (feld, muster, u) {
-  var arten = (muster.match(/\[([LKSVR])\]/g) || []).map(function (x) { return x[1]; }), nr = 0, wort = klar(malE(muster));
+  var arten = (muster.match(/\[([LKSVRP])\]/g) || []).map(function (x) { return x[1] === 'P' ? 'V' : x[1]; }), nr = 0, wort = klar(malE(muster));
   var anzeige = el('div', 'k-wort'), frage = el('p', 'k-frage'), opts = el('div', 'k-opts'), hin = el('div', 'k-hinweis'), fuss = tonKnoepfe(wort);
   hin.setAttribute('aria-live', 'polite');
-  function mal() { var n = -1; anzeige.innerHTML = muster.replace(/\[([LKSVR])\]/g, function (_, k) { n++; return '<span class="' + (n < nr ? 'e' + k : n === nr ? 'eJetzt' : 'eOffen') + '">' + art.buchstabe.toLowerCase() + '</span>'; }); }
+  function mal() { var n = -1; anzeige.innerHTML = muster.replace(/\[([LKSVRP])\]/g, function (_, k) { n++; var er = k === 'P'; if (er) k = 'V'; return '<span class="' + (n < nr ? 'e' + k : n === nr ? 'eJetzt' : 'eOffen') + '">' + (er ? 'er' : art.buchstabe.toLowerCase()) + '</span>'; }); }
   var NAME = {}; art.arten.forEach(function (a) { NAME[a[0]] = a[1] + ' <span class="ipa">[' + a[2] + ']</span>'; });
   art.arten.forEach(function (a) {
     var k = a[0], b = knopf('k-opt o-' + k, NAME[k], function () {
