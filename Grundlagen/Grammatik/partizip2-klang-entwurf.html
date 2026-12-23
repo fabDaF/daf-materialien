@@ -527,6 +527,14 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .k-hinweis { min-height: 2.4em; }
 .g-titel { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3em; margin: 22px 0 6px; color: var(--k-stamm); }
 #gWahl { scroll-margin-top: 16px; } #gWahl .k-hoer { min-width: 48px; font-variant-numeric: tabular-nums; } #gWahl .g-fertig:not([aria-pressed="true"]) { background: var(--bg-e8f8f0); border-color: var(--bd-27ae60); color: var(--tx-27ae60) !important; }
+.drei i { font-style: normal; color: var(--k-leise); } .drei b { color: var(--k-stamm); } .drei .pt, .v-pt { color: var(--k-lang); font-weight: 700; }
+.k-fam button .pt { color: var(--k-lang); } .k-karte .drei { font-size: 1.08em; } .t-satz { min-height: 3.4em; line-height: 1.7; }
+.v-zeile { grid-template-columns: 34px minmax(0,1.15fr) minmax(0,.95fr) minmax(0,1.35fr) minmax(0,1.6fr) auto; gap: 12px; } .v-pt { font-size: 1.05em; }
+.v-kopfzeile { font-size: .84em; color: var(--k-leise); font-weight: 600; padding: 6px 4px; }
+.k-fam { columns: 2 340px; } .k-fam .drei { display: grid; grid-template-columns: 1fr .85fr 1.15fr; gap: 10px; } .k-fam .drei i { display: none; }
+.k-fam button + button { border-top: 1px solid var(--k-linie); border-radius: 0; } .k-fam button { padding: 8px 4px; }
+.k-hw .drei { font-size: .86em; white-space: nowrap; }
+@media (max-width: 700px) { .v-kopfzeile { display: none; } .v-zeile { grid-template-columns: minmax(0,1fr) auto; } .v-zeile > div:nth-child(3), .v-zeile > div:nth-child(4) { grid-column: 1 / -1; } .v-pt::before { content: "Präteritum: "; font-weight: 400; font-size: .84em; color: var(--k-leise); } }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -659,7 +667,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="section" id="sec-2">
   <div class="k-block">
     <h2>Die 100 häufigsten Verben</h2>
-    <p class="k-lead">Der Punkt zeigt die Betonung. <span class="aux-s">Ist</span>, <span class="aux-s">bin</span> und <span class="aux-s">sind</span> sind farbig: Diese Verben bilden das Perfekt mit <em>sein</em>.</p>
+    <p class="k-lead">Lerne immer alle drei Formen zusammen: <em>gehen – ging – gegangen</em>. Der Punkt zeigt die Betonung. <span class="aux-s">Ist</span>, <span class="aux-s">bin</span> und <span class="aux-s">sind</span> sind farbig: Diese Verben bilden das Perfekt mit <em>sein</em>.</p>
     <div class="v-kopf" id="vFilter"></div>
     <p class="v-zahl" id="vZahl" aria-live="polite"></p>
     <div class="v-liste" id="vListe"></div>
@@ -669,17 +677,17 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 
 <div class="section" id="sec-3">
   <div class="k-block">
-    <h2>Das Ende: <em>-t</em> oder <em>-en</em>?</h2>
-    <p class="k-lead">Die Betonung hat dir gezeigt, wo das <em>ge-</em> steht. Jetzt geht es um das Ende.</p>
+    <h2>Drei Formen, drei Gruppen</h2>
+    <p class="k-lead">Die Betonung hat dir gezeigt, wo das <em>ge-</em> steht. Das Ende des Partizips passt zum Präteritum: Endet das Präteritum auf <em>-te</em>, endet das Partizip auf <em>-t</em>.</p>
     <div class="k-hw">
-      <div class="k-karte"><h3>Schwache Verben</h3><p>Der Stamm bleibt gleich, am Ende steht <b>-t</b>.</p><div data-bau="lernen"></div></div>
-      <div class="k-karte"><h3>Starke Verben</h3><p>Am Ende steht <b>-en</b>. Oft bekommt der Stamm einen neuen Vokal.</p><div data-bau="sprechen"></div></div>
-      <div class="k-karte"><h3>Gemischte Verben</h3><p>Neuer Vokal und trotzdem <b>-t</b>.</p><div data-bau="denken"></div></div>
+      <div class="k-karte"><h3>Schwache Verben</h3><p>Der Vokal bleibt gleich. Präteritum mit <b>-te</b>, Partizip mit <b>-t</b>.</p><div data-bau="lernen"></div></div>
+      <div class="k-karte"><h3>Starke Verben</h3><p>Der Vokal ändert sich, immer im Präteritum und oft auch im Partizip. Das Partizip endet auf <b>-en</b>.</p><div data-bau="sprechen"></div></div>
+      <div class="k-karte"><h3>Gemischte Verben</h3><p>Neuer Vokal in beiden Formen, dazu <b>-te</b> und <b>-t</b>.</p><div data-bau="denken"></div></div>
     </div>
   </div>
   <div class="k-block">
     <h2>Starke und gemischte Verben nach Klang lernen</h2>
-    <p class="k-lead">Lerne diese Verben in kleinen Familien. Höre jedes Paar und sprich es laut im Rhythmus nach.</p>
+    <p class="k-lead">Lerne diese Verben in kleinen Familien mit demselben Klang. Höre die drei Formen und sprich sie laut im Rhythmus nach.</p>
     <div class="k-fam" id="familien"></div>
   </div>
   <div class="k-block" id="ueb-4">
@@ -1204,7 +1212,12 @@ reagieren|*w:reagier e:t|sw|h|to react|Sie hat schnell und besonnen reagiert.`.t
   var x = z.split('|');
   return { rang: i + 1, inf: x[0], bau: x[1], typ: x[2], aux: x[3], en: x[4], satz: x[5], p2: bauWort(x[1]), zusatz: i >= 100 };
 });
+// Präteritum (er/sie/es), gleiche Reihenfolge wie VERBEN
+var PRAET = 'war|hatte|wurde|konnte|sagte|musste|gab|wollte|machte|sollte|kam|ging|wusste|sah|ließ|stand|lebte|fand|lag|blieb|tat|hieß|dachte|stellte|zeigte|nahm|durfte|hörte|fragte|glaubte|hielt|galt|folgte|führte|sprach|brachte|mochte|brauchte|schrieb|nannte|zog|spielte|bekam|verstand|meinte|fuhr|kannte|setzte|saß|arbeitete|erklärte|bestand|versuchte|begann|lief|entsprach|traf|erzählte|entstand|trug|schien|sah aus|schaffte|erhielt|lernte|suchte|handelte|las|erreichte|verging|verlor|bildete|stieg|aß|fiel|half|schloss|legte|erkannte|stellte vor|wartete|trat|redete|gewann|entwickelte|passierte|verglich|erwartete|fühlte|erinnerte|bedeutete|stellte dar|wirkte|bezeichnete|erschien|betraf|entschied|ergab|bestimmte|fehlte|fing an|kam an|rief an|hörte auf|nahm auf|stand auf|ging aus|lud ein|schlief ein|funktionierte|interessierte|reagierte'.split('|');
+VERBEN.forEach(function (v, i) { v.pt = PRAET[i]; });
 var V = {}; VERBEN.forEach(function (v) { V[v.inf] = v; });
+function dreiTon(v) { return v.inf + ', ' + v.pt + ', ' + v.p2; }
+function dreiHtml(v) { return '<span class="drei"><span>' + v.inf + '</span> <i>–</i> <b class="pt">' + v.pt + '</b> <i>–</i> <b>' + v.p2 + '</b></span>'; }
 var AUX_RE = /(^|\s)(ist|bin|sind|hat|habe|haben)(?=\s)/i;
 function satzHtml(v) { return v.satz.replace(AUX_RE, '$1<span class="aux-' + v.aux + '">$2</span>'); }
 function endung(v) { return v.typ === 'st' ? 'en' : 't'; }
@@ -1226,13 +1239,13 @@ function zieh(a, n) { return mische(a).slice(0, n); }
   var suche = el('input', 'v-suche'); suche.type = 'search'; suche.placeholder = 'Verb suchen'; suche.setAttribute('aria-label', 'Verb suchen');
   function zeig() {
     var q = suche.value.trim().toLowerCase();
-    var L = VERBEN.filter(function (v) { return q ? (v.inf.indexOf(q) === 0 || v.p2.indexOf(q) === 0) : F[akt][1](v); });
+    var L = VERBEN.filter(function (v) { return q ? (v.inf.indexOf(q) === 0 || v.pt.indexOf(q) === 0 || v.p2.indexOf(q) === 0) : F[akt][1](v); });
     Array.prototype.forEach.call(kopf.querySelectorAll('.k-hoer'), function (b, i) { b.setAttribute('aria-pressed', !q && i === akt); });
     document.getElementById('vZahl').textContent = L.length === 1 ? '1 Verb' : L.length + ' Verben';
-    liste.innerHTML = '';
+    liste.innerHTML = '<div class="v-zeile v-kopfzeile"><div></div><div>Infinitiv</div><div>Präteritum</div><div>Partizip II</div><div>Beispiel im Perfekt</div><div></div></div>';
     L.forEach(function (v) {
-      var z = el('div', 'v-zeile', '<div class="v-rang">' + (v.zusatz ? '+' : v.rang) + '</div><div class="v-inf">' + v.inf + '<small>' + v.en + '</small></div><div>' + bau(v.bau) + '</div><div class="v-satz">' + satzHtml(v) + '</div>');
-      var b = knopf('k-hoer', '🔊', function (b) { sprich(v.inf + ', ' + v.p2 + '. ' + v.satz, b); }); b.setAttribute('aria-label', v.inf + ' anhören');
+      var z = el('div', 'v-zeile', '<div class="v-rang">' + (v.zusatz ? '+' : v.rang) + '</div><div class="v-inf">' + v.inf + '<small>' + v.en + '</small></div><div class="v-pt">' + v.pt + '</div><div>' + bau(v.bau) + '</div><div class="v-satz">' + satzHtml(v) + '</div>');
+      var b = knopf('k-hoer', '🔊', function (b) { sprich(dreiTon(v) + '. ' + v.satz, b); }); b.setAttribute('aria-label', v.inf + ' anhören');
       z.appendChild(b); liste.appendChild(z);
     });
   }
@@ -1242,26 +1255,28 @@ function zieh(a, n) { return mische(a).slice(0, n); }
 
 // ===== TAB BILDEN =====
 document.querySelectorAll('[data-bau]').forEach(function (d) {
-  var v = V[d.dataset.bau]; d.innerHTML = '<div class="k-inf">' + v.inf + '</div>' + bau(v.bau);
-  var w = el('div', 'k-worte'); w.appendChild(knopf('k-hoer', '🔊 ' + v.p2, function (b) { sprich(v.inf + ', ' + v.p2, b); })); d.appendChild(w);
+  var v = V[d.dataset.bau]; d.innerHTML = dreiHtml(v) + bau(v.bau);
+  var w = el('div', 'k-worte'); w.appendChild(knopf('k-hoer', '🔊 Alle drei Formen', function (b) { sprich(dreiTon(v), b); })); d.appendChild(w);
 });
 document.querySelectorAll('[data-sein]').forEach(function (d) {
   d.dataset.sein.split(',').forEach(function (i) { d.appendChild(knopf('k-hoer', 'ist ' + V[i].p2, function (b) { sprich('ist ' + V[i].p2, b); })); });
 });
 [
-  ['ei → ie', 'bleiben,schreiben,steigen,scheinen,erscheinen,entscheiden'],
-  ['e → o', 'sprechen,entsprechen,helfen,nehmen,treffen,betreffen,gelten,werden'],
-  ['ie → o', 'ziehen,schließen,verlieren'],
-  ['i → o', 'beginnen,gewinnen'],
-  ['Der Vokal bleibt: a', 'fahren,halten,erhalten,tragen,fallen,lassen,laufen'],
-  ['Der Vokal bleibt: e', 'geben,ergeben,sehen,aussehen,lesen,essen,treten'],
-  ['Der Vokal bleibt: o, ei', 'kommen,bekommen,heißen'],
-  ['-anden und -angen', 'stehen,verstehen,bestehen,entstehen,gehen,vergehen'],
-  ['Einzeln lernen', 'sein,tun,finden,liegen,sitzen,vergleichen'],
-  ['Gemischt: neuer Vokal und -t', 'denken,bringen,kennen,erkennen,nennen,wissen,können,müssen,dürfen,mögen']
+  ['ei – ie – ie', 'bleiben,schreiben,steigen,scheinen,erscheinen,entscheiden'],
+  ['ie – o – o', 'ziehen,schließen,verlieren'],
+  ['e – a – o', 'sprechen,entsprechen,helfen,nehmen,treffen,betreffen,gelten'],
+  ['i – a – o', 'beginnen,gewinnen'],
+  ['e – a – e', 'geben,ergeben,sehen,aussehen,lesen,essen,treten'],
+  ['o – a – o', 'kommen,bekommen'],
+  ['a – ie – a', 'halten,erhalten,fallen,lassen,laufen'],
+  ['a – u – a', 'fahren,tragen'],
+  ['Die Familie von stehen', 'stehen,verstehen,bestehen,entstehen'],
+  ['Die Familie von gehen', 'gehen,vergehen'],
+  ['Einzeln lernen', 'sein,werden,tun,finden,liegen,sitzen,heißen,vergleichen'],
+  ['Gemischt: -te und -t', 'denken,bringen,kennen,erkennen,nennen,wissen,können,müssen,dürfen,mögen']
 ].forEach(function (f) {
   var k = el('div', 'k-karte', '<h3>' + f[0] + '</h3>');
-  f[1].split(',').forEach(function (i) { var v = V[i]; k.appendChild(knopf('', v.inf + ' → <b>' + v.p2 + '</b>', function (b) { sprich(v.inf + ', ' + v.p2, b); })); });
+  f[1].split(',').forEach(function (i) { var v = V[i]; k.appendChild(knopf('', dreiHtml(v), function (b) { sprich(dreiTon(v), b); })); });
   document.getElementById('familien').appendChild(k);
 });
 uebung(4, function () {
@@ -1275,7 +1290,7 @@ uebung(4, function () {
       if (opts.dataset.zu) return; opts.dataset.zu = '1'; u.start();
       if (e !== endung(v)) u.unsicher();
       opts.querySelector('[data-e="' + endung(v) + '"]').classList.add('richtig');
-      erg.innerHTML = bau(v.bau); satz.innerHTML = satzHtml(v);
+      erg.innerHTML = bau(v.bau); satz.innerHTML = dreiHtml(v) + '<br>' + satzHtml(v);
       sprich(v.inf + ', ' + v.p2);
       fuss.appendChild(knopf('btn', '🔊 ' + v.p2, function (b) { sprich(v.p2, b); })); u.ende(fuss);
     });
@@ -1337,7 +1352,7 @@ uebung(5, function () {
       if (n < t.length && !wartet) { t = t.slice(0, n); feld.classList.remove('sanft'); void feld.offsetWidth; feld.classList.add('sanft'); zeigHilfe(); }
       if (inp.value !== t) inp.value = t; alt = t;
       if (t === v.p2) {
-        fertig = true; inp.classList.add('correct'); inp.readOnly = true; hilfe.innerHTML = bau(v.bau); satz.innerHTML = satzHtml(v); sprich(v.satz);
+        fertig = true; inp.classList.add('correct'); inp.readOnly = true; hilfe.innerHTML = bau(v.bau); satz.innerHTML = dreiHtml(v) + '<br>' + satzHtml(v); sprich(v.satz);
         if (sicher) sitzt[v.inf] = 1; else { delete sitzt[v.inf]; schlange.splice(Math.min(4, schlange.length), 0, v); }
         merke(); stand(); f.innerHTML = ''; um.style.visibility = 'hidden';
         f.appendChild(knopf('btn', '🔊 Satz hören', function (b) { sprich(v.satz, b); }));
