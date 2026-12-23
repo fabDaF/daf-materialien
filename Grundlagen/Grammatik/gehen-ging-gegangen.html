@@ -537,6 +537,15 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .t-label { font-size: .86em; font-weight: 600; color: var(--k-leise); margin-bottom: 8px; }
 .t-reihe { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; } .t-reihe .t-feld { flex-direction: column; align-items: center; gap: 6px; } .t-name { font-size: .84em; color: var(--k-leise); }
 .t-reihe:has(.t-name) input { width: 12.5ch; } .t-feld input:disabled { opacity: .45; } .t-pt { color: var(--k-lang); font-weight: 700; }
+/* Rückmeldung: Rot + ✗ für die eigene falsche Wahl, Grün + ✓ für die richtige Lösung */
+.k-opt.falsch, .k-silbe.falsch, .t-feld input.falsch, .luecken-story input.blank.falsch, .sentence-builder .chip.incorrect { border-color: var(--bd-e74c3c) !important; background: var(--k-falsch) !important; }
+.k-opt.falsch, .k-silbe.falsch, .t-feld input.falsch, .luecken-story input.blank.falsch { animation: ruck .35s; }
+.k-opt.falsch::before, .k-silbe.falsch::before { content: "✗ "; color: var(--k-rot); font-weight: 700; } .k-opt.richtig::before, .k-silbe.richtig::before { content: "✓ "; color: var(--tx-27ae60); font-weight: 700; }
+.k-urteil { text-align: center; font-weight: 700; margin-top: 14px; } .t-satz .k-urteil { margin: 0 0 6px; }
+.k-urteil.gut { color: var(--tx-27ae60); } .k-urteil.schlecht, .k-hinweis.schlecht, .satzbau-feedback.incorrect { color: var(--k-rot); font-weight: 700; }
+:root { --k-rot: #b3261e; --k-falsch: #fdeaea; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --k-rot: #ff9a8f; --k-falsch: #4a2323; } } :root[data-theme="dark"] { --k-rot: #ff9a8f; --k-falsch: #4a2323; }
+@keyframes ruck { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } } @media (prefers-reduced-motion: reduce) { .falsch { animation: none !important; } }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -853,6 +862,10 @@ document.querySelectorAll('[data-worte]').forEach(function (box) {
   box.dataset.worte.split('|').forEach(function (w) { var h = malE(w); box.appendChild(knopf('k-hoer', h, function (b) { sprich(klar(h), b); })); });
 });
 
+// ===== RÜCKMELDUNG: richtig oder nicht richtig =====
+function urteil(gut, text) { return el('div', 'k-urteil ' + (gut ? 'gut' : 'schlecht'), gut ? '✓ Richtig' : '✗ ' + text); }
+function blitz(x) { x.classList.remove('falsch'); void x.offsetWidth; x.classList.add('falsch'); clearTimeout(x._blitz); x._blitz = setTimeout(function () { x.classList.remove('falsch'); }, 1000); }
+
 // ===== ÜBUNGSRAHMEN: Unsicheres kommt später noch einmal =====
 function uebung(nr, daten, zeige) {
   var i = 'u' + nr, app = document.querySelector('#ueb-' + nr + ' .k-app'), schlange, gesamt, fertig;
@@ -880,10 +893,11 @@ function uebung(nr, daten, zeige) {
     var d = schlange.shift(), sicher = true;
     zeige(feld, d, {
       start: function () { startTimer(i); },
-      unsicher: function () { sicher = false; },
+      unsicher: function (b) { sicher = false; b.classList.add('falsch'); },
       ende: function (fuss) {
         if (sicher) fertig++; else schlange.splice(Math.min(3, schlange.length), 0, d);
         balken();
+        var ur = urteil(sicher, (nr === 0 || nr === 6 ? 'Nicht alles richtig.' : 'Nicht richtig.') + ' Das Wort kommt gleich noch einmal.'); ur.setAttribute('role', 'status'); fuss.parentNode.insertBefore(ur, fuss);
         var b = knopf('btn', schlange.length ? 'Weiter' : 'Fertig', weiter); fuss.appendChild(b); b.focus({ preventScroll: true });
       }
     });
@@ -920,14 +934,14 @@ uebung(nummer, daten, function (feld, muster, u) {
       if (nr >= arten.length || opts.dataset.zu) return;
       u.start();
       var r = arten[nr];
-      if (k !== r) { u.unsicher(); sprich(wort, null, true); }
-      hin.innerHTML = 'Dieses ' + art.buchstabe + ': ' + NAME[r];
+      if (k !== r) { u.unsicher(b); sprich(wort, null, true); }
+      hin.className = 'k-hinweis' + (k === r ? '' : ' schlecht'); hin.innerHTML = (k === r ? '✓ Richtig: ' : '✗ Nicht richtig. Dieses ' + art.buchstabe + ' klingt so: ') + NAME[r];
       var rb = opts.querySelector('.o-' + r); rb.classList.add('richtig'); opts.dataset.zu = '1';
       nr++; mal();
       setTimeout(function () {
-        rb.classList.remove('richtig'); delete opts.dataset.zu;
+        rb.classList.remove('richtig'); b.classList.remove('falsch'); hin.className = 'k-hinweis'; if (k !== r) hin.innerHTML = ''; delete opts.dataset.zu;
         if (nr >= arten.length) { opts.style.display = 'none'; frage.textContent = 'Sprich das Wort jetzt laut.'; hin.innerHTML = ipa(wort); if (k === r) sprich(wort); u.ende(fuss); }
-      }, k === r ? 450 : 1100);
+      }, k === r ? 700 : 2400);
     });
     opts.appendChild(b);
   });
@@ -952,8 +966,8 @@ uebung(1, R_DATEN, function (feld, s, u) {
   mische(TAKTE.filter(function (t) { return t !== r; })).slice(0, 2).concat(r).sort().forEach(function (t) {
     var b = knopf('k-opt', punkte(t), function () {
       if (opts.dataset.zu) return; opts.dataset.zu = '1'; u.start();
-      if (t !== r) u.unsicher();
-      Array.prototype.forEach.call(opts.children, function (c) { if (c.dataset.t !== r) c.style.display = 'none'; else c.classList.add('richtig'); });
+      if (t !== r) u.unsicher(b);
+      Array.prototype.forEach.call(opts.children, function (c) { if (c.dataset.t === r) c.classList.add('richtig'); else if (c !== b) c.style.display = 'none'; });
       anzeige.innerHTML = silben(s);
       frage.textContent = 'So klingt es. Sprich laut mit.'; hin.innerHTML = ipa(wort);
       sprich(wort, null, t !== r);
@@ -1073,7 +1087,7 @@ uebung(3, K_DATEN, function (feld, d, u) {
     var st = s[0] === '*';
     var b = knopf('k-silbe', st ? s.slice(1) : s, function () {
       if (reihe.dataset.zu) return; reihe.dataset.zu = '1'; u.start();
-      if (!st) u.unsicher();
+      if (!st) u.unsicher(b);
       reihe.querySelector('[data-s="1"]').classList.add('richtig');
       erg.innerHTML = bau(d[1]);
       hin.textContent = 'Sprich: ' + inf + ', ' + p2 + '.';
@@ -1293,7 +1307,7 @@ uebung(4, function () {
   ['t', 'en'].forEach(function (e) {
     var b = knopf('k-opt o-t', '-' + e, function () {
       if (opts.dataset.zu) return; opts.dataset.zu = '1'; u.start();
-      if (e !== endung(v)) u.unsicher();
+      if (e !== endung(v)) u.unsicher(b);
       opts.querySelector('[data-e="' + endung(v) + '"]').classList.add('richtig');
       erg.innerHTML = bau(v.bau); satz.innerHTML = dreiHtml(v) + '<br>' + satzHtml(v);
       sprich(v.inf + ', ' + v.p2);
@@ -1311,7 +1325,7 @@ uebung(5, function () {
   [['h', 'haben'], ['s', 'sein']].forEach(function (o) {
     var b = knopf('k-opt o-' + o[0], o[1], function () {
       if (opts.dataset.zu) return; opts.dataset.zu = '1'; u.start();
-      if (o[0] !== v.aux) u.unsicher();
+      if (o[0] !== v.aux) u.unsicher(b);
       opts.querySelector('.o-' + v.aux).classList.add('richtig');
       satz.innerHTML = satzHtml(v); sprich(v.satz);
       fuss.appendChild(knopf('btn', '🔊 Satz hören', function (b) { sprich(v.satz, b); })); u.ende(fuss);
@@ -1363,12 +1377,13 @@ uebung(5, function () {
       while (n < t.length && t[n] === z.wort[n]) n++;
       // a, o, u, s dürfen kurz stehen, wenn ein Umlaut oder ß folgt (Tastatur mit Gedrückthalten)
       var wartet = n === t.length - 1 && ({ 'ä': 'a', 'ö': 'o', 'ü': 'u', 'ß': 's' })[z.wort[n]] === t[n];
-      if (n < t.length && !wartet) { t = t.slice(0, n); z.box.classList.remove('sanft'); void z.box.offsetWidth; z.box.classList.add('sanft'); zeigHilfe(); }
+      if (n < t.length && !wartet) { t = t.slice(0, n); blitz(z.inp); satz.innerHTML = ''; satz.appendChild(urteil(false, 'Dieser Buchstabe passt nicht. Schreibe das Wort nach.')); zeigHilfe(); }
+      else if (t) z.inp.classList.remove('falsch');
       if (z.inp.value !== t) z.inp.value = t;
       if (t !== z.wort) return;
       z.inp.classList.add('correct'); z.inp.readOnly = true; nr++;
-      if (nr < ziele.length) { hilfe.innerHTML = ''; ziele[nr].inp.disabled = false; ziele[nr].inp.focus(); return; }
-      hilfe.innerHTML = bau(v.bau); satz.innerHTML = dreiHtml(v) + '<br>' + satzHtml(v); sprich(v.satz);
+      if (nr < ziele.length) { hilfe.innerHTML = ''; satz.innerHTML = ''; ziele[nr].inp.disabled = false; ziele[nr].inp.focus(); return; }
+      hilfe.innerHTML = bau(v.bau); satz.innerHTML = dreiHtml(v) + '<br>' + satzHtml(v); satz.insertBefore(sicher ? urteil(true) : el('div', 'k-urteil', 'Das Verb kommt später noch einmal.'), satz.firstChild); sprich(v.satz);
       if (sicher) sitzt[v.inf] = 1; else { delete sitzt[v.inf]; schlange.splice(Math.min(4, schlange.length), 0, v); }
       merke(); stand(); f.innerHTML = ''; um.style.visibility = 'hidden';
       f.appendChild(knopf('btn', '🔊 Alle Formen', function (b) { sprich(dreiTon(v), b); })); f.appendChild(knopf('btn', '🔊 Satz', function (b) { sprich(v.satz, b); }));
@@ -1388,7 +1403,7 @@ uebung(5, function () {
 document.addEventListener('input', function (e) {
   var i = e.target; if (!i.matches || !i.matches('#lueckenContainer input.blank') || e.isComposing) return;
   var a = i.getAttribute('data-answer'), t = i.value, n = 0; while (n < t.length && t[n] === a[n]) n++;
-  if (n < t.length) { i.value = t.slice(0, n); i.classList.remove('sanft'); void i.offsetWidth; i.classList.add('sanft'); }
+  if (n < t.length) { i.value = t.slice(0, n); blitz(i); } else i.classList.remove('falsch');
 }, true);
 document.querySelectorAll('#lueckenContainer input.blank').forEach(function (i) { i.setAttribute('aria-label', 'Partizip von ' + i.dataset.base); i.autocomplete = 'off'; i.spellcheck = false; i.setAttribute('autocapitalize', 'off'); });
 var timerAutoStart = startTimer, timerStop = function (i) { if (i === 5 && !T[5].aus) gFertig(); schaffeTimer(i); }, stopTimer = schaffeTimer;
@@ -1960,13 +1975,13 @@ function spMicFazit(e) {
       else if (fb){ fb.className = "satzbau-feedback"; fb.textContent = ""; }
     } else {
       chip.classList.add("incorrect");
-      if (fb){ fb.className = "satzbau-feedback incorrect"; fb.textContent = "Dieses Wort kommt an eine andere Stelle."; }
+      if (fb){ fb.className = "satzbau-feedback incorrect"; fb.textContent = "✗ Nicht richtig. Dieses Wort kommt an eine andere Stelle."; }
       setTimeout(function(){
         chip.classList.remove("incorrect");
         if (!chip.dataset.fixed && chip.closest(".sb-gap")) toBank(i, chip);
         updateCaps(rowEl(i));
         if (fb && /incorrect/.test(fb.className)){ fb.className = "satzbau-feedback"; fb.textContent = ""; }
-      }, 800);
+      }, 1500);
     }
   }
   function makeChip(word, i){
