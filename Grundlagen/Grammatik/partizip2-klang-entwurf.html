@@ -535,6 +535,9 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .k-fam button + button { border-top: 1px solid var(--k-linie); border-radius: 0; } .k-fam button { padding: 8px 4px; }
 .k-hw .drei { font-size: .86em; white-space: nowrap; }
 @media (max-width: 700px) { .v-kopfzeile { display: none; } .v-zeile { grid-template-columns: minmax(0,1fr) auto; } .v-zeile > div:nth-child(3), .v-zeile > div:nth-child(4) { grid-column: 1 / -1; } .v-pt::before { content: "Präteritum: "; font-weight: 400; font-size: .84em; color: var(--k-leise); } }
+.t-label { font-size: .86em; font-weight: 600; color: var(--k-leise); margin-bottom: 8px; }
+.t-reihe { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; } .t-reihe .t-feld { flex-direction: column; align-items: center; gap: 6px; } .t-name { font-size: .84em; color: var(--k-leise); }
+.t-reihe:has(.t-name) input { width: 12.5ch; } .t-feld input:disabled { opacity: .45; } .t-pt { color: var(--k-lang); font-weight: 700; }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -715,7 +718,10 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="section" id="sec-4">
   <div class="k-block">
     <h2>Alle Verben trainieren</h2>
-    <p class="k-lead">Schreibe das Partizip. Nur richtige Buchstaben bleiben stehen. Brauchst du Hilfe, siehst du das ganze Wort und schreibst es nach. Das Verb kommt dann später noch einmal.</p>
+    <p class="k-lead">Schreibe die Formen selbst. Nur richtige Buchstaben bleiben stehen. Brauchst du Hilfe, siehst du das ganze Wort und schreibst es nach. Das Verb kommt dann später noch einmal.</p>
+    <p class="t-label">Was möchtest du schreiben?</p>
+    <div class="v-kopf" id="tArt"></div>
+    <p class="t-label">Welche Verben?</p>
     <div class="v-kopf" id="tWahl"></div>
     <p class="k-info" style="margin-bottom:8px">Jedes Kästchen ist ein Verb. Grün heißt: Das kannst du schon.</p>
     <div class="t-wand" id="tWand" role="img"></div>
@@ -1318,20 +1324,24 @@ uebung(5, function () {
 
 // ===== TAB TRAINIEREN =====
 (function () {
-  var LS = 'partizip2-sitzt', sitzt = {}; try { sitzt = JSON.parse(localStorage.getItem(LS)) || {}; } catch (e) {}
+  // Zwei Arten: nur Partizip II, oder Präteritum und Partizip II. Jede hat ihren eigenen Stand.
+  var ARTEN = [['Nur Partizip II', 'partizip2-sitzt'], ['Präteritum und Partizip II', 'partizip2-sitzt3']], art = 0, sitzt = {};
   var SETS = [['1–25', 0, 25], ['26–50', 25, 50], ['51–75', 50, 75], ['76–100', 75, 100], ['Zusatzverben', 100, 112], ['Was noch fehlt', 0, 112]], akt = 0, schlange = [], jetzt = null;
-  var wahl = document.getElementById('tWahl'), wand = document.getElementById('tWand'), zahl = document.getElementById('tZahl'), bn = document.getElementById('tBuehne');
+  var aWahl = document.getElementById('tArt'), wahl = document.getElementById('tWahl'), wand = document.getElementById('tWand'), zahl = document.getElementById('tZahl'), bn = document.getElementById('tBuehne');
   VERBEN.forEach(function (v) { var i = el('i'); i.title = v.inf; wand.appendChild(i); });
-  function merke() { try { localStorage.setItem(LS, JSON.stringify(sitzt)); } catch (e) {} }
+  function lade() { try { sitzt = JSON.parse(localStorage.getItem(ARTEN[art][1])) || {}; } catch (e) { sitzt = {}; } }
+  function merke() { try { localStorage.setItem(ARTEN[art][1], JSON.stringify(sitzt)); } catch (e) {} }
+  function druck(box, n) { Array.prototype.forEach.call(box.querySelectorAll('.k-hoer'), function (b, j) { b.setAttribute('aria-pressed', j === n); }); }
   function stand() {
     var n = 0; VERBEN.forEach(function (v, i) { var s = !!sitzt[v.inf]; if (s) n++; wand.children[i].className = (s ? 'sitzt' : '') + (v === jetzt ? ' dran' : ''); });
-    zahl.textContent = n + ' von ' + VERBEN.length + ' Verben sitzen.'; wand.setAttribute('aria-label', zahl.textContent);
+    zahl.textContent = n + ' von ' + VERBEN.length + ' Verben sitzen' + (art ? ' in allen Formen.' : '.'); wand.setAttribute('aria-label', zahl.textContent);
   }
   function start(i) {
-    akt = i; Array.prototype.forEach.call(wahl.querySelectorAll('.k-hoer'), function (b, j) { b.setAttribute('aria-pressed', j === i); });
+    akt = i; druck(wahl, i);
     var a = VERBEN.slice(SETS[i][1], SETS[i][2]), offen = a.filter(function (v) { return !sitzt[v.inf]; });
     schlange = mische(offen.length || i === 5 ? offen : a); naechstes(true);
   }
+  function wechsle(n) { art = n; druck(aWahl, n); lade(); start(akt); }
   function naechstes(ohneFokus) {
     bn.innerHTML = ''; jetzt = schlange.shift() || null; stand();
     if (!jetzt) {
@@ -1339,35 +1349,40 @@ uebung(5, function () {
       var f0 = el('div', 'k-fuss'); if (akt < 5) f0.appendChild(knopf('btn', 'Weiter mit ' + SETS[akt + 1][0], function () { start(akt + 1); }));
       f0.appendChild(knopf('btn', 'Von vorn beginnen', function () { sitzt = {}; merke(); start(0); })); bn.appendChild(f0); return;
     }
-    var v = jetzt, sicher = true, fertig = false, alt = '';
-    var inp = el('input'); inp.type = 'text'; inp.setAttribute('aria-label', 'Partizip von ' + v.inf); inp.autocomplete = 'off'; inp.spellcheck = false; inp.setAttribute('autocapitalize', 'off'); inp.setAttribute('autocorrect', 'off');
-    var feld = el('div', 't-feld'), um = el('div', 't-um'), hilfe = el('div', 't-hilfe'), satz = el('div', 't-satz'), f = el('div', 'k-fuss'); satz.setAttribute('aria-live', 'polite');
-    function zeigHilfe() { if (hilfe.innerHTML) return; sicher = false; hilfe.innerHTML = bau(v.bau); sprich(v.p2, null, true); inp.focus(); }
+    var v = jetzt, sicher = true, nr = 0;
+    var ziele = (art ? [{ name: 'Präteritum (er, sie, es)', wort: v.pt, hilfe: '<span class="t-pt">' + v.pt + '</span>' }] : []).concat({ name: 'Partizip II', wort: v.p2, hilfe: bau(v.bau) });
+    var reihe = el('div', 't-reihe'), um = el('div', 't-um'), hilfe = el('div', 't-hilfe'), satz = el('div', 't-satz'), f = el('div', 'k-fuss'); satz.setAttribute('aria-live', 'polite');
+    ziele.forEach(function (z, i) {
+      var inp = el('input'); inp.type = 'text'; inp.setAttribute('aria-label', z.name + ' von ' + v.inf); inp.autocomplete = 'off'; inp.spellcheck = false; inp.setAttribute('autocapitalize', 'off'); inp.setAttribute('autocorrect', 'off');
+      inp.disabled = i > 0; inp.oninput = function (e) { if (!e.isComposing) pruef(); }; inp.addEventListener('compositionend', pruef);
+      z.inp = inp; z.box = el('div', 't-feld'); if (art) z.box.appendChild(el('span', 't-name', z.name)); z.box.appendChild(inp); reihe.appendChild(z.box);
+    });
+    function zeigHilfe() { if (nr >= ziele.length || hilfe.innerHTML) return; sicher = false; hilfe.innerHTML = ziele[nr].hilfe; sprich(ziele[nr].wort, null, true); ziele[nr].inp.focus(); }
     function pruef() {
-      if (fertig) return;
-      var t = inp.value.toLowerCase().replace(/\s/g, ''), n = 0;
-      while (n < t.length && t[n] === v.p2[n]) n++;
-      // a, o, u dürfen kurz stehen, wenn ein Umlaut folgt (Tastatur mit Gedrückthalten)
-      var wartet = n === t.length - 1 && ({ 'ä': 'a', 'ö': 'o', 'ü': 'u', 'ß': 's' })[v.p2[n]] === t[n];
-      if (n < t.length && !wartet) { t = t.slice(0, n); feld.classList.remove('sanft'); void feld.offsetWidth; feld.classList.add('sanft'); zeigHilfe(); }
-      if (inp.value !== t) inp.value = t; alt = t;
-      if (t === v.p2) {
-        fertig = true; inp.classList.add('correct'); inp.readOnly = true; hilfe.innerHTML = bau(v.bau); satz.innerHTML = dreiHtml(v) + '<br>' + satzHtml(v); sprich(v.satz);
-        if (sicher) sitzt[v.inf] = 1; else { delete sitzt[v.inf]; schlange.splice(Math.min(4, schlange.length), 0, v); }
-        merke(); stand(); f.innerHTML = ''; um.style.visibility = 'hidden';
-        f.appendChild(knopf('btn', '🔊 Satz hören', function (b) { sprich(v.satz, b); }));
-        var w = knopf('btn', 'Weiter', function () { naechstes(); }); f.appendChild(w); setTimeout(function () { w.focus({ preventScroll: true }); }, 30);
-      }
+      if (nr >= ziele.length) return;
+      var z = ziele[nr], t = z.inp.value.toLowerCase().replace(/^\s+/, ''), n = 0;
+      while (n < t.length && t[n] === z.wort[n]) n++;
+      // a, o, u, s dürfen kurz stehen, wenn ein Umlaut oder ß folgt (Tastatur mit Gedrückthalten)
+      var wartet = n === t.length - 1 && ({ 'ä': 'a', 'ö': 'o', 'ü': 'u', 'ß': 's' })[z.wort[n]] === t[n];
+      if (n < t.length && !wartet) { t = t.slice(0, n); z.box.classList.remove('sanft'); void z.box.offsetWidth; z.box.classList.add('sanft'); zeigHilfe(); }
+      if (z.inp.value !== t) z.inp.value = t;
+      if (t !== z.wort) return;
+      z.inp.classList.add('correct'); z.inp.readOnly = true; nr++;
+      if (nr < ziele.length) { hilfe.innerHTML = ''; ziele[nr].inp.disabled = false; ziele[nr].inp.focus(); return; }
+      hilfe.innerHTML = bau(v.bau); satz.innerHTML = dreiHtml(v) + '<br>' + satzHtml(v); sprich(v.satz);
+      if (sicher) sitzt[v.inf] = 1; else { delete sitzt[v.inf]; schlange.splice(Math.min(4, schlange.length), 0, v); }
+      merke(); stand(); f.innerHTML = ''; um.style.visibility = 'hidden';
+      f.appendChild(knopf('btn', '🔊 Alle Formen', function (b) { sprich(dreiTon(v), b); })); f.appendChild(knopf('btn', '🔊 Satz', function (b) { sprich(v.satz, b); }));
+      var w = knopf('btn', 'Weiter', function () { naechstes(); }); f.appendChild(w); setTimeout(function () { w.focus({ preventScroll: true }); }, 30);
     }
-    inp.oninput = function (e) { if (!e.isComposing) pruef(); }; inp.addEventListener('compositionend', pruef);
-    ['ä', 'ö', 'ü', 'ß'].forEach(function (z) { um.appendChild(knopf('btn', z, function () { if (fertig) return; inp.value += z; pruef(); inp.focus(); })); });
+    ['ä', 'ö', 'ü', 'ß'].forEach(function (z) { um.appendChild(knopf('btn', z, function () { if (nr >= ziele.length) return; ziele[nr].inp.value += z; pruef(); if (nr < ziele.length) ziele[nr].inp.focus(); })); });
     f.appendChild(knopf('btn', 'Hilfe zeigen', zeigHilfe));
-    feld.appendChild(inp);
-    [el('div', 't-inf', v.inf), el('div', 't-en', v.en), feld, um, hilfe, satz, f].forEach(function (x) { bn.appendChild(x); });
-    if (!ohneFokus) inp.focus({ preventScroll: true });
+    [el('div', 't-inf', v.inf), el('div', 't-en', v.en), reihe, um, hilfe, satz, f].forEach(function (x) { bn.appendChild(x); });
+    if (!ohneFokus) ziele[0].inp.focus({ preventScroll: true });
   }
+  ARTEN.forEach(function (a, i) { aWahl.appendChild(knopf('k-hoer', a[0], function () { wechsle(i); })); });
   SETS.forEach(function (s, i) { wahl.appendChild(knopf('k-hoer', s[0], function () { start(i); })); });
-  start(0);
+  wechsle(0);
 })();
 
 // ===== LÜCKENTEXT: nur passende Buchstaben bleiben stehen (läuft vor der Story-Engine) =====
