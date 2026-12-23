@@ -525,7 +525,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .k-opt .ipa { font-weight: 400; margin-left: 4px; } .k-opt.o-V { color: var(--k-end) !important; font-weight: 700; } .k-opt.o-R { color: var(--k-prae) !important; font-weight: 700; }
 .k-hinweis { min-height: 2.4em; }
 .g-titel { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3em; margin: 22px 0 6px; color: var(--k-stamm); }
-#gWahl { scroll-margin-top: 16px; } #gWahl .k-hoer { min-width: 48px; font-variant-numeric: tabular-nums; } #gWahl .g-fertig:not([aria-pressed="true"]) { background: var(--bg-e8f8f0); border-color: var(--bd-27ae60); color: var(--tx-27ae60) !important; }
+#gWahl, #gZeitWahl { scroll-margin-top: 16px; } #gWahl .k-hoer { min-width: 48px; font-variant-numeric: tabular-nums; } #gWahl .g-fertig:not([aria-pressed="true"]) { background: var(--bg-e8f8f0); border-color: var(--bd-27ae60); color: var(--tx-27ae60) !important; }
 .drei i { font-style: normal; color: var(--k-leise); } .drei b { color: var(--k-stamm); } .drei .pt, .v-pt { color: var(--k-lang); font-weight: 700; }
 .k-fam button .pt { color: var(--k-lang); } .k-karte .drei { font-size: 1.08em; } .t-satz { min-height: 3.4em; line-height: 1.7; }
 .v-zeile { grid-template-columns: 34px minmax(0,1.15fr) minmax(0,.95fr) minmax(0,1.35fr) minmax(0,1.6fr) auto; gap: 12px; } .v-pt { font-size: 1.05em; }
@@ -740,7 +740,11 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 
 <div class="section" id="sec-5">
   <h2 style="font-family:Georgia,serif;font-size:1.55em;margin-bottom:8px">Zehn Geschichten, hundert Verben</h2>
-  <p class="k-lead">Wähle eine Geschichte und schreibe die Partizipien in die Lücken. Oben stehen die Infinitive.</p>
+  <p class="k-lead">Jede Geschichte gibt es zweimal: im Perfekt und im Präteritum.</p>
+  <p class="t-label">Welche Zeitform?</p>
+  <div class="v-kopf" id="gZeitWahl"></div>
+  <p class="k-lead" id="gTipp"></p>
+  <p class="t-label">Welche Geschichte?</p>
   <div class="v-kopf" id="gWahl"></div>
   <p class="v-zahl" id="gStand" aria-live="polite"></p>
   <h3 class="g-titel" id="gTitel">Der Herr aus dem Bus</h3>
@@ -759,7 +763,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <p>Eine halbe Stunde später habe ich den freundlichen Herrn in einem Café <input class="blank" data-answer="getroffen" data-base="treffen">. Zum Dank habe ich ihm einen Kaffee bezahlt, und dann musste ich los, denn um zehn hatte ich mein Vorstellungsgespräch in der Klinik.</p>
     <p>Ich war furchtbar nervös. Endlich ging die Tür auf, und der Chefarzt ist ins Zimmer <input class="blank" data-answer="gekommen" data-base="kommen">. Es war der Herr aus dem Bus! Er hat gelächelt und nur eine einzige Frage gestellt: ‚Wann können Sie anfangen?‘“</p>
   </div>
-  <div class="k-buehne" id="fertig-5" style="margin-top:20px" aria-live="polite" hidden><div class="k-wort">Geschafft!</div><p class="k-frage" id="gFertigText">Alle zehn Partizipien sind richtig.</p><div class="k-fuss"><button type="button" class="btn" id="gWeiter" onclick="gNaechste()">Nächste Geschichte →</button></div></div>
+  <div class="k-buehne" id="fertig-5" style="margin-top:20px" aria-live="polite" hidden><div class="k-wort">Geschafft!</div><p class="k-frage" id="gFertigText">Alle zehn Partizipien sind richtig.</p><div class="k-fuss"><button type="button" class="btn" id="gWeiter" onclick="gNaechste()">Nächste Geschichte →</button><button type="button" class="btn" id="gAndere" onclick="gAndereZeit()"></button></div></div>
 </div>
 
 <div class="section" id="sec-6">
@@ -842,8 +846,8 @@ function klar(s) { return s.replace(/<[^>]+>/g, ''); }
 // ===== TIMER =====
 var T_PRE = 'partizip2-klang', T = {};
 function fmt(s) { return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
-var gNr = 0; // laufende Geschichte, jede hat ihre eigene Bestzeit
-function bk(i) { return T_PRE + '-best-' + (i === 5 ? '5-' + gNr : i); }
+var gZeit = 0, gNr = 0; // laufende Geschichte, jede hat ihre eigene Bestzeit
+function bk(i) { return T_PRE + '-best-' + (i === 5 ? (gZeit ? '5p-' : '5-') + gNr : i); }
 function best(i) { try { return parseInt(localStorage.getItem(bk(i))) || 0; } catch (e) { return 0; } }
 function startTimer(i) { var t = T[i]; if (t.iv || t.aus) return; t.iv = setInterval(function () { t.s++; document.getElementById('timer-' + i).textContent = fmt(t.s); }, 1000); }
 function haltTimer(i) { clearInterval(T[i].iv); T[i].iv = null; T[i].aus = true; }
@@ -1465,34 +1469,98 @@ var GESCHICHTEN = [
     "Am Abend habe ich den ersten Preis [bekommen]. Das hat nicht ganz meinen Plänen [entsprechen], denn mein Bild hat niemand angeschaut. Und heute habe ich einen Brief vom Museum [erhalten]: Ich soll drei Monate lang dort schlafen. Ein Kissen darf ich mitbringen.“"
   ] }
 ];
+// Dieselben Geschichten im Präteritum: [Infinitiv:Form]. Hier wird geschrieben statt erzählt.
+var GESCHICHTEN_PT = [
+  { wer: "Mira, eine junge Ärztin auf Stellensuche, schreibt am Abend in ihr Tagebuch.", text: [
+    "Heute [passieren:passierte] mir etwas Unglaubliches. Ich [gehen:ging] um sieben aus dem Haus und [fahren:fuhr] mit dem Bus zum Bahnhof. Vor lauter Aufregung [lassen:ließ] ich meine Tasche im Bus liegen. Das merkte ich erst am Bahnsteig. Meine Papiere, mein Laptop, einfach alles war weg!",
+    "Sofort [fragen:fragte] ich im Fundbüro, aber dort [wissen:wusste] niemand etwas. Plötzlich klingelte mein Handy. „Guten Morgen“, sagte eine ruhige Stimme, „ich [sitzen:saß] im Bus hinter Ihnen. In Ihrer Tasche [finden:fand] ich diese Nummer.“",
+    "Eine halbe Stunde später [treffen:traf] ich den freundlichen Herrn in einem Café. Zum Dank bezahlte ich ihm einen Kaffee, und dann musste ich los, denn um zehn hatte ich mein Vorstellungsgespräch in der Klinik.",
+    "Ich war furchtbar nervös. Endlich öffnete sich die Tür, und der Chefarzt [kommen:kam] ins Zimmer. Es war der Herr aus dem Bus! Er lächelte und stellte nur eine einzige Frage: „Wann können Sie anfangen?“"
+  ] },
+  { wer: "Tomek, ein Krankenpfleger aus Krakau, schreibt seiner Deutschlehrerin einen Brief.", text: [
+    "Liebe Frau Sommer, vor drei Wochen war endlich meine Prüfung! Sie wissen ja: Den ganzen Herbst lang [lernen:lernte] ich jeden Abend. Um neun Uhr [beginnen:begann] der schriftliche Teil. Zuerst [lesen:las] ich einen langen Text über Bienen und [verstehen:verstand] fast jedes Wort. Danach [hören:hörte] ich ein Interview aus dem Radio und [schreiben:schrieb] eine E-Mail an einen Vermieter. Die drei Stunden [vergehen:vergingen] schnell.",
+    "Dann kam der mündliche Teil. Mein Prüfungspartner [fehlen:fehlte] leider, er war krank. Also [sprechen:sprach] ich allein mit der Prüferin über das Thema Haustiere. Ich erzählte ihr von meiner Katze, die nur Deutsch kann, weil sie den ganzen Tag mit mir übte. Da musste die strenge Prüferin so laut lachen, dass wir eine Pause brauchten.",
+    "Und das Beste: Ich [bestehen:bestand] die Prüfung mit der Note „sehr gut“! Der Brief mit dem Ergebnis war heute in der Post. Vielen Dank für alles. Meine Katze lässt Sie auch herzlich grüßen, natürlich auf Deutsch."
+  ] },
+  { wer: "Herr Brandt, ein ehemaliger Busfahrer, schreibt für die Vereinszeitung über das Fußballspiel seiner Enkelin Leni.", text: [
+    "Was für ein Nachmittag! Unsere Mädchen [spielen:spielten] gegen den besten Verein der Stadt. Im letzten Jahr [verlieren:verloren] sie fast jedes Spiel, und niemand [glauben:glaubte] mehr an sie. Meine Enkelin Leni [stehen:stand] im Tor. Als Glücksbringer [tragen:trug] sie meine alte Busfahrermütze.",
+    "Zur Pause lagen wir 0:2 zurück. Aber dann [laufen:lief] unsere kleine Stürmerin zweimal ganz allein nach vorn, und plötzlich hieß es 2:2! In der letzten Minute gab es einen Elfmeter für die anderen. Ich [sehen:sah] nichts davon, denn ich hatte vor Aufregung die Augen zu. Leni sprang nach links und [fallen:fiel] ins Gras. Und sie [halten:hielt] den Ball! Gleich danach schossen wir unser drittes Tor und [gewinnen:gewannen] mit 3:2.",
+    "Auf dem Heimweg verriet mir Leni ihr Geheimnis: „Opa, die Mütze ist mir über die Augen gerutscht. Ich konnte den Ball überhaupt nicht sehen.“"
+  ] },
+  { wer: "Jonas, ein junger Programmierer, schreibt in seinem Blog über seinen ersten Tag in der neuen Firma.", text: [
+    "Ich war viel zu früh da. Im Flur wischte eine Frau gerade Kaffee vom Boden. Ich [vorstellen:stellte] mich kurz vor und holte einen zweiten Lappen. Zum Dank [zeigen:zeigte] sie mir die gute Kaffeemaschine. Dann [stellen:stellte] sie mir viele Fragen, und ich war ganz offen. In meiner alten Firma [arbeiten:arbeitete] ich oft zwölf Stunden am Tag, und sogar am Sonntag [müssen:musste] ich ins Büro. Ich [nennen:nannte] ihr auch den wichtigsten Grund für meinen Wechsel: Der alte Chef [erklären:erklärte] uns seine Entscheidungen nie.",
+    "Um neun begann die erste Sitzung. Und wer stand vorn? Die Frau aus dem Flur! Sie war die Chefin. Vor zwanzig Jahren [entwickeln:entwickelte] sie das ganze Programm allein.",
+    "An meinem ersten Tag [erwarten:erwartete] ich vieles, aber nicht so eine Chefin. Das [sagen:sagte] ich ihr nach der Sitzung ganz leise. Sie lachte: „Bei uns wischt jeder seinen eigenen Kaffee weg. Und das war meiner.“"
+  ] },
+  { wer: "Elif, eine Studentin in Bremen, schreibt ihrer Mutter in Izmir einen langen Brief.", text: [
+    "Liebe Mama, gestern Abend [machen:machte] ich zum ersten Mal deine Linsensuppe! Ich [brauchen:brauchte] dafür drei Stunden. Mein Mitbewohner Paul [bringen:brachte] mir frische Minze vom Markt. Alles war perfekt, aber dann [nehmen:nahm] ich das falsche Glas aus dem Regal. Statt Salz [tun:tat] ich Zucker in die Suppe, und zwar drei große Löffel.",
+    "Zum Wegwerfen war es zu spät, denn die Gäste saßen schon am Tisch. Also [geben:gab] ich jedem einen Teller. Zuerst war es ganz still. Dann wollte Paul noch einen Teller, und am Ende [essen:aß] er vier Teller! „Als Kind [mögen:mochte] ich Linsen nie“, sagte er, „aber das ist der beste Nachtisch meines Lebens.“ Ich hielt das zuerst für einen Witz, aber er [meinen:meinte] es ganz ernst.",
+    "Da [haben:hatte] ich wirklich Glück. Jetzt möchten alle das Rezept. Mama, was soll ich nur schreiben?"
+  ] },
+  { wer: "Hanna, eine Rentnerin aus Leipzig, schreibt ihre Erinnerungen für ihre Tochter auf.", text: [
+    "Beim Aufräumen fiel mir ein altes Buch in die Hände. Zwischen den Seiten [liegen:lag] ein Foto: ein junger Mann mit einem Fahrrad. Ich [erkennen:erkannte] ihn sofort. Es war Emil, meine erste Liebe! Er [leben:lebte] damals im Haus gegenüber. Unsere Straße [heißen:hieß] noch anders, und wir [kennen:kannten] dort jeden Stein. Das Foto [erinnern:erinnerte] mich an unseren letzten gemeinsamen Sommer. Danach ging Emil nach Kanada, und ich [bleiben:blieb] hier.",
+    "Ich [legen:legte] das Foto auf den Küchentisch. Am Nachmittag war der neue Nachbar zum Kaffee da, der Herr mit dem weißen Bart aus dem dritten Stock. Ich [erzählen:erzählte] ihm die ganze Geschichte von Emil. Er schaute lange auf das Foto und sagte nichts.",
+    "Dann nahm er seine Brille ab und lächelte. „Dieses Fahrrad [bedeuten:bedeutete] mir viel“, sagte er. „Aber du noch viel mehr, Hanna.“"
+  ] },
+  { wer: "Kommissarin Vogt, eine Polizistin kurz vor der Rente, schreibt einen Bericht über den gestrigen Abend.", text: [
+    "Den ganzen Abend [suchen:suchte] ich am Marktplatz einen Taschendieb. Plötzlich erschien ein Mann mit langem Mantel und dunkler Brille. Er [aussehen:sah] sehr verdächtig aus und [ziehen:zog] einen schweren Koffer über den Platz. Ich [folgen:folgte] ihm durch die halbe Stadt.",
+    "Vor einem alten Haus blieb er kurz stehen. Dann [treten:trat] er schnell durch die Tür und [schließen:schloss] sie leise hinter sich. Zum Glück drehte er den Schlüssel nicht um. Ich [handeln:handelte] sofort und ging hinterher. Eine schmale Treppe [führen:führte] mich in den dunklen Keller. In diesem Moment [denken:dachte] ich an das Schlimmste.",
+    "Dann ging das Licht an, und fünfzig Leute riefen: „Alles Gute zum Geburtstag!“ Unter dem Mantel steckte mein eigener Mann, und in seinem Koffer lag die Torte. In vierzig Dienstjahren [sein:war] ich noch nie so überrascht. Nur den Taschendieb haben wir immer noch nicht."
+  ] },
+  { wer: "Samir, ein Vater von zwei Kindern, schreibt in das Gästebuch einer Berghütte.", text: [
+    "Am Samstagmorgen [scheinen:schien] die Sonne, also wollten wir wandern. Wir [steigen:stiegen] zwei Stunden lang nach oben, und meine kleine Tochter Nour [reden:redete] ohne Pause. Kurz vor dem Ziel [werden:wurde] das Wetter plötzlich schlecht. Der Nebel war so dicht, dass wir den Weg nicht mehr sahen. Ich [versuchen:versuchte], die Bergrettung anzurufen, aber mein Handy hatte kein Netz. Also [warten:warteten] wir an einem großen Felsen.",
+    "Da wollte Nour singen. Zu Hause [dürfen:durfte] sie das beim Essen nie, denn sie singt unglaublich laut. Dieses Mal sagte ich Ja, und genau das [helfen:half] uns: Der Wirt dieser Hütte hörte sie durch den Nebel und holte uns ab. Zehn Minuten später [erreichen:erreichten] wir die warme Stube.",
+    "„Als Kind [können:konnte] ich das auch so laut“, sagte der Wirt und stellte uns heißen Kakao hin. „Aber bei mir kamen damals nur die Kühe.“"
+  ] },
+  { wer: "Frau Okafor, eine Reporterin bei der Lokalzeitung, schreibt ihren schönsten Artikel.", text: [
+    "Die Stadt wollte auf der großen Wiese ein Parkhaus bauen. Das [betreffen:betraf] vor allem die Kinder im Viertel, denn sie spielten dort jeden Tag Fußball. Also [bilden:bildeten] die Nachbarn eine Gruppe und fragten alle Familien. Die Umfrage [ergeben:ergab] ein klares Bild: Neun von zehn Leuten wollten lieber einen Park. Die Gruppe [vergleichen:verglich] auch die Kosten, und der Park war viel billiger.",
+    "Aber im Rathaus [gelten:galt] bis dahin immer die alte Regel: Autos zuerst. Der Bürgermeister [bestimmen:bestimmte] den Termin für die letzte Sitzung. Ich [sollen:sollte] an dem Abend eigentlich zum Elternabend, aber das durfte ich nicht verpassen: Zweihundert Kinder [erscheinen:erschienen] mit ihren Fußbällen im Rathaus! Nur der Bürgermeister kam zu spät, denn er fand keinen Parkplatz.",
+    "Am Ende [entscheiden:entschied] sich der Stadtrat trotzdem für den Park. Schon im Frühling [entstehen:entstand] dort ein richtiger Fußballplatz mit alten Bäumen. Und der Bürgermeister fährt jetzt Fahrrad."
+  ] },
+  { wer: "Nele, eine Kunststudentin, schreibt ihrem Bruder einen Brief über ihre erste Ausstellung.", text: [
+    "Mein Bild war riesig. Es [darstellen:stellte] das Meer bei Nacht dar. In der letzten Nacht vor der Ausstellung [schaffen:schaffte] ich es gerade noch rechtzeitig. Ich war so müde! Im Museum [setzen:setzte] ich mich auf einen alten Stuhl und schlief sofort ein. Leider stand der Stuhl mitten im Raum, direkt unter einer hellen Lampe.",
+    "Als ich wach wurde, standen dreißig Leute um mich herum. Ich [fühlen:fühlte] mich schrecklich, aber ich bewegte mich nicht. Ein bekannter Kritiker [bezeichnen:bezeichnete] mich als „mutiges Kunstwerk über die Müdigkeit“. „Das [wirken:wirkte] sehr stark auf mich“, flüsterte eine Frau. Glaub mir, das [wollen:wollte] ich wirklich nicht!",
+    "Am Abend [bekommen:bekam] ich den ersten Preis. Das [entsprechen:entsprach] nicht ganz meinen Plänen, denn mein Bild schaute niemand an. Und heute Morgen [erhalten:erhielt] ich einen Brief vom Museum: Ich soll drei Monate lang dort schlafen. Ein Kissen darf ich mitbringen."
+  ] }
+];
 (function () {
-  var LS = 'partizip2-geschichten', geschafft = {}, werte = {}; try { geschafft = JSON.parse(localStorage.getItem(LS)) || {}; } catch (e) {}
+  // Zeitform 0 = Perfekt, 1 = Präteritum. Jede hat ihren eigenen Stand.
+  var ZEIT = [{ n: 'Perfekt', ls: 'partizip2-geschichten', was: 'Partizip', alle: 'Alle zehn Partizipien sind richtig.', tipp: 'Beim Sprechen nehmen wir meistens das Perfekt. Schreibe die Partizipien in die Lücken. Oben stehen die Infinitive.' },
+    { n: 'Präteritum', ls: 'praeteritum-geschichten', was: 'Präteritum', alle: 'Alle zehn Formen im Präteritum sind richtig.', tipp: 'Beim Schreiben nehmen wir oft das Präteritum. Achte auf die Person: ich <b>lachte</b>, wir <b>lachten</b>. Bei trennbaren Verben steht das Präfix schon am Ende: Ich <b>rief</b> dich <b>an</b>.' }];
+  var staende = ZEIT.map(function (z) { try { return JSON.parse(localStorage.getItem(z.ls)) || {}; } catch (e) { return {}; } }), geschafft = staende[0], werte = {}, zWahl = document.getElementById('gZeitWahl');
+  function zahl(z) { return GESCHICHTEN.filter(function (_, i) { return staende[z][i]; }).length; }
   var wahl = document.getElementById('gWahl'), box = document.getElementById('lueckenContainer');
   function felder() { return Array.prototype.slice.call(box.querySelectorAll('input.blank')); }
   function stand() {
-    var n = GESCHICHTEN.filter(function (_, i) { return geschafft[i]; }).length;
+    var n = zahl(gZeit), z = ZEIT[gZeit];
+    Array.prototype.forEach.call(zWahl.children, function (b, i) { b.setAttribute('aria-pressed', i === gZeit); });
+    document.getElementById('gTipp').innerHTML = z.tipp;
     Array.prototype.forEach.call(wahl.children, function (b, i) { b.setAttribute('aria-pressed', i === gNr); b.innerHTML = (i + 1) + (geschafft[i] ? ' ✓' : ''); b.classList.toggle('g-fertig', !!geschafft[i]); });
-    document.getElementById('gStand').textContent = n + ' von 10 Geschichten geschafft. Zusammen üben sie alle 100 Verben.';
-    document.getElementById('gFertigText').textContent = n === 10 ? 'Du hast alle zehn Geschichten geschafft und alle 100 Verben im Text geschrieben!' : 'Alle zehn Partizipien sind richtig.';
+    document.getElementById('gStand').textContent = n + ' von 10 Geschichten im ' + z.n + ' geschafft. Zusammen üben sie alle 100 Verben.';
+    document.getElementById('gFertigText').textContent = n === 10 ? 'Du hast alle zehn Geschichten geschafft und alle 100 Verben im ' + z.n + ' geschrieben!' : z.alle;
+    document.getElementById('gAndere').textContent = 'Dieselbe Geschichte im ' + ZEIT[1 - gZeit].n + ' →';
     document.getElementById('gWeiter').hidden = n === 10;
   }
-  function zeig(n, ohneMerken) {
-    if (!ohneMerken) werte[gNr] = felder().map(function (i) { return i.value; });
-    gNr = n; var g = GESCHICHTEN[n];
-    document.getElementById('gTitel').textContent = g.titel; document.getElementById('gWer').textContent = g.wer;
-    box.innerHTML = g.text.map(function (a) { return '<p>' + a.replace(/\[(.+?)\]/g, function (_, i) { return '<input class="blank" type="text" data-answer="' + V[i].p2 + '" data-base="' + i + '" aria-label="Partizip von ' + i + '" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off">'; }) + '</p>'; }).join('');
-    var alt = werte[n] || [], voll = true;
+  function zeig(n, ohneMerken, zeit) {
+    if (!ohneMerken) werte[gZeit + '-' + gNr] = felder().map(function (i) { return i.value; });
+    if (zeit !== undefined) { gZeit = zeit; geschafft = staende[zeit]; }
+    gNr = n; var g = GESCHICHTEN[n], t = gZeit ? GESCHICHTEN_PT[n] : g;
+    document.getElementById('gTitel').textContent = g.titel; document.getElementById('gWer').textContent = t.wer;
+    box.innerHTML = t.text.map(function (a) { return '<p>' + a.replace(/\[(.+?)\]/g, function (_, x) { var i = x.split(':')[0]; return '<input class="blank" type="text" data-answer="' + (x.split(':')[1] || V[i].p2) + '" data-base="' + i + '" aria-label="' + ZEIT[gZeit].was + ' von ' + i + '" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off">'; }) + '</p>'; }).join('');
+    var alt = werte[gZeit + '-' + n] || [], voll = true;
     felder().forEach(function (i, k) { i.value = alt[k] || ''; if (i.value === i.dataset.answer) i.classList.add('correct'); else voll = false; });
     resetTimer(5); if (voll) T[5].aus = true;
     document.getElementById('best-5').textContent = best(5) ? fmt(best(5)) : '--:--';
     if (window.fbLtBuild) window.fbLtBuild();
     stand();
   }
-  window.gFertig = function () { geschafft[gNr] = 1; try { localStorage.setItem(LS, JSON.stringify(geschafft)); } catch (e) {} stand(); };
+  window.gFertig = function () { geschafft[gNr] = 1; try { localStorage.setItem(ZEIT[gZeit].ls, JSON.stringify(geschafft)); } catch (e) {} stand(); };
   window.gNaechste = function () {
     for (var k = 1; k <= 10; k++) { var n = (gNr + k) % 10; if (!geschafft[n]) { zeig(n); break; } }
     document.getElementById('gWahl').scrollIntoView({ block: 'start' });
   };
+  window.gAndereZeit = function () { zeig(gNr, false, 1 - gZeit); zWahl.scrollIntoView({ block: 'start' }); };
+  ZEIT.forEach(function (z, i) { zWahl.appendChild(knopf('k-hoer', 'Im ' + z.n, function () { if (i !== gZeit) zeig(gNr, false, i); })); });
   GESCHICHTEN.forEach(function (g, i) { var b = knopf('k-hoer', '', function () { zeig(i); }); b.title = g.titel; b.setAttribute('aria-label', 'Geschichte ' + (i + 1) + ': ' + g.titel); wahl.appendChild(b); });
   zeig(0, true);
 })();
