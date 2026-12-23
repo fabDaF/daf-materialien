@@ -525,6 +525,8 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .k-ipa { font-size: 1.5em; font-weight: 400; color: var(--k-text); }
 .k-opt .ipa { font-weight: 400; margin-left: 4px; } .k-opt.o-V { color: var(--k-end) !important; font-weight: 700; } .k-opt.o-R { color: var(--k-prae) !important; font-weight: 700; }
 .k-hinweis { min-height: 2.4em; }
+.g-titel { font-family: Georgia, 'Times New Roman', serif; font-size: 1.3em; margin: 22px 0 6px; color: var(--k-stamm); }
+#gWahl { scroll-margin-top: 16px; } #gWahl .k-hoer { min-width: 48px; font-variant-numeric: tabular-nums; } #gWahl .g-fertig:not([aria-pressed="true"]) { background: var(--bg-e8f8f0); border-color: var(--bd-27ae60); color: var(--tx-27ae60) !important; }
 </style>
 <script>/* FB-THEME-INIT */
 (function(){
@@ -707,6 +709,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
     <h2>Alle Verben trainieren</h2>
     <p class="k-lead">Schreibe das Partizip. Nur richtige Buchstaben bleiben stehen. Brauchst du Hilfe, siehst du das ganze Wort und schreibst es nach. Das Verb kommt dann später noch einmal.</p>
     <div class="v-kopf" id="tWahl"></div>
+    <p class="k-info" style="margin-bottom:8px">Jedes Kästchen ist ein Verb. Grün heißt: Das kannst du schon.</p>
     <div class="t-wand" id="tWand" role="img"></div>
     <p class="v-zahl" id="tZahl" aria-live="polite"></p>
     <div class="k-buehne" id="tBuehne"></div>
@@ -714,8 +717,12 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 </div>
 
 <div class="section" id="sec-5">
-  <h2 style="font-family:Georgia,serif;font-size:1.55em;margin-bottom:8px">Der Herr aus dem Bus</h2>
-  <p class="k-lead">Mira, eine junge Ärztin auf Stellensuche, erzählt ihrer Schwester am Telefon von ihrem Morgen. Setze die Partizipien ein.</p>
+  <h2 style="font-family:Georgia,serif;font-size:1.55em;margin-bottom:8px">Zehn Geschichten, hundert Verben</h2>
+  <p class="k-lead">Wähle eine Geschichte und schreibe die Partizipien in die Lücken. Oben stehen die Infinitive.</p>
+  <div class="v-kopf" id="gWahl"></div>
+  <p class="v-zahl" id="gStand" aria-live="polite"></p>
+  <h3 class="g-titel" id="gTitel">Der Herr aus dem Bus</h3>
+  <p class="k-lead" id="gWer"></p>
   <div class="control-bar">
     <div class="btn-row">
       <button class="btn" onclick="haltTimer(5);fbLtShowLoesung()">Lösungen</button>
@@ -726,11 +733,11 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
   <div class="wortbank" id="wortbank-luecken"></div>
   <div id="lueckenContainer" class="luecken-story" lang="de">
     <p>„Stell dir vor, was mir heute <input class="blank" data-answer="passiert" data-base="passieren"> ist! Ich bin um sieben aus dem Haus <input class="blank" data-answer="gegangen" data-base="gehen"> und mit dem Bus zum Bahnhof <input class="blank" data-answer="gefahren" data-base="fahren">. Erst dort habe ich es gemerkt: Ich hatte meine Tasche im Bus <input class="blank" data-answer="gelassen" data-base="lassen">. Meine Papiere, mein Laptop, einfach alles!</p>
-    <p>Ich habe sofort beim Fundbüro <input class="blank" data-answer="angerufen" data-base="anrufen">, aber dort hat niemand etwas <input class="blank" data-answer="gewusst" data-base="wissen">. Dann hat plötzlich mein Handy geklingelt. Eine ruhige Stimme hat gesagt: ‚Guten Morgen, ich habe im Bus hinter Ihnen <input class="blank" data-answer="gesessen" data-base="sitzen">. In Ihrer Tasche habe ich diese Nummer <input class="blank" data-answer="gefunden" data-base="finden">.‘</p>
+    <p>Ich habe sofort im Fundbüro <input class="blank" data-answer="gefragt" data-base="fragen">, aber dort hat niemand etwas <input class="blank" data-answer="gewusst" data-base="wissen">. Dann hat plötzlich mein Handy geklingelt. Eine ruhige Stimme hat gesagt: ‚Guten Morgen, ich habe im Bus hinter Ihnen <input class="blank" data-answer="gesessen" data-base="sitzen">. In Ihrer Tasche habe ich diese Nummer <input class="blank" data-answer="gefunden" data-base="finden">.‘</p>
     <p>Eine halbe Stunde später habe ich den freundlichen Herrn in einem Café <input class="blank" data-answer="getroffen" data-base="treffen">. Zum Dank habe ich ihm einen Kaffee bezahlt, und dann musste ich los, denn um zehn hatte ich mein Vorstellungsgespräch in der Klinik.</p>
-    <p>Ich war furchtbar nervös. Endlich ist die Tür aufgegangen, und der Chefarzt ist ins Zimmer <input class="blank" data-answer="gekommen" data-base="kommen">. Es war der Herr aus dem Bus! Er hat gelächelt und nur eine einzige Frage gestellt: ‚Wann können Sie anfangen?‘“</p>
+    <p>Ich war furchtbar nervös. Endlich ging die Tür auf, und der Chefarzt ist ins Zimmer <input class="blank" data-answer="gekommen" data-base="kommen">. Es war der Herr aus dem Bus! Er hat gelächelt und nur eine einzige Frage gestellt: ‚Wann können Sie anfangen?‘“</p>
   </div>
-  <div class="k-buehne" id="fertig-5" style="margin-top:20px" aria-live="polite" hidden><div class="k-wort">Geschafft!</div><p class="k-frage" style="margin-bottom:0">Alle zehn Partizipien sind richtig.</p></div>
+  <div class="k-buehne" id="fertig-5" style="margin-top:20px" aria-live="polite" hidden><div class="k-wort">Geschafft!</div><p class="k-frage" id="gFertigText">Alle zehn Partizipien sind richtig.</p><div class="k-fuss"><button type="button" class="btn" id="gWeiter" onclick="gNaechste()">Nächste Geschichte →</button></div></div>
 </div>
 
 <div class="section" id="sec-6">
@@ -813,13 +820,15 @@ function klar(s) { return s.replace(/<[^>]+>/g, ''); }
 // ===== TIMER =====
 var T_PRE = 'partizip2-klang', T = {};
 function fmt(s) { return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
-function best(i) { try { return parseInt(localStorage.getItem(T_PRE + '-best-' + i)) || 0; } catch (e) { return 0; } }
+var gNr = 0; // laufende Geschichte, jede hat ihre eigene Bestzeit
+function bk(i) { return T_PRE + '-best-' + (i === 5 ? '5-' + gNr : i); }
+function best(i) { try { return parseInt(localStorage.getItem(bk(i))) || 0; } catch (e) { return 0; } }
 function startTimer(i) { var t = T[i]; if (t.iv || t.aus) return; t.iv = setInterval(function () { t.s++; document.getElementById('timer-' + i).textContent = fmt(t.s); }, 1000); }
 function haltTimer(i) { clearInterval(T[i].iv); T[i].iv = null; T[i].aus = true; }
 function schaffeTimer(i) {
   if (T[i].aus) return;
   haltTimer(i); var g = document.getElementById('fertig-' + i); if (g) g.hidden = false; var b = best(i);
-  if (!b || T[i].s < b) { try { localStorage.setItem(T_PRE + '-best-' + i, T[i].s); } catch (e) {} document.getElementById('best-' + i).textContent = fmt(T[i].s); }
+  if (!b || T[i].s < b) { try { localStorage.setItem(bk(i), T[i].s); } catch (e) {} document.getElementById('best-' + i).textContent = fmt(T[i].s); }
 }
 function resetTimer(i) { var g = document.getElementById('fertig-' + i); if (g) g.hidden = true; if (T[i]) clearInterval(T[i].iv); T[i] = { s: 0, iv: null, aus: false }; var e = document.getElementById('timer-' + i); if (e) e.textContent = '00:00'; }
 
@@ -1353,8 +1362,95 @@ document.addEventListener('input', function (e) {
   if (n < t.length) { i.value = t.slice(0, n); i.classList.remove('sanft'); void i.offsetWidth; i.classList.add('sanft'); }
 }, true);
 document.querySelectorAll('#lueckenContainer input.blank').forEach(function (i) { i.setAttribute('aria-label', 'Partizip von ' + i.dataset.base); i.autocomplete = 'off'; i.spellcheck = false; i.setAttribute('autocapitalize', 'off'); });
-var timerAutoStart = startTimer, timerStop = schaffeTimer, stopTimer = schaffeTimer;
+var timerAutoStart = startTimer, timerStop = function (i) { if (i === 5 && !T[5].aus) gFertig(); schaffeTimer(i); }, stopTimer = schaffeTimer;
 [5, 6].forEach(function (i) { resetTimer(i); if (best(i)) document.getElementById('best-' + i).textContent = fmt(best(i)); });
+
+
+// ===== ZEHN GESCHICHTEN: [Infinitiv] wird zur Lücke, zusammen kommen alle 100 Verben genau einmal vor =====
+var GESCHICHTEN = [
+  { titel: "Der Herr aus dem Bus", wer: "Mira, eine junge Ärztin auf Stellensuche, erzählt ihrer Schwester am Telefon von ihrem Morgen.", text: [
+    "„Stell dir vor, was mir heute [passieren] ist! Ich bin um sieben aus dem Haus [gehen] und mit dem Bus zum Bahnhof [fahren]. Erst dort habe ich es gemerkt: Ich hatte meine Tasche im Bus [lassen]. Meine Papiere, mein Laptop, einfach alles!",
+    "Ich habe sofort im Fundbüro [fragen], aber dort hat niemand etwas [wissen]. Dann hat plötzlich mein Handy geklingelt. Eine ruhige Stimme hat gesagt: ‚Guten Morgen, ich habe im Bus hinter Ihnen [sitzen]. In Ihrer Tasche habe ich diese Nummer [finden].‘",
+    "Eine halbe Stunde später habe ich den freundlichen Herrn in einem Café [treffen]. Zum Dank habe ich ihm einen Kaffee bezahlt, und dann musste ich los, denn um zehn hatte ich mein Vorstellungsgespräch in der Klinik.",
+    "Ich war furchtbar nervös. Endlich ging die Tür auf, und der Chefarzt ist ins Zimmer [kommen]. Es war der Herr aus dem Bus! Er hat gelächelt und nur eine einzige Frage gestellt: ‚Wann können Sie anfangen?‘“"
+  ] },
+  { titel: "Tomeks Prüfung", wer: "Tomek, ein Krankenpfleger aus Krakau, schreibt seiner Deutschlehrerin einen Brief.", text: [
+    "Liebe Frau Sommer, vor drei Wochen war endlich meine Prüfung! Sie wissen ja, dass ich den ganzen Herbst lang jeden Abend [lernen] habe. Um neun Uhr hat der schriftliche Teil [beginnen]. Zuerst habe ich einen langen Text über Bienen [lesen] und fast jedes Wort [verstehen]. Danach habe ich ein Interview aus dem Radio [hören] und eine E-Mail an einen Vermieter [schreiben]. Die drei Stunden sind schnell [vergehen].",
+    "Dann kam der mündliche Teil. Mein Prüfungspartner hat leider [fehlen], er war krank. Also habe ich allein mit der Prüferin über das Thema Haustiere [sprechen]. Ich habe ihr von meiner Katze erzählt, die nur Deutsch kann, weil sie den ganzen Tag mit mir geübt hat. Da musste die strenge Prüferin so laut lachen, dass wir eine Pause brauchten.",
+    "Heute war der Brief mit dem Ergebnis in der Post: Ich habe [bestehen]! Vielen Dank für alles. Meine Katze lässt Sie auch herzlich grüßen, natürlich auf Deutsch."
+  ] },
+  { titel: "Die Mütze im Tor", wer: "Herr Brandt, ein ehemaliger Busfahrer, erzählt seinem Nachbarn vom Fußballspiel seiner Enkelin Leni.", text: [
+    "„Das war ein Nachmittag! Unsere Mädchen haben gegen den besten Verein der Stadt [spielen]. Im letzten Jahr hatten sie fast jedes Spiel [verlieren], und niemand hat mehr an sie [glauben]. Meine Enkelin Leni hat im Tor [stehen]. Als Glücksbringer hat sie meine alte Busfahrermütze [tragen].",
+    "Zur Pause stand es 0:2. Aber dann ist unsere kleine Stürmerin zweimal ganz allein nach vorn [laufen], und plötzlich stand es 2:2! In der letzten Minute gab es einen Elfmeter für die anderen. Ich habe nichts davon [sehen], denn ich hatte vor Aufregung die Augen zu. Leni ist nach links gesprungen und ins Gras [fallen]. Und sie hat den Ball [halten]! Gleich danach fiel unser drittes Tor, und wir haben mit 3:2 [gewinnen].",
+    "Weißt du, was Leni mir auf dem Heimweg verraten hat? ‚Opa, die Mütze ist mir über die Augen gerutscht. Ich konnte den Ball überhaupt nicht sehen.‘“"
+  ] },
+  { titel: "Kaffee auf dem Boden", wer: "Jonas, ein junger Programmierer, erzählt seiner Freundin von seinem ersten Tag in der neuen Firma.", text: [
+    "„Ich war viel zu früh da. Im Flur war eine Frau gerade dabei, Kaffee vom Boden zu wischen. Ich habe mich kurz [vorstellen] und einen zweiten Lappen geholt. Zum Dank hat sie mir die gute Kaffeemaschine [zeigen]. Dann hat sie mir viele Fragen [stellen], und ich war ganz offen. In meiner alten Firma habe ich oft zwölf Stunden am Tag [arbeiten], und sogar am Sonntag habe ich ins Büro [müssen]. Ich habe ihr auch den wichtigsten Grund für meinen Wechsel [nennen]: Der alte Chef hat uns seine Entscheidungen nie [erklären].",
+    "Um neun begann die erste Sitzung. Und wer stand vorn? Die Frau aus dem Flur! Sie war die Chefin. Vor zwanzig Jahren hat sie das ganze Programm allein [entwickeln].",
+    "‚So eine Chefin habe ich nicht [erwarten]‘, habe ich nach der Sitzung ganz leise zu ihr [sagen]. Sie hat gelacht: ‚Bei uns wischt jeder seinen eigenen Kaffee weg. Und das war meiner.‘“"
+  ] },
+  { titel: "Die süße Suppe", wer: "Elif, eine Studentin in Bremen, schreibt ihrer Mutter in Izmir eine lange Nachricht.", text: [
+    "Mama, gestern Abend habe ich zum ersten Mal deine Linsensuppe [machen]! Ich habe dafür drei Stunden [brauchen]. Mein Mitbewohner Paul hat mir frische Minze vom Markt [bringen]. Alles war perfekt, aber dann habe ich das falsche Glas aus dem Regal [nehmen]. Statt Salz habe ich Zucker in die Suppe [tun], und zwar drei große Löffel.",
+    "Zum Wegwerfen war es zu spät, denn die Gäste saßen schon am Tisch. Also habe ich jedem einen Teller [geben]. Zuerst war es ganz still. Dann wollte Paul noch einen Teller, und am Ende hatte er vier Teller [essen]! ‚Als Kind habe ich Linsen nie [mögen]‘, sagte er, ‚aber das ist der beste Nachtisch meines Lebens.‘ Ich dachte zuerst, das sei ein Witz, aber er hat es ganz ernst [meinen].",
+    "Da habe ich wirklich Glück [haben]. Jetzt möchten alle das Rezept. Mama, was soll ich nur schreiben?"
+  ] },
+  { titel: "Das Foto im Buch", wer: "Hanna, eine Rentnerin aus Leipzig, erzählt ihrer Tochter von einem besonderen Nachmittag.", text: [
+    "„Beim Aufräumen war mir ein altes Buch in die Hände gefallen. Zwischen den Seiten hat ein Foto [liegen]: ein junger Mann mit einem Fahrrad. Ich habe ihn sofort [erkennen]. Es war Emil, meine erste Liebe! Er hat damals im Haus gegenüber [leben]. Unsere Straße hat noch anders [heißen], und wir haben dort jeden Stein [kennen]. Das Foto hat mich an unseren letzten gemeinsamen Sommer [erinnern]. Danach ging Emil nach Kanada, und ich bin hier [bleiben].",
+    "Ich habe das Foto auf den Küchentisch [legen]. Am Nachmittag war der neue Nachbar zum Kaffee da, der Herr mit dem weißen Bart aus dem dritten Stock. Ich habe ihm die ganze Geschichte von Emil [erzählen]. Er hat lange auf das Foto geschaut und nichts gesagt.",
+    "Dann nahm er seine Brille ab und lächelte. ‚Dieses Fahrrad hat mir viel [bedeuten]‘, sagte er. ‚Aber du noch viel mehr, Hanna.‘“"
+  ] },
+  { titel: "Der Mann mit dem Koffer", wer: "Kommissarin Vogt, eine Polizistin kurz vor der Rente, erzählt ihrem jungen Kollegen von gestern Abend.", text: [
+    "„Den ganzen Abend habe ich am Marktplatz einen Taschendieb [suchen]. Da war plötzlich dieser Mann mit langem Mantel und dunkler Brille. Er hat sehr verdächtig [aussehen] und einen schweren Koffer über den Platz [ziehen]. Ich bin ihm durch die halbe Stadt [folgen].",
+    "Vor einem alten Haus hat er sich kurz umgedreht. Dann ist er schnell durch die Tür [treten] und hat sie hinter sich [schließen], aber zum Glück nicht ab. Ich habe sofort [handeln] und bin hinterhergegangen. Eine schmale Treppe hat mich in den dunklen Keller [führen]. In diesem Moment habe ich an das Schlimmste [denken].",
+    "Dann ging das Licht an, und fünfzig Leute riefen: ‚Alles Gute zum Geburtstag!‘ Der Mann im Mantel war mein eigener Mann, und im Koffer war die Torte. In vierzig Dienstjahren bin ich noch nie so überrascht [sein]. Nur den Taschendieb haben wir immer noch nicht.“"
+  ] },
+  { titel: "Das Lied im Nebel", wer: "Samir, ein Vater von zwei Kindern, erzählt einer Kollegin vom Wochenende in den Bergen.", text: [
+    "„Am Samstagmorgen hat die Sonne [scheinen], also wollten wir wandern. Wir sind zwei Stunden lang nach oben [steigen], und meine kleine Tochter Nour hat ohne Pause [reden]. Kurz vor dem Ziel ist das Wetter plötzlich schlecht [werden]. Der Nebel war so dicht, dass wir den Weg nicht mehr sahen. Ich habe [versuchen], die Bergrettung anzurufen, aber mein Handy hatte kein Netz. Also haben wir an einem großen Felsen [warten].",
+    "Da wollte Nour singen. Beim Essen hat sie das nie [dürfen], denn sie singt unglaublich laut. Dieses Mal sagte ich Ja, und genau das hat uns [helfen]: Der Wirt einer Berghütte hörte sie durch den Nebel und holte uns ab. Zehn Minuten später hatten wir die warme Hütte [erreichen].",
+    "‚Als Kind habe ich das auch so laut [können]‘, sagte der Wirt und stellte uns heißen Kakao hin. ‚Aber bei mir sind damals nur die Kühe gekommen.‘“"
+  ] },
+  { titel: "Zweihundert Fußbälle", wer: "Frau Okafor, eine Reporterin bei der Lokalzeitung, erzählt ihrem Sohn von ihrem schönsten Artikel.", text: [
+    "„Die Stadt wollte auf der großen Wiese ein Parkhaus bauen. Das hat vor allem die Kinder im Viertel [betreffen], denn sie haben dort jeden Tag Fußball gespielt. Also haben die Nachbarn eine Gruppe [bilden] und alle Familien gefragt. Die Umfrage hat ein klares Bild [ergeben]: Neun von zehn Leuten wollten lieber einen Park. Die Gruppe hat auch die Kosten [vergleichen], und der Park war viel billiger.",
+    "Aber im Rathaus hatte bis dahin immer die alte Regel [gelten]: Autos zuerst. Der Bürgermeister hatte den Termin für die letzte Sitzung [bestimmen]. Ich habe an dem Abend eigentlich zum Elternabend [sollen], aber das durfte ich nicht verpassen: Zweihundert Kinder sind mit ihren Fußbällen im Rathaus [erscheinen]! Nur der Bürgermeister kam zu spät, denn er hatte keinen Parkplatz gefunden.",
+    "Am Ende hat sich der Stadtrat trotzdem für den Park [entscheiden]. Inzwischen ist dort ein richtiger Fußballplatz mit alten Bäumen [entstehen]. Und der Bürgermeister fährt jetzt Fahrrad.“"
+  ] },
+  { titel: "Das müde Kunstwerk", wer: "Nele, eine Kunststudentin, erzählt ihrem Bruder von ihrer ersten Ausstellung.", text: [
+    "„Mein Bild war riesig. Es hat das Meer bei Nacht [darstellen]. In der letzten Nacht vor der Ausstellung habe ich es gerade noch rechtzeitig [schaffen]. Ich war so müde! Im Museum habe ich mich auf einen alten Stuhl [setzen] und bin sofort eingeschlafen. Leider stand der Stuhl mitten im Raum, direkt unter einer hellen Lampe.",
+    "Als ich wach wurde, standen dreißig Leute um mich herum. Ich habe mich schrecklich [fühlen], aber ich habe mich nicht bewegt. Ein bekannter Kritiker hat mich als ‚mutiges Kunstwerk über die Müdigkeit‘ [bezeichnen]. ‚Das hat sehr stark auf mich [wirken]‘, flüsterte eine Frau. Glaub mir, das habe ich wirklich nicht [wollen]!",
+    "Am Abend habe ich den ersten Preis [bekommen]. Das hat nicht ganz meinen Plänen [entsprechen], denn mein Bild hat niemand angeschaut. Und heute habe ich einen Brief vom Museum [erhalten]: Ich soll drei Monate lang dort schlafen. Ein Kissen darf ich mitbringen.“"
+  ] }
+];
+(function () {
+  var LS = 'partizip2-geschichten', geschafft = {}, werte = {}; try { geschafft = JSON.parse(localStorage.getItem(LS)) || {}; } catch (e) {}
+  var wahl = document.getElementById('gWahl'), box = document.getElementById('lueckenContainer');
+  function felder() { return Array.prototype.slice.call(box.querySelectorAll('input.blank')); }
+  function stand() {
+    var n = GESCHICHTEN.filter(function (_, i) { return geschafft[i]; }).length;
+    Array.prototype.forEach.call(wahl.children, function (b, i) { b.setAttribute('aria-pressed', i === gNr); b.innerHTML = (i + 1) + (geschafft[i] ? ' ✓' : ''); b.classList.toggle('g-fertig', !!geschafft[i]); });
+    document.getElementById('gStand').textContent = n + ' von 10 Geschichten geschafft. Zusammen üben sie alle 100 Verben.';
+    document.getElementById('gFertigText').textContent = n === 10 ? 'Du hast alle zehn Geschichten geschafft und alle 100 Verben im Text geschrieben!' : 'Alle zehn Partizipien sind richtig.';
+    document.getElementById('gWeiter').hidden = n === 10;
+  }
+  function zeig(n, ohneMerken) {
+    if (!ohneMerken) werte[gNr] = felder().map(function (i) { return i.value; });
+    gNr = n; var g = GESCHICHTEN[n];
+    document.getElementById('gTitel').textContent = g.titel; document.getElementById('gWer').textContent = g.wer;
+    box.innerHTML = g.text.map(function (a) { return '<p>' + a.replace(/\[(.+?)\]/g, function (_, i) { return '<input class="blank" type="text" data-answer="' + V[i].p2 + '" data-base="' + i + '" aria-label="Partizip von ' + i + '" autocomplete="off" spellcheck="false" autocapitalize="off" autocorrect="off">'; }) + '</p>'; }).join('');
+    var alt = werte[n] || [], voll = true;
+    felder().forEach(function (i, k) { i.value = alt[k] || ''; if (i.value === i.dataset.answer) i.classList.add('correct'); else voll = false; });
+    resetTimer(5); if (voll) T[5].aus = true;
+    document.getElementById('best-5').textContent = best(5) ? fmt(best(5)) : '--:--';
+    if (window.fbLtBuild) window.fbLtBuild();
+    stand();
+  }
+  window.gFertig = function () { geschafft[gNr] = 1; try { localStorage.setItem(LS, JSON.stringify(geschafft)); } catch (e) {} stand(); };
+  window.gNaechste = function () {
+    for (var k = 1; k <= 10; k++) { var n = (gNr + k) % 10; if (!geschafft[n]) { zeig(n); break; } }
+    document.getElementById('gWahl').scrollIntoView({ block: 'start' });
+  };
+  GESCHICHTEN.forEach(function (g, i) { var b = knopf('k-hoer', '', function () { zeig(i); }); b.title = g.titel; b.setAttribute('aria-label', 'Geschichte ' + (i + 1) + ': ' + g.titel); wahl.appendChild(b); });
+  zeig(0, true);
+})();
 
 // ===== SATZBAU =====
 var satzbauData = [
