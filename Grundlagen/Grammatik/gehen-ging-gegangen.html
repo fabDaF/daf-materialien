@@ -504,7 +504,7 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 .sb-punkt { font-size: 1.3em; font-weight: 700; color: var(--tx-27ae60); }
 .satzbau-feedback { font-size: .9em; min-height: 1.5em; color: var(--tx-27ae60); font-weight: 600; } .satzbau-feedback.incorrect { color: var(--k-leise); font-weight: 400; }
 #sec-7 .sp-karte { background: var(--k-ruhe); border: 1px solid var(--k-linie); border-left-width: 1px; border-radius: 16px; padding: 26px 28px; }
-#sec-7 .sp-gehoert.sp-schlecht { background: var(--sp-info-bg); color: var(--sp-info-tx); } #sec-7 .sp-no { color: var(--sp-muted); }
+#sec-7 .sp-no { color: var(--sp-muted); } .sp-steuerung label[hidden] { display: none; }
 @media (max-width: 700px) {
   .k-hw { grid-template-columns: minmax(0,1fr); }
   .v-zeile { grid-template-columns: minmax(0,1fr) auto; gap: 4px 10px; } .v-rang { display: none; } .v-zeile .bau, .v-zeile > div:nth-child(3) { grid-column: 1 / -1; } .v-satz { grid-column: 1; } .v-zeile > .k-hoer { grid-column: 2; }
@@ -783,10 +783,11 @@ html[data-theme="dark"] button, html[data-theme="dark"] input, html[data-theme="
 <div class="section" id="sec-7">
   <div id="sec-sprechen">
     <h2 style="font-family:Georgia,serif;font-size:1.55em;margin-bottom:8px">Sprech-Trainer</h2>
-    <p class="k-lead">Der Infinitiv erscheint. Sag laut das Perfekt mit <em>hat</em> oder <em>ist</em>, bevor der Balken abgelaufen ist. Aus <em>gehen</em> wird: „ist gegangen“.</p>
+    <p class="k-lead" id="spLead">Der Infinitiv erscheint. Sag laut das Perfekt mit <em>hat</em> oder <em>ist</em>, bevor der Balken abgelaufen ist. Aus <em>gehen</em> wird: „ist gegangen“.</p>
     <div class="sp-steuerung">
       <label>Verben <select id="sp-teil"></select></label>
-      <label>Aufgabe <select id="sp-modus"><option value="kurz">Perfektform</option><option value="satz">Ganzer Satz</option></select></label>
+      <label>Zeitform <select id="sp-form"></select></label>
+      <label>Aufgabe <select id="sp-modus"><option value="kurz">Nur die Form</option><option value="satz">Ganzer Satz</option></select></label>
       <label>Zeit <select id="sp-zeit"><option value="8">8 Sekunden</option><option value="5" selected>5 Sekunden</option><option value="3">3 Sekunden</option></select></label>
       <button class="sp-btn" id="sp-mic" onclick="spMicToggle()" title="Klicken zum Ein- oder Ausschalten" hidden>🎤 Mikrofon ist aus</button>
     </div>
@@ -1587,17 +1588,38 @@ function sbCheckAllDone() { if (satzbauData.every(function (_, i) { return docum
 function sbShowSolution() {}
 document.addEventListener('DOMContentLoaded', function () { initSatzbau(); });
 
-// ===== SPRECH-TRAINER: Daten aus VERBEN =====
-var SP_TEXTE = { start: 'Der Infinitiv erscheint. Sag laut das Perfekt, zum Beispiel „ist gegangen“.', kurz: 'Sag laut „hat“ oder „ist“ und das Partizip.', satz: 'Sag laut einen ganzen Satz im Perfekt.', frage: 'Kam die Form sofort?', erkannt: '✓ richtig erkannt', dabei: '✓ Genau so!', nichtDabei: '' };
-var SP_ALLE = VERBEN.map(function (v) {
-  return { cue: v.inf, luecke: '', ok: (v.aux === 's' ? ['ist', 'bin', 'bist', 'sind', 'seid'] : ['hat', 'habe', 'hab', 'hast', 'haben', 'habt']).map(function (a) { return v.p2 + '|' + a; }), loesung: (v.aux === 's' ? 'ist ' : 'hat ') + v.p2, beispiel: v.satz };
-});
-var SP_DATA = SP_ALLE.slice(0, 20);
+// ===== SPRECH-TRAINER: Daten aus VERBEN, wahlweise Perfekt, Präteritum oder alle drei Formen =====
+var SP_FORMEN = {
+  perf: { name: 'Perfekt', lead: 'Der Infinitiv erscheint. Sag laut das Perfekt mit <em>hat</em> oder <em>ist</em>, bevor der Balken abgelaufen ist. Aus <em>gehen</em> wird: „ist gegangen“.', start: 'Der Infinitiv erscheint. Sag laut das Perfekt, zum Beispiel „ist gegangen“.', kurz: 'Sag laut „hat“ oder „ist“ und das Partizip.', satz: 'Sag laut einen ganzen Satz im Perfekt.' },
+  praet: { name: 'Präteritum', lead: 'Der Infinitiv erscheint. Sag laut das Präteritum mit <em>er</em>, <em>sie</em> oder <em>es</em>, bevor der Balken abgelaufen ist. Aus <em>gehen</em> wird: „er ging“.', start: 'Der Infinitiv erscheint. Sag laut das Präteritum, zum Beispiel „er ging“.', kurz: 'Sag laut das Präteritum mit „er“, „sie“ oder „es“.', satz: 'Sag laut einen ganzen Satz im Präteritum.' },
+  drei: { name: 'Alle drei Formen', lead: 'Der Infinitiv erscheint. Sag laut alle drei Formen, bevor der Balken abgelaufen ist. Aus <em>gehen</em> wird: „gehen – ging – gegangen“.', start: 'Der Infinitiv erscheint. Sag laut alle drei Formen, zum Beispiel „gehen – ging – gegangen“.', kurz: 'Sag laut alle drei Formen: Infinitiv, Präteritum und Partizip II.' }
+}, spForm = 'perf';
+var SP_TEXTE = { start: SP_FORMEN.perf.start, kurz: SP_FORMEN.perf.kurz, satz: SP_FORMEN.perf.satz, frage: 'Kam die Form sofort?', erkannt: '✓ richtig erkannt', dabei: '✓ Genau so!', nichtDabei: '' };
+// Beispielsatz im Präteritum aus dem Perfektsatz: „Er ist früh nach Hause gegangen.“ → „Er ging früh nach Hause.“
+function satzPraet(v) {
+  var t = v.pt.split(' ');
+  return v.satz.replace(AUX_RE, function (_, vor, aux) { return vor + t[0] + (/^(haben|sind)$/.test(aux) ? (/e$/.test(t[0]) ? 'n' : 'en') : ''); }).replace(new RegExp(' ' + v.p2 + '(?=[.!?])'), t[1] ? ' ' + t[1] : '');
+}
+function spKarte(v) {
+  var ist = v.aux === 's';
+  return { v: v, cue: v.inf, luecke: '', ok: [v.p2], loesung: spForm === 'perf' ? (ist ? 'ist ' : 'hat ') + v.p2 : spForm === 'praet' ? v.pt : v.inf + ' – ' + v.pt + ' – ' + v.p2, beispiel: spForm === 'praet' ? satzPraet(v) : v.satz };
+}
+var SP_DATA = VERBEN.slice(0, 20).map(spKarte);
 (function () {
-  var s = document.getElementById('sp-teil');
+  var s = document.getElementById('sp-teil'), w = document.getElementById('sp-form');
   [[0, 20], [20, 40], [40, 60], [60, 80], [80, 100], [100, 112]].forEach(function (r) { var o = el('option', '', r[0] < 100 ? (r[0] + 1) + ' bis ' + r[1] : 'Zusatzverben'); o.value = r.join(); s.appendChild(o); });
   var o = el('option', '', 'Nur mit „ist“'); o.value = 's'; s.appendChild(o);
-  s.onchange = function () { var r = s.value.split(','); SP_DATA = s.value === 's' ? SP_ALLE.filter(function (x) { return /^ist/.test(x.loesung); }) : SP_ALLE.slice(+r[0], +r[1]); spQueue = []; spZeige(); };
+  Object.keys(SP_FORMEN).forEach(function (k) { var o = el('option', '', SP_FORMEN[k].name); o.value = k; w.appendChild(o); });
+  function neu() {
+    var r = s.value.split(','), F = SP_FORMEN[spForm = w.value], drei = spForm === 'drei';
+    SP_DATA = (s.value === 's' ? VERBEN.filter(function (v) { return v.aux === 's'; }) : VERBEN.slice(+r[0], +r[1])).map(spKarte);
+    ['start', 'kurz', 'satz'].forEach(function (k) { SP_T[k] = F[k] || F.kurz; }); SP_T.frage = drei ? 'Kamen die Formen sofort?' : 'Kam die Form sofort?';
+    document.getElementById('spLead').innerHTML = F.lead;
+    var m = document.getElementById('sp-modus'); if (drei) m.value = 'kurz'; m.parentNode.hidden = drei;
+    spQueue = []; spRunde.total = 0; spRunde.fehler = []; spZeige();
+  }
+  s.onchange = neu;
+  w.onchange = function () { document.getElementById('sp-zeit').value = w.value === 'drei' ? '8' : '5'; neu(); };
 })();
 </script>
 <script>/* FB-SPRECH-GENERIC-JS */
@@ -1761,7 +1783,7 @@ function spMicFazit(e){
 function initSprechTrainer(){
   ['sp-modus','sp-zeit'].forEach(function(id){ document.getElementById(id).addEventListener('change', function(){ spQueue = []; spZeige(); }); });
   if (SpRecCtor) document.getElementById('sp-mic').hidden = false;
-  var sec = document.getElementById('sec-sprechen');
+  var sec = document.getElementById('sec-sprechen').closest('.section');
   document.addEventListener('keydown', function(ev){
     if (ev.code !== 'Space' || !sec.classList.contains('active')) return;
     if (/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(ev.target.tagName)) return;
@@ -1773,13 +1795,27 @@ function initSprechTrainer(){
   spZeige();
 }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSprechTrainer); else initSprechTrainer();
+// Prüfung ganzer Wörter. Gleich klingende Wörter zählen mit, weil die Spracherkennung sie verwechselt.
+var SP_GLEICH = { war: ['wahr'], fiel: ['viel'], 'ließ': ['lies', 'liess'], 'aß': ['ass', 'as'], 'saß': ['sass'], 'hieß': ['hies', 'hiess'], las: ['lass'], 'vergaß': ['vergass'] };
+function spSagt(w, form) {
+  var t = form.split(' '), alle = [t[0]].concat(SP_GLEICH[t[0]] || []);
+  function passt(x) { return alle.some(function (a) { return x === a || new RegExp('^' + t[0] + '(n|en|st|est|t|et)$').test(x); }); }
+  return t[1] ? w.indexOf(t[1]) !== -1 && w.some(passt) || w.some(function (x) { return x.indexOf(t[1]) === 0 && passt(x.slice(t[1].length)); }) : w.some(passt);
+}
+function spUrteil(e) {
+  var v = e.v, w = spWoerter(), hat, k, hilfsverb = (v.aux === 's' ? ['ist', 'bin', 'bist', 'sind', 'seid'] : ['hat', 'habe', 'hab', 'hast', 'haben', 'habt']).some(function (a) { return w.indexOf(a) !== -1; });
+  if (spForm === 'perf') hat = w.indexOf(v.p2) !== -1 && hilfsverb;
+  else if (spForm === 'praet') hat = spSagt(w, v.pt) && !(hilfsverb && w.indexOf(v.p2) !== -1);
+  else { k = w.lastIndexOf(v.p2); hat = k > 0 && spSagt(w.slice(0, k), v.pt) && (v.p2 !== v.inf || w.indexOf(v.p2) < k); }
+  return { hat: hat, falsch: [] };
+}
 // Nur das Richtige zeigen: Gehörtes erscheint erst, wenn die richtige Form dabei war.
 function spGehoertZeigen(e) { if (spGehoert && spUrteil(e).hat) spStatus('🎤 Gehört: „' + spEsc(spGehoert) + '“ <span class="sp-ok">' + SP_T.erkannt + '</span>', 'gut'); }
 function spMicFazit(e) {
   if (!spMic) return;
   if (!spGehoert) { spStatus('🎤 Das Mikrofon hat nichts verstanden. Bewerte dich bitte selbst.', 'warn'); return; }
   var hat = spUrteil(e).hat; spRunde.micTotal++; if (hat) spRunde.micOk++; spStandZeigen();
-  spStatus(hat ? '🎤 <span class="sp-ok">' + SP_T.dabei + '</span>' : 'So klingt es richtig: <strong>' + spEsc(e.loesung) + '</strong>. Sprich es noch einmal nach.', hat ? 'gut' : 'info');
+  spStatus(hat ? '🎤 <span class="sp-ok">' + SP_T.dabei + '</span>' : '✗ Das habe ich nicht gehört. Richtig ist: <strong>' + spEsc(e.loesung) + '</strong>. Sprich es noch einmal nach.', hat ? 'gut' : 'schlecht');
   var b = document.querySelectorAll('#sp-aktion .sp-btn'); if (b.length === 2) b[hat ? 0 : 1].classList.add('sp-empf');
 }
 </script>
